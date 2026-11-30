@@ -1,0 +1,147 @@
+{%- include visible.html -%}
+{%- assign h = site.data.hub -%}
+{%- assign fs = site.data.hub_ferramentas | sort: "slug" -%}
+{%- assign hr = h.rotulos -%}
+{%- assign base = h.paths[lang] -%}
+{%- assign fbase = base | append: h.sub.ferramentas[lang] | append: "/" -%}
+<!DOCTYPE html>
+<html lang="{{ t.locale[lang] }}">
+{% include head.html %}
+<body class="leitura hub">
+<a class="skip" href="#conteudo">{{ t.skip[lang] }}</a>
+{% include header.html %}
+<main id="conteudo" tabindex="-1">
+<article class="material">
+{%- case page.hub %}
+
+{%- when "inicio" %}
+  <header class="abre">
+    {% include cena.html nome="pesquisa" %}
+    <div class="wrap">
+      <h1>{{ h.titulo[lang] }}</h1>
+      <p class="hub-lead">{{ h.lead[lang] }}</p>
+      <p class="meta">{{ h.curadoria[lang] }} <time datetime="{{ h.verificado }}">{% include data.html d=h.verificado %}</time>.</p>
+    </div>
+  </header>
+  <div class="wrap corpo">
+    <section aria-labelledby="hub-etapas">
+      <h2 id="hub-etapas">{{ h.etapas_titulo[lang] }}</h2>
+      <ol class="hub-etapas">
+      {%- for e in h.etapas %}
+        {%- assign c = 0 %}{% for f in fs %}{% if f.etapas contains e.n %}{% assign c = c | plus: 1 %}{% endif %}{% endfor %}
+        <li><a href="{{ base | append: e.slug[lang] | append: '/' | relative_url }}"><span class="hub-n">{{ e.n }}</span><span class="hub-et">{{ e.nome[lang] }}</span><span class="hub-fr">{{ e.frase[lang] }}</span><span class="hub-c">{{ c }} {{ hr.n_ferramentas[lang] }}</span></a></li>
+      {%- endfor %}
+      </ol>
+    </section>
+    <section class="hub-avisos" aria-labelledby="hub-avisos">
+      <h2 id="hub-avisos">{{ h.avisos_titulo[lang] }}</h2>
+      <ol>{% for a in h.avisos %}<li>{{ a[lang] | markdownify | remove: "<p>" | remove: "</p>" }}</li>{% endfor %}</ol>
+    </section>
+    <p class="btns"><a class="btn main" href="{{ fbase | relative_url }}">{{ h.todas[lang] }}</a> <a class="btn" href="{{ base | append: h.sub.metodo[lang] | append: '/' | relative_url }}">{{ h.metodo[lang] }}</a></p>
+  </div>
+
+{%- when "etapa" %}
+  {%- assign e = h.etapas | where: "n", page.etapa | first %}
+  <header class="abre">
+    {% include cena.html nome="pesquisa" %}
+    <div class="wrap">
+      <p class="volta"><a href="{{ base | relative_url }}">{{ h.titulo[lang] }}</a></p>
+      <p class="hub-kicker">{{ hr.etapa[lang] }} {{ e.n }} / 8</p>
+      <h1>{{ e.nome[lang] }}</h1>
+      <p class="hub-frase">{{ e.frase[lang] }}</p>
+    </div>
+  </header>
+  <div class="wrap corpo">
+    <p class="md abertura">{{ e.intro[lang] }}</p>
+    {%- if e.avisos %}<ul class="hub-alerta">{% for a in e.avisos %}<li>{{ a[lang] | markdownify | remove: "<p>" | remove: "</p>" }}</li>{% endfor %}</ul>{% endif %}
+    {%- for u in e.usos %}
+    <section class="hub-uso">
+      <h2>{{ u.titulo[lang] }}</h2>
+      <p>{{ u.texto[lang] | markdownify | remove: "<p>" | remove: "</p>" }}</p>
+      {%- if u.ferramentas.size > 0 %}
+      <ul class="hub-lista">{% for id in u.ferramentas %}{% assign f = fs | where: "id", id | first %}{% include hub_item.html f=f %}{% endfor %}</ul>
+      {%- endif %}
+    </section>
+    {%- endfor %}
+    <section class="hub-uso">
+      <h2>{{ hr.ferramentas_etapa[lang] }}</h2>
+      <ul class="hub-lista">{% for f in fs %}{% if f.etapas contains e.n %}{% unless f.alerta %}{% include hub_item.html f=f %}{% endunless %}{% endif %}{% endfor %}</ul>
+      {%- assign al = "" | split: "" %}{% for f in fs %}{% if f.etapas contains e.n and f.alerta %}{% assign al = al | push: f %}{% endif %}{% endfor %}
+      {%- if al.size > 0 %}
+      <h3>{{ hr.alertas[lang] }}</h3>
+      <p class="fonte">{{ hr.alertas_lead[lang] }}</p>
+      <ul class="hub-lista">{% for f in al %}{% include hub_item.html f=f %}{% endfor %}</ul>
+      {%- endif %}
+    </section>
+    <nav class="hub-nav" aria-label="{{ h.etapas_titulo[lang] }}">
+      {%- assign ant = e.n | minus: 1 %}{% assign prox = e.n | plus: 1 %}
+      {%- assign ea = h.etapas | where: "n", ant | first %}{% assign ep = h.etapas | where: "n", prox | first %}
+      {%- if ea %}<a href="{{ base | append: ea.slug[lang] | append: '/' | relative_url }}"><span>{{ hr.anterior[lang] }}</span> {{ ea.nome[lang] }}</a>{% endif %}
+      {%- if ep %}<a class="prox" href="{{ base | append: ep.slug[lang] | append: '/' | relative_url }}"><span>{{ hr.proxima[lang] }}</span> {{ ep.nome[lang] }}</a>{% endif %}
+    </nav>
+    <p class="fim"><a href="{{ base | relative_url }}">{{ hr.voltar[lang] }}</a></p>
+  </div>
+
+{%- when "lista" %}
+  <header class="abre">
+    {% include cena.html nome="pesquisa" %}
+    <div class="wrap">
+      <p class="volta"><a href="{{ base | relative_url }}">{{ h.titulo[lang] }}</a></p>
+      <h1>{{ h.todas[lang] }}</h1>
+      <p class="hub-lead">{{ h.todas_lead[lang] }}</p>
+    </div>
+  </header>
+  <div class="wrap corpo">
+    <ul class="hub-lista">{% for f in fs %}{% include hub_item.html f=f etapas=true %}{% endfor %}</ul>
+    <p class="fim"><a href="{{ base | relative_url }}">{{ hr.voltar[lang] }}</a></p>
+  </div>
+
+{%- when "ferramenta" %}
+  {%- assign f = site.data.hub_ferramentas | where: "id", page.fid | first %}
+  <header class="abre">
+    {% include cena.html nome="pesquisa" %}
+    <div class="wrap">
+      <p class="volta"><a href="{{ fbase | relative_url }}">{{ h.todas[lang] }}</a></p>
+      <h1>{{ f.nome[lang] }}</h1>
+      <p class="meta">{{ f.empresa }} | <a href="{{ f.site }}">{{ hr.site[lang] }}</a></p>
+      <p class="hub-selos"><span class="hub-ev ev-{{ f.evidencia }}">{{ h.evidencias[f.evidencia][lang] }}</span>{% for s in f.selos %}<span class="hub-selo s-{{ s }}">{{ h.selos[s][lang] }}</span>{% endfor %}</p>
+    </div>
+  </header>
+  <div class="wrap corpo">
+    <dl class="hub-ficha">
+      <dt>{{ hr.indicada[lang] }}</dt><dd>{{ f.indicada[lang] }}</dd>
+      <dt>{{ hr.cuidado[lang] }}</dt><dd>{{ f.cuidado[lang] }}</dd>
+      <dt>{{ hr.alternativa[lang] }}</dt><dd>{{ f.alternativa[lang] }}</dd>
+      <dt>{{ hr.preco[lang] }}</dt><dd>{{ f.preco[lang] }} <span class="fonte">{{ hr.aviso_preco[lang] }}</span></dd>
+      <dt>{{ hr.etapas[lang] }}</dt><dd><ul class="hub-et-links">{% for n in f.etapas %}{% assign e = h.etapas | where: "n", n | first %}<li><a href="{{ base | append: e.slug[lang] | append: '/' | relative_url }}">{{ e.n }}. {{ e.nome[lang] }}</a></li>{% endfor %}</ul></dd>
+      {%- if f.relacao %}<dt>{{ hr.relacao[lang] }}</dt><dd>{{ f.relacao[lang] }}</dd>{% endif %}
+    </dl>
+    <section>
+      <h2>{{ hr.evidencias[lang] }}</h2>
+      {%- if f.refs.size > 0 %}
+      <ul class="hub-refs">{% for r in f.refs %}<li>{{ r[lang] }} <span class="hub-tipo">{{ h.tipos_ref[r.tipo][lang] }}</span> <a href="{{ r.link }}">{{ r.link | remove: "https://" | truncate: 60 }}</a></li>{% endfor %}</ul>
+      {%- else %}<p>{{ hr.sem_refs[lang] }}</p>{% endif %}
+    </section>
+    <p class="fonte">{{ hr.verificado[lang] }} <time datetime="{{ f.verificado_em }}">{% include data.html d=f.verificado_em %}</time>. <a href="{{ base | append: h.sub.metodo[lang] | append: '/' | relative_url }}">{{ h.metodo[lang] }}</a></p>
+    <p class="fim"><a href="{{ base | relative_url }}">{{ hr.voltar[lang] }}</a></p>
+  </div>
+
+{%- when "metodo" %}
+  <header class="abre">
+    {% include cena.html nome="pesquisa" %}
+    <div class="wrap">
+      <p class="volta"><a href="{{ base | relative_url }}">{{ h.titulo[lang] }}</a></p>
+      <h1>{{ h.metodo[lang] }}</h1>
+    </div>
+  </header>
+  <div class="wrap corpo">
+    <div class="md">{{ h.metodo_md[lang] | markdownify }}</div>
+    <p class="fim"><a href="{{ base | relative_url }}">{{ hr.voltar[lang] }}</a></p>
+  </div>
+{%- endcase %}
+</article>
+</main>
+{% include footer.html %}
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body>
+</html>

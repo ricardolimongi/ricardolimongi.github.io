@@ -1,0 +1,671 @@
+# Hub "Pesquisa Científica com Uso de Inteligência Artificial": textos gerais, etapas e método (pt/en).
+# Fichas das ferramentas em hub_ferramentas.yml. Depois de mudar etapas ou ferramentas: python3 _tools/hub_paginas.py
+titulo:
+  pt: Pesquisa Científica com Uso de Inteligência Artificial
+  en: AI in Scientific Research
+curto:
+  pt: Pesquisa com IA
+  en: AI in Research
+descricao:
+  pt: 'Guia das ferramentas de IA para pesquisa científica, organizado pelas etapas da pesquisa: para que servem, quanto custam, o que fazem com seus dados e o que dizem as avaliações independentes.'
+  en: 'A guide to AI tools for scientific research, organised by research stage: what they are for, what they cost, what they do with your data and what independent evaluations say.'
+lead:
+  pt: 'Um guia das ferramentas de inteligência artificial usadas na pesquisa científica, organizado pelas etapas da pesquisa. Para cada ferramenta: para que serve, quanto custa, o que faz com os seus dados e o que dizem as avaliações independentes. Para estudantes, pesquisadores, docentes e editores de todas as áreas.'
+  en: 'A guide to the artificial intelligence tools used in scientific research, organised by research stage. For each tool: what it is for, what it costs, what it does with your data and what independent evaluations say. For students, researchers, faculty and editors in every field.'
+curadoria:
+  pt: Curadoria de Ricardo Limongi. Fontes verificadas em
+  en: Curated by Ricardo Limongi. Sources checked on
+verificado: '2026-11-29'
+avisos_titulo:
+  pt: Antes de usar qualquer ferramenta
+  en: Before using any tool
+avisos:
+- pt: '**Confira toda referência gerada por IA na fonte.** Em testes independentes, assistentes gerais inventaram de 0% a 100% das referências, conforme a ferramenta, a versão e o tema.'
+  en: '**Check every AI-generated reference against the source.** In independent tests, general assistants fabricated between 0% and 100% of references, depending on the tool, version and topic.'
+- pt: '**Busca com IA não substitui busca sistemática.** As ferramentas de literatura encontram só parte dos estudos, e muitas não permitem reproduzir a estratégia. Em revisões sistemáticas, use as bases com estratégia documentada e a IA como apoio.'
+  en: '**AI search does not replace systematic searching.** Literature tools find only part of the studies, and many do not let you reproduce the strategy. In systematic reviews, use databases with a documented strategy and AI as support.'
+- pt: '**Dados de participantes e pesquisa inédita só em ferramentas que não treinam com o conteúdo ou em contas institucionais.** O uso de IA na análise deve estar previsto no termo de consentimento e no projeto aprovado pelo comitê de ética.'
+  en: '**Participant data and unpublished research only in tools that do not train on your content, or in institutional accounts.** AI use in analysis must be covered by the consent form and the project approved by the ethics committee.'
+- pt: '**Detector de texto gerado por IA não é prova.** Os detectores falham com paráfrase simples, podem marcar texto humano revisado com ferramentas de correção e não funcionam bem em português.'
+  en: '**An AI-text detector is not proof.** Detectors fail with simple paraphrasing, can flag human text edited with correction tools and do not work well in Portuguese.'
+- pt: '**Imagens geradas por IA têm restrições em periódicos** e podem conter erros científicos que parecem convincentes.'
+  en: '**AI-generated images are restricted by journals** and can contain convincing-looking scientific errors.'
+- pt: '**Declare o uso de IA** conforme a [Portaria CNPq nº 3.004/2026](/materiais/portaria-cnpq-3004/) e a política do periódico.'
+  en: '**Declare your AI use** in line with [CNPq Ordinance No. 3,004/2026](/en/resources/cnpq-ordinance-3004/) and the journal''s policy.'
+etapas_titulo:
+  pt: As etapas da pesquisa
+  en: Research stages
+todas:
+  pt: Todas as ferramentas
+  en: All tools
+todas_lead:
+  pt: As 43 ferramentas do guia em ordem alfabética, com os selos e a força da evidência de cada uma.
+  en: All 43 tools in the guide in alphabetical order, with their labels and strength of evidence.
+metodo:
+  pt: Método e transparência
+  en: Method and transparency
+metodo_desc:
+  pt: Como as ferramentas foram escolhidas e avaliadas, de onde vêm os dados e quais relações com plataformas existem.
+  en: How the tools were chosen and assessed, where the data come from and which relationships with platforms exist.
+metodo_md:
+  pt: 'Este guia reúne ferramentas de inteligência artificial usadas em pesquisa científica e as organiza pelas oito etapas da pesquisa. O objetivo é ajudar públicos diferentes a escolher com informação, não promover marcas.
+
+
+    ## Quais ferramentas entram
+
+
+    Entram ferramentas de uso frequente por pesquisadores ou com função específica para a pesquisa, em quatro grupos: assistentes gerais, busca e leitura de literatura, escrita e integridade, e dados, código, análise qualitativa e divulgação. Uma ferramenta pode servir a várias etapas. Estar no guia não é recomendação: algumas aparecem só como alerta.
+
+
+    ## De onde vêm os dados
+
+
+    - **Preços, planos e dados:** páginas oficiais de cada fornecedor (preços, central de ajuda, termos e política de privacidade), consultadas sem criar conta. O que não aparece nas fontes oficiais não é publicado.
+
+    - **Avaliações:** artigos revisados por pares, preprints, guias de bibliotecas universitárias e imprensa especializada, de 2023 a 2026. Toda evidência tem link na ficha da ferramenta.
+
+    - **Data:** cada ficha mostra a data da verificação. Preços e planos mudam com frequência; confira na página oficial antes de assinar.
+
+
+    ## Força da evidência
+
+
+    - **Forte:** vários estudos revisados por pares que testaram a ferramenta.
+
+    - **Moderada:** poucos estudos ou resultados divergentes.
+
+    - **Limitada:** só testes descritivos, guias institucionais ou imprensa.
+
+    - **Sem avaliação independente:** nada encontrado além do material do próprio fornecedor.
+
+
+    A força se refere à evidência, não à qualidade da ferramenta: uma ferramenta pode ter evidência forte de limitações. Quase todos os testes usaram versões de 2025 ou anteriores, muitas gratuitas, e as taxas não são comparáveis entre estudos.
+
+
+    ## Como o texto é produzido
+
+
+    O levantamento de fontes, a redação e a tradução contaram com apoio de IA generativa. Todas as orientações foram revisadas e validadas por Ricardo Limongi, que responde pelo conteúdo.
+
+
+    ## Relações com plataformas
+
+
+    Ricardo Limongi ministrou, em 25/11/2026, o workshop "Da ideia ao projeto aprovado: escreva sua proposta de pesquisa passo a passo com o Agente SciSpace". A ficha do SciSpace traz essa informação. Nenhuma ferramenta pagou para estar no guia.
+
+
+    ## Atualização e sugestões
+
+
+    As fichas são revisadas periodicamente. Para sugerir uma ferramenta, uma correção ou uma avaliação independente, use os canais da seção [Contato](/#contato).'
+  en: 'This guide brings together artificial intelligence tools used in scientific research and organises them by the eight stages of research. The aim is to help different audiences make informed choices, not to promote brands.
+
+
+    ## Which tools are included
+
+
+    The guide includes tools frequently used by researchers or with a function specific to research, in four groups: general assistants, literature search and reading, writing and integrity, and data, code, qualitative analysis and dissemination. A tool can serve several stages. Being in the guide is not an endorsement: some tools appear only as warnings.
+
+
+    ## Where the data come from
+
+
+    - **Prices, plans and data use:** each vendor''s official pages (pricing, help centre, terms and privacy policy), consulted without creating an account. Anything not shown in official sources is not published.
+
+    - **Evaluations:** peer-reviewed articles, preprints, university library guides and specialised press, from 2023 to 2026. Every piece of evidence is linked in the tool''s entry.
+
+    - **Date:** each entry shows when it was checked. Prices and plans change often; check the official page before subscribing.
+
+
+    ## Strength of evidence
+
+
+    - **Strong:** several peer-reviewed studies that tested the tool.
+
+    - **Moderate:** few studies or diverging results.
+
+    - **Limited:** only descriptive tests, institutional guides or press.
+
+    - **No independent evaluation:** nothing found beyond the vendor''s own material.
+
+
+    Strength refers to the evidence, not to the quality of the tool: a tool can have strong evidence of its limitations. Almost all tests used 2025 or earlier versions, many of them free, and rates are not comparable across studies.
+
+
+    ## How the text is produced
+
+
+    Source gathering, drafting and translation were supported by generative AI. All guidance was reviewed and validated by Ricardo Limongi, who is responsible for the content.
+
+
+    ## Relationships with platforms
+
+
+    On 25 Nov 2026, Ricardo Limongi taught the workshop "Da ideia ao projeto aprovado: escreva sua proposta de pesquisa passo a passo com o Agente SciSpace" (From idea to approved project with the SciSpace Agent). The SciSpace entry discloses this. No tool paid to be in the guide.
+
+
+    ## Updates and suggestions
+
+
+    Entries are reviewed periodically. To suggest a tool, a correction or an independent evaluation, use the channels in the [Contact](/en/#contato) section.'
+etapas:
+- n: 1
+  slug:
+    pt: ideia-e-pergunta
+    en: idea-and-question
+  nome:
+    pt: Ideia e pergunta de pesquisa
+    en: Research idea and question
+  frase:
+    pt: Use os assistentes gerais para pensar e as ferramentas de literatura para verificar.
+    en: Use general assistants to think and literature tools to verify.
+  intro:
+    pt: 'Nesta etapa a IA ajuda a explorar um tema, testar ângulos e ver o que já foi estudado. O erro mais comum é pedir referências a um assistente geral: ele é bom para pensar, mas inventa citações.'
+    en: 'At this stage AI helps you explore a topic, test angles and see what has already been studied. The most common mistake is asking a general assistant for references: it is good for thinking, but it fabricates citations.'
+  usos:
+  - titulo:
+      pt: Para gerar e lapidar ideias
+      en: To generate and refine ideas
+    texto:
+      pt: Converse sobre o problema, peça contra-argumentos e reformule a pergunta. Não peça referências.
+      en: Discuss the problem, ask for counterarguments and rephrase the question. Do not ask for references.
+    ferramentas:
+    - chatgpt
+    - claude
+    - gemini
+    - copilot
+    - perplexity
+    - deepseek
+    - le-chat
+  - titulo:
+      pt: Para ver o que já existe sobre o tema
+      en: To see what already exists on the topic
+    texto:
+      pt: Busque artigos reais e confira se a lacuna que você imaginou existe de fato.
+      en: Search for real papers and check whether the gap you have in mind actually exists.
+    ferramentas:
+    - semantic-scholar
+    - elicit
+    - consensus
+    - researchrabbit
+    - connected-papers
+    - litmaps
+    - undermind
+    - scopus-ai
+    - wos-research-assistant
+    - google-scholar
+- n: 2
+  slug:
+    pt: literatura
+    en: literature
+  nome:
+    pt: Busca e revisão de literatura
+    en: Literature search and review
+  frase:
+    pt: A IA acelera a descoberta, mas não substitui a busca que você precisa documentar e reproduzir.
+    en: AI speeds up discovery, but it does not replace the search you need to document and reproduce.
+  intro:
+    pt: As ferramentas de literatura com IA encontram estudos relevantes rapidamente, mas só uma parte deles, e a maioria não permite reproduzir a busca. Use-as em quatro passos.
+    en: AI literature tools find relevant studies quickly, but only some of them, and most do not let you reproduce the search. Use them in four steps.
+  usos:
+  - titulo:
+      pt: 1. Explorar o tema
+      en: 1. Explore the topic
+    texto:
+      pt: Faça perguntas em linguagem natural e identifique os artigos centrais.
+      en: Ask questions in natural language and identify the key papers.
+    ferramentas:
+    - semantic-scholar
+    - consensus
+    - elicit
+    - google-scholar
+  - titulo:
+      pt: 2. Expandir por citações
+      en: 2. Expand through citations
+    texto:
+      pt: A partir de artigos semente, descubra trabalhos e grupos relacionados.
+      en: Starting from seed papers, discover related work and groups.
+    ferramentas:
+    - researchrabbit
+    - litmaps
+    - connected-papers
+    - undermind
+  - titulo:
+      pt: 3. Busca sistemática
+      en: 3. Systematic search
+    texto:
+      pt: Faça a busca nas bases tradicionais (Scopus, Web of Science, PubMed e as do Portal de Periódicos CAPES) com estratégia documentada. A IA entra como apoio na triagem e na extração.
+      en: Run the search in traditional databases (Scopus, Web of Science, PubMed and those in the CAPES Journal Portal) with a documented strategy. AI supports screening and extraction.
+    ferramentas:
+    - elicit
+    - scopus-ai
+    - wos-research-assistant
+  - titulo:
+      pt: 4. Organizar e conferir
+      en: 4. Organise and check
+    texto:
+      pt: Guarde as referências, elimine duplicatas e confira retratações e contestações.
+      en: Store references, remove duplicates and check for retractions and disputes.
+    ferramentas:
+    - zotero
+    - scite
+    - scite-reference-check
+    - mendeley
+- n: 3
+  slug:
+    pt: leitura-e-sintese
+    en: reading-and-synthesis
+  nome:
+    pt: Leitura e síntese
+    en: Reading and synthesis
+  frase:
+    pt: 'A IA resume, mas quem lê é você: confira cada afirmação no texto original.'
+    en: 'AI summarises, but you are the reader: check every claim against the original text.'
+  intro:
+    pt: 'Esta é a etapa em que mais se usa IA e em que os erros são menos visíveis: um resumo errado parece igual a um certo. Prefira ferramentas que respondem a partir dos seus documentos e citam o trecho.'
+    en: 'This is the stage where AI is used most and where errors are least visible: a wrong summary looks just like a right one. Prefer tools that answer from your own documents and cite the passage.'
+  usos:
+  - titulo:
+      pt: Entender um artigo
+      en: Understand a paper
+    texto:
+      pt: Peça explicações de trechos e confira no texto. O Gemini Notebook foi o mais preciso nos testes quando respondia a partir das fontes enviadas.
+      en: Ask for explanations of passages and check them in the text. Gemini Notebook was the most accurate in tests when answering from the uploaded sources.
+    ferramentas:
+    - notebooklm
+    - scispace
+    - mendeley
+    - deepl
+  - titulo:
+      pt: Comparar vários artigos
+      en: Compare several papers
+    texto:
+      pt: Monte tabelas de extração e veja o que a literatura diz sobre uma pergunta.
+      en: Build extraction tables and see what the literature says about a question.
+    ferramentas:
+    - elicit
+    - consensus
+  - titulo:
+      pt: Sintetizar
+      en: Synthesise
+    texto:
+      pt: Use assistentes gerais para rascunhar a síntese a partir dos artigos que você leu, nunca de referências sugeridas pela IA.
+      en: Use general assistants to draft the synthesis from the papers you have read, never from references suggested by AI.
+    ferramentas:
+    - chatgpt
+    - claude
+    - gemini
+- n: 4
+  slug:
+    pt: desenho-e-metodo
+    en: design-and-method
+  nome:
+    pt: Desenho do estudo e método
+    en: Study design and method
+  frase:
+    pt: Use a IA para questionar o seu desenho, não para decidi-lo.
+    en: Use AI to question your design, not to decide it.
+  intro:
+    pt: Quase nenhuma ferramenta é feita para desenhar estudos, e não há avaliação independente de IA no planejamento metodológico. As decisões de método continuam sendo do pesquisador. A IA ajuda em quatro usos.
+    en: Almost no tool is built for study design, and there is no independent evaluation of AI in methodological planning. Method decisions remain the researcher's. AI helps in four ways.
+  usos:
+  - titulo:
+      pt: Testar a coerência
+      en: Test coherence
+    texto:
+      pt: Peça que a IA aponte inconsistências entre pergunta, objetivos, hipóteses e método, sem aceitar o desenho que ela propõe.
+      en: Ask the AI to point out inconsistencies between question, objectives, hypotheses and method, without accepting the design it proposes.
+    ferramentas:
+    - chatgpt
+    - claude
+    - gemini
+  - titulo:
+      pt: Explorar alternativas de método
+      en: Explore method alternatives
+    texto:
+      pt: Compare abordagens e seus prós e contras, conferindo na literatura metodológica.
+      en: Compare approaches and their pros and cons, checking against the methods literature.
+    ferramentas:
+    - chatgpt
+    - claude
+    - elicit
+  - titulo:
+      pt: Revisar instrumentos
+      en: Review instruments
+    texto:
+      pt: Revise questionários e roteiros de entrevista quanto a clareza, viés e ordem das perguntas.
+      en: Review questionnaires and interview guides for clarity, bias and question order.
+    ferramentas:
+    - chatgpt
+    - claude
+    - gemini
+  - titulo:
+      pt: Pré-registro e plano de análise
+      en: Pre-registration and analysis plan
+    texto:
+      pt: Documente o plano de análise antes da coleta, de forma reproduzível.
+      en: Document the analysis plan before data collection, in a reproducible way.
+    ferramentas:
+    - claude-code
+- n: 5
+  slug:
+    pt: dados-e-analise
+    en: data-and-analysis
+  nome:
+    pt: Coleta e análise de dados
+    en: Data collection and analysis
+  frase:
+    pt: A IA executa a análise, mas a responsabilidade pelo resultado continua sendo sua.
+    en: AI runs the analysis, but responsibility for the result remains yours.
+  intro:
+    pt: A IA escreve código, roda testes e sugere códigos qualitativos. Também escolhe o teste errado, gera código que não roda em outra máquina e marca trechos que um humano não marcaria.
+    en: AI writes code, runs tests and suggests qualitative codes. It also picks the wrong test, produces code that will not run on another machine and marks segments a human would not.
+  avisos:
+  - pt: '**Dados de participantes:** só em ferramentas que não treinam com o conteúdo ou em contas institucionais. O uso de IA na análise deve estar previsto no termo de consentimento e no projeto aprovado pelo comitê de ética.'
+    en: '**Participant data:** only in tools that do not train on your content, or in institutional accounts. AI use in analysis must be covered by the consent form and the project approved by the ethics committee.'
+  - pt: '**Reprodutibilidade:** confira cada passo e guarde o código. A IA pode escolher o teste errado, e o código gerado muitas vezes depende de configurações da sua máquina.'
+    en: '**Reproducibility:** check every step and keep the code. AI may choose the wrong test, and generated code often depends on settings of your machine.'
+  usos:
+  - titulo:
+      pt: Análise quantitativa e código
+      en: Quantitative analysis and code
+    texto:
+      pt: Peça análises passo a passo, confira pressupostos e resultados e guarde o código.
+      en: Ask for step-by-step analyses, check assumptions and results, and keep the code.
+    ferramentas:
+    - claude-code
+    - openai-codex
+    - github-copilot
+    - cursor
+    - posit-assistant
+    - jupyter-ai
+    - julius-ai
+  - titulo:
+      pt: Análise qualitativa
+      en: Qualitative analysis
+    texto:
+      pt: Use a IA como segunda referência para o codificador, nunca como codificador único.
+      en: Use AI as a second reference for the coder, never as the sole coder.
+    ferramentas:
+    - maxqda
+    - nvivo
+    - atlas-ti
+- n: 6
+  slug:
+    pt: escrita-e-revisao
+    en: writing-and-revision
+  nome:
+    pt: Escrita e revisão
+    en: Writing and revision
+  frase:
+    pt: A IA melhora o texto, mas as ideias, as fontes e a autoria são suas.
+    en: AI improves the text, but the ideas, sources and authorship are yours.
+  intro:
+    pt: A IA ajuda a estruturar, revisar o idioma e conferir referências. O texto precisa continuar sendo seu, e o uso precisa ser declarado.
+    en: AI helps you structure the text, edit the language and check references. The text must remain yours, and its use must be declared.
+  usos:
+  - titulo:
+      pt: Rascunhar e reestruturar
+      en: Draft and restructure
+    texto:
+      pt: Use os assistentes com o seu argumento e as suas fontes, não para gerar o texto do zero.
+      en: Use assistants with your own argument and sources, not to generate text from scratch.
+    ferramentas:
+    - chatgpt
+    - claude
+    - gemini
+    - notebooklm
+  - titulo:
+      pt: Revisar o idioma
+      en: Edit the language
+    texto:
+      pt: Para inglês acadêmico, ferramentas especializadas; para traduzir, prefira versões que não treinam com o texto.
+      en: For academic English, specialised tools; for translation, prefer versions that do not train on your text.
+    ferramentas:
+    - paperpal
+    - writefull
+    - deepl
+    - grammarly
+    - trinka
+  - titulo:
+      pt: Conferir as referências
+      en: Check references
+    texto:
+      pt: Confira se cada referência existe, está correta e não foi retratada.
+      en: Check that every reference exists, is correct and has not been retracted.
+    ferramentas:
+    - zotero
+    - scite-reference-check
+    - scite
+  - titulo:
+      pt: Declarar o uso
+      en: Declare the use
+    texto:
+      pt: Registre em que etapas e com quais ferramentas a IA foi usada, conforme a [Portaria CNPq nº 3.004/2026](/materiais/portaria-cnpq-3004/) e a política do periódico.
+      en: Record at which stages and with which tools AI was used, in line with [CNPq Ordinance No. 3,004/2026](/en/resources/cnpq-ordinance-3004/) and the journal's policy.
+    ferramentas: []
+- n: 7
+  slug:
+    pt: submissao-e-editoria
+    en: submission-and-peer-review
+  nome:
+    pt: Submissão, revisão por pares e editoria
+    en: Submission, peer review and editing
+  frase:
+    pt: 'Na submissão e na avaliação, a regra é a política do periódico: leia antes de usar IA.'
+    en: 'In submission and review, the journal''s policy is the rule: read it before using AI.'
+  intro:
+    pt: Nesta etapa, o que vale é a política de cada periódico e editora. A IA ajuda a preparar a submissão, mas a confidencialidade da avaliação impõe limites.
+    en: At this stage, what counts is each journal's and publisher's policy. AI helps prepare a submission, but the confidentiality of peer review sets limits.
+  usos:
+  - titulo:
+      pt: Para quem submete
+      en: For authors
+    texto:
+      pt: 'Ferramentas que sugerem periódicos podem errar o escopo: use a sugestão como ponto de partida e leia o escopo e artigos recentes da revista. Revise o idioma, confira as referências e declare o uso de IA conforme a política do periódico.'
+      en: 'Journal-suggestion tools can get the scope wrong: treat suggestions as a starting point and read the journal''s scope and recent papers. Edit the language, check references and declare AI use according to the journal''s policy.'
+    ferramentas:
+    - paperpal
+    - writefull
+    - trinka
+    - scite-reference-check
+  - titulo:
+      pt: Para quem avalia
+      en: For reviewers
+    texto:
+      pt: O manuscrito é confidencial. Não envie o texto de outra pessoa para ferramentas de IA sem verificar a política do periódico e da editora.
+      en: The manuscript is confidential. Do not upload someone else's text to AI tools without checking the journal's and publisher's policy.
+    ferramentas: []
+  - titulo:
+      pt: Para editores
+      en: For editors
+    texto:
+      pt: Detectores de texto gerado por IA não servem como prova. Indícios pedem conversa com os autores, não rejeição automática.
+      en: AI-text detectors are not proof. Signs of AI use call for a conversation with the authors, not automatic rejection.
+    ferramentas: []
+- n: 8
+  slug:
+    pt: divulgacao
+    en: dissemination
+  nome:
+    pt: Divulgação
+    en: Dissemination
+  frase:
+    pt: A IA amplia o alcance, mas o cuidado com a precisão do achado continua sendo seu.
+    en: AI widens your reach, but keeping the finding accurate remains your job.
+  intro:
+    pt: A IA ajuda a levar a pesquisa a outros públicos. O risco é distorcer o achado ao simplificar ou ilustrar.
+    en: AI helps take research to other audiences. The risk is distorting the finding when simplifying or illustrating it.
+  usos:
+  - titulo:
+      pt: Adaptar a linguagem
+      en: Adapt the language
+    texto:
+      pt: Transforme o artigo em resumo para leigos, post, roteiro de vídeo ou release, e confira se a simplificação não mudou o achado.
+      en: Turn the paper into a lay summary, post, video script or press release, and check that simplifying did not change the finding.
+    ferramentas:
+    - chatgpt
+    - claude
+    - gemini
+    - copilot
+    - perplexity
+    - deepl
+  - titulo:
+      pt: Áudio e estudo
+      en: Audio and study
+    texto:
+      pt: Gere resumos em áudio dos seus próprios documentos.
+      en: Generate audio summaries of your own documents.
+    ferramentas:
+    - notebooklm
+  - titulo:
+      pt: Visual
+      en: Visuals
+    texto:
+      pt: 'Imagens e figuras geradas por IA servem para divulgação, não para figuras de artigos: podem conter erros científicos e têm restrições em periódicos.'
+      en: 'AI-generated images and figures are for outreach, not for figures in papers: they can contain scientific errors and are restricted by journals.'
+    ferramentas:
+    - canva
+    - napkin-ai
+    - gamma
+    - julius-ai
+selos:
+  gratuito:
+    pt: Gratuito
+    en: Free
+  gratuito-limites:
+    pt: Gratuito com limites
+    en: Free tier with limits
+  teste:
+    pt: Só teste gratuito
+    en: Free trial only
+  pago:
+    pt: Pago
+    en: Paid
+  institucional:
+    pt: Acesso institucional
+    en: Institutional access
+  preco-academico:
+    pt: Preço acadêmico
+    en: Academic pricing
+  estudantes:
+    pt: Oferta para estudantes
+    en: Student offer
+  reais:
+    pt: Preço em reais
+    en: Priced in reais
+  nao-treina:
+    pt: Declara não treinar com seus dados
+    en: States it does not train on your data
+  treina:
+    pt: Treina com seus dados por padrão
+    en: Trains on your data by default
+  modelo-local:
+    pt: Aceita modelo local
+    en: Supports local models
+  sem-pt:
+    pt: Não funciona em português
+    en: Does not support Portuguese
+  relacao:
+    pt: Relação a declarar
+    en: Disclosed relationship
+evidencias:
+  forte:
+    pt: Evidência forte
+    en: Strong evidence
+  moderada:
+    pt: Evidência moderada
+    en: Moderate evidence
+  limitada:
+    pt: Evidência limitada
+    en: Limited evidence
+  sem:
+    pt: Sem avaliação independente
+    en: No independent evaluation
+tipos_ref:
+  artigo:
+    pt: artigo revisado por pares
+    en: peer-reviewed article
+  preprint:
+    pt: preprint
+    en: preprint
+  guia:
+    pt: guia institucional
+    en: institutional guide
+  imprensa:
+    pt: imprensa
+    en: press
+rotulos:
+  etapa:
+    pt: Etapa
+    en: Stage
+  etapas_curto:
+    pt: Etapas
+    en: Stages
+  ferramentas_etapa:
+    pt: Todas as ferramentas desta etapa
+    en: All tools for this stage
+  alertas:
+    pt: Alertas
+    en: Warnings
+  alertas_lead:
+    pt: Aparecem no guia como aviso, não como recomendação.
+    en: Listed as warnings, not as recommendations.
+  indicada:
+    pt: Indicada para
+    en: Good for
+  cuidado:
+    pt: Use com cuidado
+    en: Use with care
+  alternativa:
+    pt: Alternativa
+    en: Alternative
+  preco:
+    pt: Preço e planos
+    en: Price and plans
+  etapas:
+    pt: Etapas da pesquisa
+    en: Research stages
+  evidencias:
+    pt: Avaliações independentes
+    en: Independent evaluations
+  sem_refs:
+    pt: Não encontramos avaliação independente desta ferramenta.
+    en: We found no independent evaluation of this tool.
+  site:
+    pt: Site oficial
+    en: Official website
+  verificado:
+    pt: Verificado em
+    en: Checked on
+  empresa:
+    pt: Empresa
+    en: Company
+  relacao:
+    pt: Transparência
+    en: Disclosure
+  anterior:
+    pt: Etapa anterior
+    en: Previous stage
+  proxima:
+    pt: Próxima etapa
+    en: Next stage
+  voltar:
+    pt: Voltar ao guia
+    en: Back to the guide
+  n_ferramentas:
+    pt: ferramentas
+    en: tools
+  aviso_preco:
+    pt: Preços mudam com frequência; confira na página oficial antes de assinar.
+    en: Prices change often; check the official page before subscribing.
+paths:
+  pt: /pesquisa-com-ia/
+  en: /en/ai-in-research/
+sub:
+  ferramentas:
+    pt: ferramentas
+    en: tools
+  metodo:
+    pt: metodo
+    en: method

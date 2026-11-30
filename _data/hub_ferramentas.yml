@@ -1,0 +1,1844 @@
+# Hub "Pesquisa Científica com Uso de Inteligência Artificial": uma ficha por ferramenta.
+# Fonte: DIAGNOSTICO_FERRAMENTAS.md e ORIENTACOES_FERRAMENTAS.md (validadas por Ricardo em 29/11/2026).
+# evidencia: forte | moderada | limitada | sem. selos: códigos em hub.yml (selos). Páginas: python3 _tools/hub_paginas.py
+- id: chatgpt
+  slug: chatgpt
+  nome:
+    pt: ChatGPT
+    en: ChatGPT
+  empresa: OpenAI
+  site: https://chatgpt.com
+  grupo: gerais
+  etapas:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Plus US$ 20/mês. Valores de Go, Pro e Business não exibidos na página oficial. ChatGPT Edu para universidades, sob consulta.
+    en: Free tier with limits. Plus US$ 20/month. Go, Pro and Business prices not shown on the official page. ChatGPT Edu for universities, on request.
+  indicada:
+    pt: Gerar e refinar ideias, explicar conceitos e métodos, analisar dados com supervisão e rascunhar textos. A pesquisa profunda produziu o melhor rascunho de revisão narrativa num teste comparativo.
+    en: Generating and refining ideas, explaining concepts and methods, analysing data under supervision and drafting text. Its deep research mode produced the best narrative review draft in a comparative test.
+  cuidado:
+    pt: 'Ainda inventa de 20% a 38% das referências, conforme a versão e o tema, e erra metadados como DOI. Nunca use uma referência sem conferir na fonte. Nos planos pessoais o treino com seus dados vem ligado: desligue antes de enviar material inédito.'
+    en: 'It still fabricates 20% to 38% of references, depending on version and topic, and gets metadata such as DOIs wrong. Never use a reference without checking the source. On personal plans, training on your data is on by default: turn it off before uploading unpublished material.'
+  alternativa:
+    pt: Para trabalhar só com os seus documentos, Gemini Notebook. Para buscar artigos, Semantic Scholar ou Elicit.
+    en: To work only with your own documents, Gemini Notebook. To find papers, Semantic Scholar or Elicit.
+  refs:
+  - pt: 'Linardon, J.; Jarman, H. K.; McClure, Z.; Anderson, C.; Liu, C.; Messer, M. (2025). Influence of topic familiarity and prompt specificity on citation fabrication in mental health research using large language models: experimental study. JMIR Mental Health, 12, e80371.'
+    en: 'Linardon, J.; Jarman, H. K.; McClure, Z.; Anderson, C.; Liu, C.; Messer, M. (2025). Influence of topic familiarity and prompt specificity on citation fabrication in mental health research using large language models: experimental study. JMIR Mental Health, 12, e80371.'
+    link: https://doi.org/10.2196/80371
+    tipo: artigo
+  - pt: 'Güneş, Y. C.; Cesur, T.; Çamur, E. (2026). Evaluating the reference accuracy of large language models in radiology: a comparative study across subspecialties. Diagnostic and Interventional Radiology, 32(2), 173-181.'
+    en: 'Güneş, Y. C.; Cesur, T.; Çamur, E. (2026). Evaluating the reference accuracy of large language models in radiology: a comparative study across subspecialties. Diagnostic and Interventional Radiology, 32(2), 173-181.'
+    link: https://doi.org/10.4274/dir.2025.253101
+    tipo: artigo
+  - pt: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    en: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    link: https://doi.org/10.1515/jdis-2025-0326
+    tipo: artigo
+  - pt: 'Ong, A. Y.; Merle, D. A.; Wagner, S. K.; Keane, P. A. (2025). Exploring the dilemma of AI use in medical research and knowledge synthesis: a perspective on deep research tools. Journal of Medical Internet Research, 27, e75666.'
+    en: 'Ong, A. Y.; Merle, D. A.; Wagner, S. K.; Keane, P. A. (2025). Exploring the dilemma of AI use in medical research and knowledge synthesis: a perspective on deep research tools. Journal of Medical Internet Research, 27, e75666.'
+    link: https://doi.org/10.2196/75666
+    tipo: artigo
+- id: claude
+  slug: claude
+  nome:
+    pt: Claude
+    en: Claude
+  empresa: Anthropic
+  site: https://claude.com
+  grupo: gerais
+  etapas:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites, sem o modo Research. Pro US$ 17/mês no anual ou US$ 20 no mensal; Max US$ 100. Plano Team sem custo por 12 meses para cientistas em algumas áreas (elegibilidade do Brasil não informada).
+    en: Free tier with limits, without Research mode. Pro US$ 17/month billed yearly or US$ 20 monthly; Max US$ 100. Team plan at no cost for 12 months for scientists in some fields (eligibility of Brazil not stated).
+  indicada:
+    pt: Escrita longa e revisão de argumentos, leitura de documentos extensos e programação. Teve a melhor precisão de referências num estudo de radiologia e alta sensibilidade na triagem de revisão sistemática.
+    en: Long-form writing and argument review, reading long documents and programming. It had the best reference accuracy in a radiology study and high sensitivity when screening records for a systematic review.
+  cuidado:
+    pt: 'Os resultados variam muito entre versões: a gratuita inventou 64% das referências num teste multidisciplinar. Na triagem, gera mais falsos positivos. A pesquisa profunda não está no plano gratuito. Treino com dados nos planos pessoais é opcional: confira a configuração.'
+    en: 'Results vary widely across versions: the free version fabricated 64% of references in a multidisciplinary test. In screening it produces more false positives. Deep research is not in the free plan. Training on personal plans depends on a setting: check it.'
+  alternativa:
+    pt: Para referências, Consensus ou Semantic Scholar. Para código de análise, Claude Code.
+    en: For references, Consensus or Semantic Scholar. For analysis code, Claude Code.
+  refs:
+  - pt: 'Güneş, Y. C.; Cesur, T.; Çamur, E. (2026). Evaluating the reference accuracy of large language models in radiology: a comparative study across subspecialties. Diagnostic and Interventional Radiology, 32(2), 173-181.'
+    en: 'Güneş, Y. C.; Cesur, T.; Çamur, E. (2026). Evaluating the reference accuracy of large language models in radiology: a comparative study across subspecialties. Diagnostic and Interventional Radiology, 32(2), 173-181.'
+    link: https://doi.org/10.4274/dir.2025.253101
+    tipo: artigo
+  - pt: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    en: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    link: https://doi.org/10.1515/jdis-2025-0326
+    tipo: artigo
+  - pt: Oami, T.; Okada, Y.; Nakada, T. (2025). Optimal large language models to screen citations for systematic reviews. Research Synthesis Methods.
+    en: Oami, T.; Okada, Y.; Nakada, T. (2025). Optimal large language models to screen citations for systematic reviews. Research Synthesis Methods.
+    link: https://doi.org/10.1017/rsm.2025.10014
+    tipo: artigo
+- id: gemini
+  slug: gemini
+  nome:
+    pt: Gemini
+    en: Gemini
+  empresa: Google
+  site: https://gemini.google
+  grupo: gerais
+  etapas:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 8
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - reais
+  - estudantes
+  verificado_em: '2026-11-29'
+  preco:
+    pt: 'Gratuito com limites, com Deep Research. AI Plus R$ 24,99/mês; AI Pro R$ 96,99/mês. Universitários: 1 ano grátis do AI Plus, resgate até 31/12/2026.'
+    en: 'Free tier with limits, including Deep Research. AI Plus R$ 24.99/month; AI Pro R$ 96.99/month. University students: 1 year of AI Plus free, redeemable until 31 Dec 2026.'
+  indicada:
+    pt: Assistente geral com preço em reais e integração ao Google Workspace. Universitários têm 1 ano grátis do AI Plus (resgate até 31/12/2026). A pesquisa profunda gera relatórios bem organizados.
+    en: A general assistant priced in Brazilian reais and integrated with Google Workspace. University students get one year of AI Plus free (redeem by 31 Dec 2026). Its deep research reports are well organised.
+  cuidado:
+    pt: Falhou na atribuição de fontes em 76% das respostas sobre notícias num estudo internacional, e versões anteriores inventavam muitas referências (60,6% no 1.5 Pro; 12% numa versão mais recente). Revisões geradas tendem a ser rasas. Em contas pessoais, o treino depende da configuração do histórico.
+    en: It failed at source attribution in 76% of answers about news in an international study, and earlier versions fabricated many references (60.6% for 1.5 Pro; 12% for a later version). Generated reviews tend to be shallow. On personal accounts, training depends on the activity history setting.
+  alternativa:
+    pt: Conta institucional do Workspace for Education, que não treina com os dados. Para ler suas fontes, Gemini Notebook.
+    en: An institutional Workspace for Education account, which does not train on your data. To read your own sources, Gemini Notebook.
+  refs:
+  - pt: 'Güneş, Y. C.; Cesur, T.; Çamur, E. (2026). Evaluating the reference accuracy of large language models in radiology: a comparative study across subspecialties. Diagnostic and Interventional Radiology, 32(2), 173-181.'
+    en: 'Güneş, Y. C.; Cesur, T.; Çamur, E. (2026). Evaluating the reference accuracy of large language models in radiology: a comparative study across subspecialties. Diagnostic and Interventional Radiology, 32(2), 173-181.'
+    link: https://doi.org/10.4274/dir.2025.253101
+    tipo: artigo
+  - pt: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    en: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    link: https://doi.org/10.1515/jdis-2025-0326
+    tipo: artigo
+  - pt: 'European Broadcasting Union; BBC (2025). News Integrity in AI Assistants: an international PSM study.'
+    en: 'European Broadcasting Union; BBC (2025). News Integrity in AI Assistants: an international PSM study.'
+    link: https://www.ebu.ch/research/open/report/news-integrity-in-ai-assistants
+    tipo: guia
+  - pt: 'Ong, A. Y.; Merle, D. A.; Wagner, S. K.; Keane, P. A. (2025). Exploring the dilemma of AI use in medical research and knowledge synthesis: a perspective on deep research tools. Journal of Medical Internet Research, 27, e75666.'
+    en: 'Ong, A. Y.; Merle, D. A.; Wagner, S. K.; Keane, P. A. (2025). Exploring the dilemma of AI use in medical research and knowledge synthesis: a perspective on deep research tools. Journal of Medical Internet Research, 27, e75666.'
+    link: https://doi.org/10.2196/75666
+    tipo: artigo
+- id: copilot
+  slug: microsoft-copilot
+  nome:
+    pt: Microsoft Copilot
+    en: Microsoft Copilot
+  empresa: Microsoft
+  site: https://copilot.microsoft.com
+  grupo: gerais
+  etapas:
+  - 1
+  - 3
+  - 6
+  - 8
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - reais
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Microsoft 365 Personal R$ 51/mês; Premium R$ 109/mês, com o agente Researcher.
+    en: Free tier with limits. Microsoft 365 Personal R$ 51/month; Premium R$ 109/month, with the Researcher agent.
+  indicada:
+    pt: Quem já usa Microsoft 365 e tem conta institucional com proteção de dados, que é a versão recomendada por universidades. Útil para resumir e redigir documentos do próprio trabalho.
+    en: People who already use Microsoft 365 and have an institutional account with data protection, the version universities recommend. Useful for summarising and drafting your own work documents.
+  cuidado:
+    pt: A versão gratuita inventou todas as referências num teste multidisciplinar e mistura paráfrase com citação direta. O Deep Research do app de consumo foi descontinuado em 2026. Não use para buscar literatura.
+    en: The free version fabricated every reference in a multidisciplinary test and presents paraphrase as direct quotation. Deep Research in the consumer app was discontinued in 2026. Do not use it to search the literature.
+  alternativa:
+    pt: Para busca de literatura, Semantic Scholar, Elicit ou Consensus.
+    en: For literature search, Semantic Scholar, Elicit or Consensus.
+  refs:
+  - pt: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    en: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    link: https://doi.org/10.1515/jdis-2025-0326
+    tipo: artigo
+  - pt: 'Hendal, B.; Al-Alawi, S. A. (2026). Evaluating GenAI-mediated academic documentation: accuracy of quotations and references. Journal of Electronic Resources Librarianship.'
+    en: 'Hendal, B.; Al-Alawi, S. A. (2026). Evaluating GenAI-mediated academic documentation: accuracy of quotations and references. Journal of Electronic Resources Librarianship.'
+    link: https://doi.org/10.1080/1941126X.2026.2758106
+    tipo: artigo
+  - pt: McGill University IT Services (2024). Microsoft Copilot and general guidelines for using generative AI tools.
+    en: McGill University IT Services (2024). Microsoft Copilot and general guidelines for using generative AI tools.
+    link: https://www.mcgill.ca/it/article/microsoft-copilot-and-general-guidelines-using-generative-ai-tools
+    tipo: guia
+  - pt: Jaźwińska, K.; Chandrasekar, A. (2025). AI search has a citation problem. Columbia Journalism Review, Tow Center for Digital Journalism.
+    en: Jaźwińska, K.; Chandrasekar, A. (2025). AI search has a citation problem. Columbia Journalism Review, Tow Center for Digital Journalism.
+    link: https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php
+    tipo: imprensa
+- id: perplexity
+  slug: perplexity
+  nome:
+    pt: Perplexity
+    en: Perplexity
+  empresa: Perplexity AI
+  site: https://www.perplexity.ai
+  grupo: gerais
+  etapas:
+  - 1
+  - 2
+  - 3
+  - 8
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - estudantes
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites (1 Research por mês). Pro US$ 17/mês no anual. Education Pro US$ 10/mês para estudantes e educadores verificados.
+    en: Free tier with limits (1 Research a month). Pro US$ 17/month billed yearly. Education Pro US$ 10/month for verified students and educators.
+  indicada:
+    pt: Busca rápida na web com links, para localizar notícias, documentos oficiais e fontes originais. Foi o melhor buscador com IA para achar a fonte de notícias num teste.
+    en: Quick web search with links, to locate news, official documents and original sources. It was the best AI search engine at finding the source of news items in one test.
+  cuidado:
+    pt: Inventou ou errou 72% das referências acadêmicas num teste multidisciplinar e mistura artigos com literatura cinzenta. A pesquisa profunda saiu genérica. Não use como base de revisão de literatura.
+    en: It fabricated or got wrong 72% of academic references in a multidisciplinary test and mixes papers with grey literature. Its deep research was generic. Do not use it as the basis of a literature review.
+  alternativa:
+    pt: Para literatura científica, Consensus, Elicit ou Semantic Scholar.
+    en: For scholarly literature, Consensus, Elicit or Semantic Scholar.
+  refs:
+  - pt: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    en: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    link: https://doi.org/10.1515/jdis-2025-0326
+    tipo: artigo
+  - pt: 'De Caro, F. et al. (2026). Comparative evaluation of AI chatbots for medical research: cross-sectional observational study. JMIR Formative Research, 10, e103592.'
+    en: 'De Caro, F. et al. (2026). Comparative evaluation of AI chatbots for medical research: cross-sectional observational study. JMIR Formative Research, 10, e103592.'
+    link: https://doi.org/10.2196/103592
+    tipo: artigo
+  - pt: Jaźwińska, K.; Chandrasekar, A. (2025). AI search has a citation problem. Columbia Journalism Review, Tow Center for Digital Journalism.
+    en: Jaźwińska, K.; Chandrasekar, A. (2025). AI search has a citation problem. Columbia Journalism Review, Tow Center for Digital Journalism.
+    link: https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php
+    tipo: imprensa
+  - pt: 'Ong, A. Y.; Merle, D. A.; Wagner, S. K.; Keane, P. A. (2025). Exploring the dilemma of AI use in medical research and knowledge synthesis: a perspective on deep research tools. Journal of Medical Internet Research, 27, e75666.'
+    en: 'Ong, A. Y.; Merle, D. A.; Wagner, S. K.; Keane, P. A. (2025). Exploring the dilemma of AI use in medical research and knowledge synthesis: a perspective on deep research tools. Journal of Medical Internet Research, 27, e75666.'
+    link: https://doi.org/10.2196/75666
+    tipo: artigo
+- id: deepseek
+  slug: deepseek
+  nome:
+    pt: DeepSeek
+    en: DeepSeek
+  empresa: Hangzhou DeepSeek Artificial Intelligence Co., Ltd.
+  site: https://www.deepseek.com
+  grupo: gerais
+  etapas:
+  - 1
+  - 3
+  - 5
+  - 6
+  evidencia: moderada
+  selos:
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: A página oficial não informa se o chat é gratuito nem se há planos pagos; só a API tem preços publicados.
+    en: The official page does not say whether the chat is free or whether paid plans exist; only the API has published prices.
+  indicada:
+    pt: Raciocínio em problemas técnicos e matemáticos, com desempenho próximo a modelos pagos num estudo de raciocínio clínico. Não inventou referências num teste de 2025.
+    en: Reasoning on technical and mathematical problems, with performance close to paid models in a clinical reasoning study. It fabricated no references in a 2025 test.
+  cuidado:
+    pt: Os dados ficam armazenados na China e são usados para treino. Universidades restringiram o uso por risco de segurança. Não envie dados pessoais, de participantes ou pesquisa inédita.
+    en: Data are stored in China and used for training. Universities have restricted its use over security risks. Do not upload personal data, participant data or unpublished research.
+  alternativa:
+    pt: Para dados sensíveis, ferramentas que declaram não treinar ou contas institucionais.
+    en: For sensitive data, tools that state they do not train on your content, or institutional accounts.
+  refs:
+  - pt: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    en: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    link: https://doi.org/10.1515/jdis-2025-0326
+    tipo: artigo
+  - pt: Tordjman, M. et al. (2025). Comparative benchmarking of the DeepSeek large language model on medical tasks and clinical reasoning. Nature Medicine, 31(8), 2550-2555.
+    en: Tordjman, M. et al. (2025). Comparative benchmarking of the DeepSeek large language model on medical tasks and clinical reasoning. Nature Medicine, 31(8), 2550-2555.
+    link: https://doi.org/10.1038/s41591-025-03726-3
+    tipo: artigo
+  - pt: UNSW Sydney (2025). UNSW restricts the use of DeepSeek. Inside UNSW.
+    en: UNSW Sydney (2025). UNSW restricts the use of DeepSeek. Inside UNSW.
+    link: https://www.inside.unsw.edu.au/campus-life/unsw-restricts-the-use-deepseek
+    tipo: guia
+  - pt: Jaźwińska, K.; Chandrasekar, A. (2025). AI search has a citation problem. Columbia Journalism Review, Tow Center for Digital Journalism.
+    en: Jaźwińska, K.; Chandrasekar, A. (2025). AI search has a citation problem. Columbia Journalism Review, Tow Center for Digital Journalism.
+    link: https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php
+    tipo: imprensa
+- id: le-chat
+  slug: mistral-vibe
+  nome:
+    pt: Mistral Vibe (antigo Le Chat)
+    en: Mistral Vibe (formerly Le Chat)
+  empresa: Mistral AI
+  site: https://mistral.ai/products/vibe/
+  grupo: gerais
+  etapas:
+  - 1
+  - 2
+  - 3
+  - 5
+  - 6
+  evidencia: limitada
+  selos:
+  - gratuito-limites
+  - estudantes
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Pro US$ 14,99/mês. Plano Education com desconto (a página oficial mostra valores divergentes).
+    en: Free tier with limits. Pro US$ 14.99/month. Discounted Education plan (the official page shows conflicting prices).
+  indicada:
+    pt: Alternativa europeia de assistente geral, com plano pago mais barato que os concorrentes e pesquisa profunda no Pro.
+    en: A European general assistant, with a paid plan cheaper than competitors and deep research in Pro.
+  cuidado:
+    pt: 'A evidência independente é escassa e negativa: inventou parte das referências, indicou fontes muito antigas e repetiu desinformação em auditoria. Treino com dados vem ligado nos planos individuais.'
+    en: 'Independent evidence is scarce and negative: it fabricated some references, suggested very old sources and repeated misinformation in an audit. Training on your data is on by default for individual plans.'
+  alternativa:
+    pt: Para pesquisa acadêmica, os assistentes com melhor evidência ou as ferramentas de literatura.
+    en: For academic research, the assistants with stronger evidence or the literature tools.
+  refs:
+  - pt: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    en: 'Cabezas-Clavijo, A.; Sidorenko-Bautista, P. (2026). Assessing the performance of 8 AI chatbots in bibliographic reference retrieval: Grok and DeepSeek outperform ChatGPT, but none are entirely accurate. Journal of Data and Information Science (preprint arXiv:2505.18059, 2025).'
+    link: https://doi.org/10.1515/jdis-2025-0326
+    tipo: artigo
+  - pt: NewsGuard (2026). Mistral's Le Chat AI chatbot repeats falsehoods half the time when prompted on state-sponsored Iran war claims.
+    en: NewsGuard (2026). Mistral's Le Chat AI chatbot repeats falsehoods half the time when prompted on state-sponsored Iran war claims.
+    link: https://www.newsguardtech.com/special-reports/mistral-le-chat-ai-chatbot-repeats-falsehoods-half-the-time-when-prompted-on-state/
+    tipo: imprensa
+- id: notebooklm
+  slug: gemini-notebook
+  nome:
+    pt: Gemini Notebook (antigo NotebookLM)
+    en: Gemini Notebook (formerly NotebookLM)
+  empresa: Google
+  site: https://notebook.google
+  grupo: gerais
+  etapas:
+  - 2
+  - 3
+  - 6
+  - 8
+  evidencia: moderada
+  selos:
+  - gratuito
+  - estudantes
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: 'Gratuito: até 100 cadernos com 50 fontes cada. Limites maiores nos planos Google AI (a partir de R$ 24,99/mês).'
+    en: 'Free: up to 100 notebooks with 50 sources each. Higher limits on Google AI plans (from R$ 24.99/month).'
+  indicada:
+    pt: Ler e cruzar os seus próprios documentos (artigos, relatórios, transcrições) com respostas que citam o trecho exato. Foi muito mais preciso que assistentes gerais quando ancorado nas fontes (86% contra 39%). Bom para estudar e preparar aulas.
+    en: Reading and cross-checking your own documents (papers, reports, transcripts) with answers that cite the exact passage. It was far more accurate than general assistants when grounded in the sources (86% against 39%). Good for study and lesson preparation.
+  cuidado:
+    pt: Ainda erra, sobretudo em perguntas que fogem do material enviado, e é fraco para sintetizar teoria a partir de muitos documentos. A evidência publicada se limita a radiologia.
+    en: It still makes mistakes, especially on questions beyond the uploaded material, and it is weak at synthesising theory across many documents. Published evidence is limited to radiology.
+  alternativa:
+    pt: Para buscar artigos novos, Semantic Scholar ou Elicit.
+    en: To find new papers, Semantic Scholar or Elicit.
+  refs:
+  - pt: Tozuka, R.; Johno, H.; Amakawa, A.; Sato, J. et al. (2025). Application of NotebookLM, a large language model with retrieval-augmented generation, for lung cancer staging. Japanese Journal of Radiology, 43(4), 706-712.
+    en: Tozuka, R.; Johno, H.; Amakawa, A.; Sato, J. et al. (2025). Application of NotebookLM, a large language model with retrieval-augmented generation, for lung cancer staging. Japanese Journal of Radiology, 43(4), 706-712.
+    link: https://doi.org/10.1007/s11604-024-01705-1
+    tipo: artigo
+  - pt: 'Johno, H.; Johno, Y.; Amakawa, A.; Sato, J.; Tozuka, R. et al. (2026). Enhancing pancreatic cancer staging with large language models: the role of retrieval-augmented generation. Radiological Physics and Technology.'
+    en: 'Johno, H.; Johno, Y.; Amakawa, A.; Sato, J.; Tozuka, R. et al. (2026). Enhancing pancreatic cancer staging with large language models: the role of retrieval-augmented generation. Radiological Physics and Technology.'
+    link: https://doi.org/10.1007/s12194-026-01026-0
+    tipo: artigo
+  - pt: University of Sheffield (2026). How to use generative AI for reading and note taking. Study skills hub.
+    en: University of Sheffield (2026). How to use generative AI for reading and note taking. Study skills hub.
+    link: https://sheffield.ac.uk/study-skills/digital/generative-ai/reading-note-taking
+    tipo: guia
+- id: elicit
+  slug: elicit
+  nome:
+    pt: Elicit
+    en: Elicit
+  empresa: Elicit, Inc.
+  site: https://elicit.com
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  - 3
+  - 4
+  evidencia: forte
+  selos:
+  - gratuito
+  - preco-academico
+  verificado_em: '2026-11-29'
+  preco:
+    pt: 'Gratuito (Basic, busca ilimitada). Tabela acadêmica: Plus US$ 11/mês no anual ou US$ 19 no mensal; Pro US$ 39 ou US$ 69.'
+    en: 'Free (Basic, unlimited search). Academic pricing: Plus US$ 11/month billed yearly or US$ 19 monthly; Pro US$ 39 or US$ 69.'
+  indicada:
+    pt: Busca preliminar com resultados mais precisos que buscas booleanas, extração de dados em tabelas e apoio como segundo revisor em revisões sistemáticas.
+    en: Preliminary searches with more precise results than Boolean searches, data extraction into tables and support as a second reviewer in systematic reviews.
+  cuidado:
+    pt: 'Encontrou só 33% a 40% dos estudos de uma busca sistemática tradicional: não substitui a busca em bases. Extração incompleta em variáveis complexas e avaliação de risco de viés sem concordância com humanos. Compromisso de não treinar só no Enterprise.'
+    en: 'It found only 33% to 40% of the studies retrieved by a traditional systematic search: it does not replace database searching. Extraction is incomplete for complex variables, and its risk-of-bias assessment did not agree with human reviewers. A no-training commitment applies only to Enterprise.'
+  alternativa:
+    pt: Para busca completa, as bases tradicionais (Scopus, Web of Science, PubMed) com estratégia documentada.
+    en: For a complete search, traditional databases (Scopus, Web of Science, PubMed) with a documented strategy.
+  refs:
+  - pt: Lau, O.; Golder, S. (2025). Comparison of Elicit AI and traditional literature searching in evidence syntheses using four case studies. Cochrane Evidence Synthesis and Methods, 3(6), e70050.
+    en: Lau, O.; Golder, S. (2025). Comparison of Elicit AI and traditional literature searching in evidence syntheses using four case studies. Cochrane Evidence Synthesis and Methods, 3(6), e70050.
+    link: https://doi.org/10.1002/cesm.70050
+    tipo: artigo
+  - pt: 'Bianchi, J.; Hirt, J.; Vogt, M.; Vetsch, J. (2025). Data extractions using a large language model (Elicit) and human reviewers in randomized controlled trials: a systematic comparison. Cochrane Evidence Synthesis and Methods, 3(4), e70033.'
+    en: 'Bianchi, J.; Hirt, J.; Vogt, M.; Vetsch, J. (2025). Data extractions using a large language model (Elicit) and human reviewers in randomized controlled trials: a systematic comparison. Cochrane Evidence Synthesis and Methods, 3(4), e70033.'
+    link: https://doi.org/10.1002/cesm.70033
+    tipo: artigo
+  - pt: 'Hilkenmeier, F.; Pelzer, M.; Stierle, C. M. G.; Fink-Lamotte, J. (2025). Evaluating the AI tool Elicit as a semi-automated second reviewer for data extraction in systematic reviews: a proof-of-concept. Social Science Computer Review.'
+    en: 'Hilkenmeier, F.; Pelzer, M.; Stierle, C. M. G.; Fink-Lamotte, J. (2025). Evaluating the AI tool Elicit as a semi-automated second reviewer for data extraction in systematic reviews: a proof-of-concept. Social Science Computer Review.'
+    link: https://doi.org/10.1177/08944393251404052
+    tipo: artigo
+  - pt: Wong, C.; Macleod, M. R.; Khalid, H. et al. (2026). Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews. MetaArXiv (preprint).
+    en: Wong, C.; Macleod, M. R.; Khalid, H. et al. (2026). Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews. MetaArXiv (preprint).
+    link: https://doi.org/10.31222/osf.io/cyu3m_v1
+    tipo: preprint
+- id: consensus
+  slug: consensus
+  nome:
+    pt: Consensus
+    en: Consensus
+  empresa: Consensus
+  site: https://consensus.app
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  - 3
+  evidencia: forte
+  selos:
+  - gratuito-limites
+  - preco-academico
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Pro US$ 12/mês no anual ou US$ 20 no mensal. Até 40% de desconto para estudantes e docentes.
+    en: Free tier with limits. Pro US$ 12/month billed yearly or US$ 20 monthly. Up to 40% off for students and faculty.
+  indicada:
+    pt: Perguntas fechadas sobre o que a literatura diz, com bons resultados no topo da lista e resistência a inventar referências.
+    en: Closed questions about what the literature says, with good results at the top of the list and resistance to fabricating references.
+  cuidado:
+    pt: Respostas clínicas totalmente corretas em pouco mais da metade das perguntas testadas. O Consensus Meter pode contradizer o texto e ignora a qualidade dos estudos. Cobertura fraca em ciências sociais e humanidades.
+    en: Clinical answers were fully correct in just over half of the questions tested. The Consensus Meter can contradict the text and ignores study quality. Coverage is weak in the social sciences and humanities.
+  alternativa:
+    pt: Para ciências sociais e humanidades, Semantic Scholar e bases da área.
+    en: For the social sciences and humanities, Semantic Scholar and field-specific databases.
+  refs:
+  - pt: 'Zarea Gavgani, V.; Mahami Oskouei, M.; Bazdar, S.; Oghbatalab, M. (2026). Optimizing scholarly literature search: a comparative study of relevance and evidence quality across AI-powered, semantic, and traditional search engines. Information Discovery and Delivery.'
+    en: 'Zarea Gavgani, V.; Mahami Oskouei, M.; Bazdar, S.; Oghbatalab, M. (2026). Optimizing scholarly literature search: a comparative study of relevance and evidence quality across AI-powered, semantic, and traditional search engines. Information Discovery and Delivery.'
+    link: https://doi.org/10.1108/IDD-02-2026-0049
+    tipo: artigo
+  - pt: 'Ali, M. J.; Korn, B. S. (2026). Medical literature-specific artificial intelligence: analyzing the performance of OpenEvidence, Heidi Evidence, Consensus, and PubMed.ai in the context of lacrimal drainage disorders. Ophthalmic Plastic and Reconstructive Surgery.'
+    en: 'Ali, M. J.; Korn, B. S. (2026). Medical literature-specific artificial intelligence: analyzing the performance of OpenEvidence, Heidi Evidence, Consensus, and PubMed.ai in the context of lacrimal drainage disorders. Ophthalmic Plastic and Reconstructive Surgery.'
+    link: https://doi.org/10.1097/IOP.0000000000003302
+    tipo: artigo
+  - pt: 'Faix, A. (2025). Consensus: using AI to analyze scientific literature. Library Trends, 73(3), 344-354 (resenha).'
+    en: 'Faix, A. (2025). Consensus: using AI to analyze scientific literature. Library Trends, 73(3), 344-354 (review).'
+    link: https://doi.org/10.1353/lib.2025.a961198
+    tipo: artigo
+  - pt: Jarry, J. (2025). AI comes for academics. Can we rely on it? Office for Science and Society, McGill University (19 set. 2025).
+    en: Jarry, J. (2025). AI comes for academics. Can we rely on it? Office for Science and Society, McGill University (19 set. 2025).
+    link: https://www.mcgill.ca/oss/article/critical-thinking-technology/ai-comes-academics-can-we-rely-it
+    tipo: imprensa
+- id: scispace
+  slug: scispace
+  nome:
+    pt: SciSpace
+    en: SciSpace
+  empresa: PubGenius Inc.
+  site: https://scispace.com
+  grupo: literatura
+  etapas:
+  - 2
+  - 3
+  - 6
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - relacao
+  relacao:
+    pt: Ricardo Limongi ministrou, em 25/11/2026, um workshop com o Agente SciSpace.
+    en: On 25 Nov 2026, Ricardo Limongi taught a workshop using the SciSpace Agent.
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com 100 créditos mensais do agente. Premium US$ 12/mês no anual ou US$ 20 no mensal.
+    en: Free with 100 monthly agent credits. Premium US$ 12/month billed yearly or US$ 20 monthly.
+  indicada:
+    pt: Leitura assistida de artigos e explicação de trechos, e extração de dados quantitativos, com boa acurácia num estudo pequeno. O agente organiza fluxos de pesquisa em várias etapas.
+    en: Assisted reading of papers, explanation of passages and quantitative data extraction, with good accuracy in a small study. Its agent organises multi-step research workflows.
+  cuidado:
+    pt: 'As avaliações independentes são mais negativas que positivas: falhas de exportação inviabilizaram o uso na replicação de revisões sistemáticas, a busca na versão GPT foi considerada inaceitável e as respostas são lentas. Compromisso de não treinar só para conteúdo enviado via API.'
+    en: 'Independent evaluations are more negative than positive: export failures ruled it out of a systematic review replication, the search in its GPT version was rated unacceptable and responses are slow. A no-training commitment covers only content sent through the API.'
+  alternativa:
+    pt: Para busca, Semantic Scholar ou Elicit. Para ler seus PDFs, Gemini Notebook.
+    en: For search, Semantic Scholar or Elicit. To read your PDFs, Gemini Notebook.
+  refs:
+  - pt: Wong, C.; Macleod, M. R.; Khalid, H. et al. (2026). Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews. MetaArXiv (preprint).
+    en: Wong, C.; Macleod, M. R.; Khalid, H. et al. (2026). Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews. MetaArXiv (preprint).
+    link: https://doi.org/10.31222/osf.io/cyu3m_v1
+    tipo: preprint
+  - pt: 'Aggarwal, M.; Kharay, S. S.; Bansal, P. et al. (2026). Evaluation of output of AI models ScholarAI and SciSpace: implications for use of generative artificial intelligence models as research assistants. The Journal of Community Health Management, 13(2), 51-56.'
+    en: 'Aggarwal, M.; Kharay, S. S.; Bansal, P. et al. (2026). Evaluation of output of AI models ScholarAI and SciSpace: implications for use of generative artificial intelligence models as research assistants. The Journal of Community Health Management, 13(2), 51-56.'
+    link: https://doi.org/10.18231/j.jchm.17551.1781068642
+    tipo: artigo
+  - pt: Shi, B.; Zhang, H.; Zhang, L. (2026). Assessing the accuracy of DeepSeek and SciSpace for automated data extraction in environmental meta-analysis. Artificial Intelligence in Applied Sciences, 2(1), 103-108.
+    en: Shi, B.; Zhang, H.; Zhang, L. (2026). Assessing the accuracy of DeepSeek and SciSpace for automated data extraction in environmental meta-analysis. Artificial Intelligence in Applied Sciences, 2(1), 103-108.
+    link: https://doi.org/10.69882/adba.ai.2026023
+    tipo: artigo
+  - pt: Jarry, J. (2025). AI comes for academics. Can we rely on it? Office for Science and Society, McGill University (19 set. 2025).
+    en: Jarry, J. (2025). AI comes for academics. Can we rely on it? Office for Science and Society, McGill University (19 set. 2025).
+    link: https://www.mcgill.ca/oss/article/critical-thinking-technology/ai-comes-academics-can-we-rely-it
+    tipo: imprensa
+- id: semantic-scholar
+  slug: semantic-scholar
+  nome:
+    pt: Semantic Scholar
+    en: Semantic Scholar
+  empresa: Ai2 (Allen Institute for AI), instituto sem fins lucrativos
+  site: https://www.semanticscholar.org
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  - 3
+  evidencia: forte
+  selos:
+  - gratuito
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Totalmente gratuito, sem planos pagos.
+    en: Entirely free, with no paid plans.
+  indicada:
+    pt: Ponto de partida gratuito para buscar literatura em todas as áreas, com cobertura muito alta e resultados recentes. É a base de várias outras ferramentas.
+    en: A free starting point for literature searches in every field, with very high coverage and recent results. It is the underlying database of several other tools.
+  cuidado:
+    pt: Metadados menos completos que OpenAlex e Dimensions, e possível exposição a publicações fraudulentas por coletar a web aberta. Resumos TLDR só em computação e biomedicina.
+    en: Metadata are less complete than in OpenAlex and Dimensions, and it may be exposed to fraudulent publications because it harvests the open web. TLDR summaries exist only in computer science and biomedicine.
+  alternativa:
+    pt: Para metadados completos, OpenAlex ou as bases do Portal CAPES.
+    en: For complete metadata, OpenAlex or the databases in the CAPES Journal Portal.
+  refs:
+  - pt: Rajit, D.; McDonald, S. J.; Tay, C. T.; Du, L.; Enticott, J.; Teede, H. J. (2025). Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance. Journal of Clinical Epidemiology, 183, 111789.
+    en: Rajit, D.; McDonald, S. J.; Tay, C. T.; Du, L.; Enticott, J.; Teede, H. J. (2025). Assessing the coverage of PubMed, Embase, OpenAlex, and Semantic Scholar for automated single-database searches in living guideline evidence surveillance. Journal of Clinical Epidemiology, 183, 111789.
+    link: https://doi.org/10.1016/j.jclinepi.2025.111789
+    tipo: artigo
+  - pt: Delgado-Quirós, L.; Ortega, J. L. (2024). Completeness degree of publication metadata in eight free-access scholarly databases. Quantitative Science Studies, 5(1), 31-49.
+    en: Delgado-Quirós, L.; Ortega, J. L. (2024). Completeness degree of publication metadata in eight free-access scholarly databases. Quantitative Science Studies, 5(1), 31-49.
+    link: https://doi.org/10.1162/qss_a_00286
+    tipo: artigo
+  - pt: 'Zarea Gavgani, V.; Mahami Oskouei, M.; Bazdar, S.; Oghbatalab, M. (2026). Optimizing scholarly literature search: a comparative study of relevance and evidence quality across AI-powered, semantic, and traditional search engines. Information Discovery and Delivery.'
+    en: 'Zarea Gavgani, V.; Mahami Oskouei, M.; Bazdar, S.; Oghbatalab, M. (2026). Optimizing scholarly literature search: a comparative study of relevance and evidence quality across AI-powered, semantic, and traditional search engines. Information Discovery and Delivery.'
+    link: https://doi.org/10.1108/IDD-02-2026-0049
+    tipo: artigo
+  - pt: 'University of Toronto Libraries (s.d., consultado em 2026). Comprehensive searching: AI search tools. Guia da biblioteca.'
+    en: 'University of Toronto Libraries (n.d., accessed 2026). Comprehensive searching: AI search tools. Library guide.'
+    link: https://guides.library.utoronto.ca/comprehensivesearching/aisearch
+    tipo: guia
+- id: scite
+  slug: scite
+  nome:
+    pt: Scite
+    en: Scite
+  empresa: Research Solutions
+  site: https://scite.ai
+  grupo: literatura
+  etapas:
+  - 2
+  - 3
+  - 6
+  evidencia: moderada
+  selos:
+  - teste
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Sem plano gratuito, só teste de 7 dias. Basic US$ 12/mês e Pro US$ 40/mês, com cobrança anual.
+    en: No free plan, only a 7-day trial. Basic US$ 12/month and Pro US$ 40/month, billed yearly.
+  indicada:
+    pt: Ver em que contexto um artigo é citado e checar se uma referência foi contestada ou retratada antes de citar.
+    en: Seeing the context in which a paper is cited and checking whether a reference has been disputed or retracted before you cite it.
+  cuidado:
+    pt: A classificação automática de citações (apoio, contraste) teve baixa acurácia frente a humanos e rotula quase tudo como menção. Sem plano gratuito permanente.
+    en: Automatic citation classification (supporting, contrasting) had low accuracy against human coders and labels almost everything as a mention. There is no permanent free plan.
+  alternativa:
+    pt: Para retratações, o Retraction Watch integrado ao Zotero, gratuito.
+    en: For retractions, the Retraction Watch alerts built into Zotero, free of charge.
+  refs:
+  - pt: 'Bakker, C.; Theis-Mahon, N.; Brown, S. J. (2023). Evaluating the accuracy of scite, a smart citation index. Hypothesis: Research Journal for Health Information Professionals, 35(2).'
+    en: 'Bakker, C.; Theis-Mahon, N.; Brown, S. J. (2023). Evaluating the accuracy of scite, a smart citation index. Hypothesis: Research Journal for Health Information Professionals, 35(2).'
+    link: https://doi.org/10.18060/26528
+    tipo: artigo
+  - pt: 'Hunter, R. L.; Booth, A.; Wood, L. (2026). Searching smarter, not harder: leveraging AI to enhance literature searches for theory-driven reviews. A methodological case study. BMC Medical Research Methodology, 26, 82.'
+    en: 'Hunter, R. L.; Booth, A.; Wood, L. (2026). Searching smarter, not harder: leveraging AI to enhance literature searches for theory-driven reviews. A methodological case study. BMC Medical Research Methodology, 26, 82.'
+    link: https://doi.org/10.1186/s12874-026-02814-3
+    tipo: artigo
+  - pt: Archambault, S. G.; Rincón, J. J. (2024). An evaluation of cutting-edge AI research tools using the REACT framework. Computers in Libraries, 44(8).
+    en: Archambault, S. G.; Rincón, J. J. (2024). An evaluation of cutting-edge AI research tools using the REACT framework. Computers in Libraries, 44(8).
+    link: https://www.infotoday.com/cilmag/oct24/Archambault-Rincon--An-Evaluation-of-Cutting-Edge-AI-Research-Tools-Using-the-REACT-Framework.shtml
+    tipo: imprensa
+- id: researchrabbit
+  slug: researchrabbit
+  nome:
+    pt: ResearchRabbit
+    en: ResearchRabbit
+  empresa: Litmap Limited
+  site: https://www.researchrabbit.ai
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  evidencia: moderada
+  selos:
+  - gratuito
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito, com busca e coleções ilimitadas. RR+ US$ 10/mês no anual, com desconto por país.
+    en: Free, with unlimited search and collections. RR+ US$ 10/month billed yearly, with country discounts.
+  indicada:
+    pt: Explorar redes de citação e coautoria para descobrir trabalhos e grupos relacionados a partir de artigos semente, de graça.
+    en: Exploring citation and co-authorship networks to find related work and groups from seed papers, free of charge.
+  cuidado:
+    pt: Algoritmo de recomendação opaco e cobertura limitada em temas recentes ou de nicho. Não serve como busca replicável para revisão sistemática.
+    en: The recommendation algorithm is opaque and coverage is limited for recent or niche topics. It is not a replicable search for systematic reviews.
+  alternativa:
+    pt: Litmaps ou Connected Papers, com o mesmo cuidado.
+    en: Litmaps or Connected Papers, with the same caution.
+  refs:
+  - pt: Cole, V.; Boutet, M. (2023). ResearchRabbit (resenha de produto). Journal of the Canadian Health Libraries Association, 44, 43-47.
+    en: Cole, V.; Boutet, M. (2023). ResearchRabbit (product review). Journal of the Canadian Health Libraries Association, 44, 43-47.
+    link: https://doi.org/10.29173/jchla29699
+    tipo: artigo
+  - pt: 'Luong, H. T. (2025). Enhancing criminology and criminal justice research with artificial intelligence: a case study of ResearchRabbit for discovering and visualising literature. Journal of Criminal Justice Education, 37(2), 203-231.'
+    en: 'Luong, H. T. (2025). Enhancing criminology and criminal justice research with artificial intelligence: a case study of ResearchRabbit for discovering and visualising literature. Journal of Criminal Justice Education, 37(2), 203-231.'
+    link: https://doi.org/10.1080/10511253.2025.2580981
+    tipo: artigo
+  - pt: Archambault, S. G.; Rincón, J. J. (2024). An evaluation of cutting-edge AI research tools using the REACT framework. Computers in Libraries, 44(8).
+    en: Archambault, S. G.; Rincón, J. J. (2024). An evaluation of cutting-edge AI research tools using the REACT framework. Computers in Libraries, 44(8).
+    link: https://www.infotoday.com/cilmag/oct24/Archambault-Rincon--An-Evaluation-of-Cutting-Edge-AI-Research-Tools-Using-the-REACT-Framework.shtml
+    tipo: imprensa
+  - pt: 'University of Bristol Library (s.d., consultado em 2026). AI and the library: citation network tools. Guia da biblioteca.'
+    en: 'University of Bristol Library (n.d., accessed 2026). AI and the library: citation network tools. Library guide.'
+    link: https://bristol.libguides.com/ai-and-the-library/citation-network-tools
+    tipo: guia
+- id: connected-papers
+  slug: connected-papers
+  nome:
+    pt: Connected Papers
+    en: Connected Papers
+  empresa: Connected Papers
+  site: https://www.connectedpapers.com
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - preco-academico
+  verificado_em: '2026-11-29'
+  preco:
+    pt: 'Gratuito: 5 grafos por mês. Academic US$ 36/ano. Programa de bolsas para quem não pode pagar.'
+    en: 'Free: 5 graphs a month. Academic US$ 36/year. Scholarship programme for those who cannot pay.'
+  indicada:
+    pt: Visualizar rapidamente artigos conceitualmente próximos a um artigo central, com interface simples.
+    en: Quickly visualising papers conceptually close to a central paper, with a simple interface.
+  cuidado:
+    pt: Não recuperou todos os estudos de quatro revisões PRISMA e favorece artigos muito citados. Não gera busca replicável.
+    en: It did not retrieve all the studies of four PRISMA reviews and favours highly cited papers. It does not produce a replicable search.
+  alternativa:
+    pt: ResearchRabbit, gratuito e sem limite de grafos.
+    en: ResearchRabbit, free and without a graph limit.
+  refs:
+  - pt: 'Meliante, L. A.; Coco, G.; Rabiolo, A.; De Cillà, S.; Manni, G. (2025). Evaluation of AI tools versus the PRISMA method for literature search, data extraction, and study composition in glaucoma systematic reviews: content analysis. JMIR AI, 4, e68592.'
+    en: 'Meliante, L. A.; Coco, G.; Rabiolo, A.; De Cillà, S.; Manni, G. (2025). Evaluation of AI tools versus the PRISMA method for literature search, data extraction, and study composition in glaucoma systematic reviews: content analysis. JMIR AI, 4, e68592.'
+    link: https://doi.org/10.2196/68592
+    tipo: artigo
+  - pt: Archambault, S. G.; Rincón, J. J. (2024). An evaluation of cutting-edge AI research tools using the REACT framework. Computers in Libraries, 44(8).
+    en: Archambault, S. G.; Rincón, J. J. (2024). An evaluation of cutting-edge AI research tools using the REACT framework. Computers in Libraries, 44(8).
+    link: https://www.infotoday.com/cilmag/oct24/Archambault-Rincon--An-Evaluation-of-Cutting-Edge-AI-Research-Tools-Using-the-REACT-Framework.shtml
+    tipo: imprensa
+  - pt: 'University of Bristol Library (s.d., consultado em 2026). AI and the library: citation network tools. Guia da biblioteca.'
+    en: 'University of Bristol Library (n.d., accessed 2026). AI and the library: citation network tools. Library guide.'
+    link: https://bristol.libguides.com/ai-and-the-library/citation-network-tools
+    tipo: guia
+- id: litmaps
+  slug: litmaps
+  nome:
+    pt: Litmaps
+    en: Litmaps
+  empresa: Litmap Limited
+  site: https://www.litmaps.com
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - preco-academico
+  verificado_em: '2026-11-29'
+  preco:
+    pt: 'Gratuito: 2 mapas. Pro Education US$ 10/mês no anual ou US$ 12,50 no mensal.'
+    en: 'Free: 2 maps. Pro Education US$ 10/month billed yearly or US$ 12.50 monthly.'
+  indicada:
+    pt: Mapear a literatura combinando citações e similaridade de texto, com alertas de novos artigos e integração com o Zotero. Há protocolo publicado no Brasil para uso auditável.
+    en: Mapping the literature by combining citations and text similarity, with alerts for new papers and Zotero integration. A protocol for auditable use has been published in Brazil.
+  cuidado:
+    pt: Algoritmo opaco, viés a favor de trabalhos muito citados e contra os recentes. Não substitui a busca de revisão sistemática.
+    en: Opaque algorithm, biased towards highly cited work and against recent work. It does not replace a systematic review search.
+  alternativa:
+    pt: ResearchRabbit, gratuito.
+    en: ResearchRabbit, free.
+  refs:
+  - pt: 'Ribeiro, E. A. W. (2026). Litmaps como ferramenta para mapeamento de literatura científica: protocolo de rede de citações, saturação temática e medidas de transparência. Texto Livre, 19, e63455.'
+    en: 'Ribeiro, E. A. W. (2026). Litmaps como ferramenta para mapeamento de literatura científica: protocolo de rede de citações, saturação temática e medidas de transparência. Texto Livre, 19, e63455.'
+    link: https://doi.org/10.1590/1983-3652.2026.63455
+    tipo: artigo
+  - pt: Archambault, S. G.; Rincón, J. J. (2024). An evaluation of cutting-edge AI research tools using the REACT framework. Computers in Libraries, 44(8).
+    en: Archambault, S. G.; Rincón, J. J. (2024). An evaluation of cutting-edge AI research tools using the REACT framework. Computers in Libraries, 44(8).
+    link: https://www.infotoday.com/cilmag/oct24/Archambault-Rincon--An-Evaluation-of-Cutting-Edge-AI-Research-Tools-Using-the-REACT-Framework.shtml
+    tipo: imprensa
+  - pt: 'University of Bristol Library (s.d., consultado em 2026). AI and the library: citation network tools. Guia da biblioteca.'
+    en: 'University of Bristol Library (n.d., accessed 2026). AI and the library: citation network tools. Library guide.'
+    link: https://bristol.libguides.com/ai-and-the-library/citation-network-tools
+    tipo: guia
+- id: undermind
+  slug: undermind
+  nome:
+    pt: Undermind
+    en: Undermind
+  empresa: Undermind AI, Inc.
+  site: https://www.undermind.ai
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  - 3
+  evidencia: limitada
+  selos:
+  - gratuito-limites
+  - preco-academico
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Academic Pro US$ 16/mês no anual.
+    en: Free tier with limits. Academic Pro US$ 16/month billed yearly.
+  indicada:
+    pt: Começar buscas complexas e achar artigos semente, seguindo trilhas de citação e estimando quantos artigos relevantes existem.
+    en: Starting complex searches and finding seed papers by following citation trails and estimating how many relevant papers exist.
+  cuidado:
+    pt: A estratégia de busca não pode ser reproduzida nem relatada, é lento e os termos permitem usar seu conteúdo, de forma desidentificada, para desenvolver IA. Não há medição independente publicada da sensibilidade.
+    en: The search strategy cannot be reproduced or reported, it is slow, and its terms allow your content to be used, de-identified, to develop AI. No independent measurement of its sensitivity has been published.
+  alternativa:
+    pt: Elicit, com evidência mais sólida.
+    en: Elicit, which has stronger evidence.
+  refs:
+  - pt: 'Giustini, D. (2025). Product review: Undermind.ai. Journal of the Canadian Health Libraries Association, 46, 42-46 (resenha).'
+    en: 'Giustini, D. (2025). Product review: Undermind.ai. Journal of the Canadian Health Libraries Association, 46, 42-46 (review).'
+    link: https://doi.org/10.29173/jchla29854
+    tipo: artigo
+  - pt: 'Hunter, R. L.; Booth, A.; Wood, L. (2026). Searching smarter, not harder: leveraging AI to enhance literature searches for theory-driven reviews. A methodological case study. BMC Medical Research Methodology, 26, 82.'
+    en: 'Hunter, R. L.; Booth, A.; Wood, L. (2026). Searching smarter, not harder: leveraging AI to enhance literature searches for theory-driven reviews. A methodological case study. BMC Medical Research Methodology, 26, 82.'
+    link: https://doi.org/10.1186/s12874-026-02814-3
+    tipo: artigo
+  - pt: Wang, V.; Tay, A. (2025). Scopus AI now available. SMU Libraries, Singapore Management University (10 abr. 2025).
+    en: Wang, V.; Tay, A. (2025). Scopus AI now available. SMU Libraries, Singapore Management University (10 abr. 2025).
+    link: https://library.smu.edu.sg/topics-insights/scopus-ai-now-available
+    tipo: guia
+- id: scopus-ai
+  slug: scopus-ai
+  nome:
+    pt: Scopus AI
+    en: Scopus AI
+  empresa: Elsevier
+  site: https://www.elsevier.com/products/scopus/scopus-ai
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  - 3
+  evidencia: moderada
+  selos:
+  - institucional
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Só por assinatura institucional, preço não divulgado. O Scopus está no Portal CAPES, mas não há confirmação de acesso ao Scopus AI.
+    en: Institutional subscription only, price not published. Scopus is in the CAPES Journal Portal, but access to Scopus AI is not confirmed.
+  indicada:
+    pt: 'Quem tem acesso institucional ao Scopus: respostas ancoradas em literatura revisada por pares, preferidas pelos usuários num teste de biblioteca.'
+    en: 'People with institutional access to Scopus: answers grounded in peer-reviewed literature, preferred by users in a library trial.'
+  cuidado:
+    pt: Baixa reprodutibilidade (a resposta muda com a forma da pergunta) e limitação ao que o Scopus indexa. Não há confirmação de acesso pelo Portal CAPES.
+    en: Low reproducibility (the answer changes with how the question is worded) and limited to what Scopus indexes.
+  alternativa:
+    pt: Elicit ou Consensus, sem depender de assinatura.
+    en: Elicit or Consensus, without a subscription.
+  refs:
+  - pt: 'Ciule, I. S.; Cordoș, A.-A.; Ciocan, R. A.; Ciocan, A.; Muntean, M. V.; Gherman, C. (2025). Evaluating Scopus AI versus traditional searches for literature review about prepectoral breast reconstruction: an exploratory study. Medical Sciences, 13(4), 211.'
+    en: 'Ciule, I. S.; Cordoș, A.-A.; Ciocan, R. A.; Ciocan, A.; Muntean, M. V.; Gherman, C. (2025). Evaluating Scopus AI versus traditional searches for literature review about prepectoral breast reconstruction: an exploratory study. Medical Sciences, 13(4), 211.'
+    link: https://doi.org/10.3390/medsci13040211
+    tipo: artigo
+  - pt: 'Nogueira, L. A. (2025). Chatbots and scholarly databases: impressions from trying out Scopus AI. Information Technology and Libraries, 44(1) (ensaio).'
+    en: 'Nogueira, L. A. (2025). Chatbots and scholarly databases: impressions from trying out Scopus AI. Information Technology and Libraries, 44(1) (essay).'
+    link: https://doi.org/10.5860/ital.v44i1.17116
+    tipo: artigo
+  - pt: 'Kubacka, T. (2024). Guest post: there is more to reliable chatbots than providing scientific references. The case of ScopusAI. The Scholarly Kitchen (21 fev. 2024).'
+    en: 'Kubacka, T. (2024). Guest post: there is more to reliable chatbots than providing scientific references. The case of ScopusAI. The Scholarly Kitchen (21 fev. 2024).'
+    link: https://scholarlykitchen.sspnet.org/2024/02/21/guest-post-there-is-more-to-reliable-chatbots-than-providing-scientific-references-the-case-of-scopusai/
+    tipo: imprensa
+  - pt: Wang, V.; Tay, A. (2025). Scopus AI now available. SMU Libraries, Singapore Management University (10 abr. 2025).
+    en: Wang, V.; Tay, A. (2025). Scopus AI now available. SMU Libraries, Singapore Management University (10 abr. 2025).
+    link: https://library.smu.edu.sg/topics-insights/scopus-ai-now-available
+    tipo: guia
+- id: wos-research-assistant
+  slug: web-of-science-research-assistant
+  nome:
+    pt: Web of Science Research Assistant
+    en: Web of Science Research Assistant
+  empresa: Clarivate
+  site: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  - 3
+  evidencia: limitada
+  selos:
+  - institucional
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Só por assinatura institucional, preço não divulgado. A Web of Science está no Portal CAPES, mas não há confirmação de acesso ao assistente.
+    en: Institutional subscription only, price not published. Web of Science is in the CAPES Journal Portal, but access to the assistant is not confirmed.
+  indicada:
+    pt: 'Quem tem acesso institucional à Web of Science: navegar por citações, cocitações, mapas de tópicos e recomendação de periódicos.'
+    en: 'People with institutional access to Web of Science: browsing citations, co-citations, topic maps and journal recommendations.'
+  cuidado:
+    pt: Respostas inconsistentes para a mesma pergunta e busca pouco transparente. Numa avaliação institucional, os usuários preferiram o Scopus AI. A evidência é descritiva.
+    en: Inconsistent answers to the same question and a search that is not transparent. In an institutional trial, users preferred Scopus AI. The evidence is descriptive.
+  alternativa:
+    pt: Scopus AI, se houver acesso; senão, Semantic Scholar.
+    en: Scopus AI, if available; otherwise Semantic Scholar.
+  refs:
+  - pt: Libmann, F. (2024). Putting Web of Science Research Assistant to the test. Information Today Europe (5 nov. 2024).
+    en: Libmann, F. (2024). Putting Web of Science Research Assistant to the test. Information Today Europe (5 nov. 2024).
+    link: https://www.infotoday.eu/Articles/Editorial/Featured-Articles/Putting-Web-of-Science-Research-Assistant-to-the-test-166666.aspx
+    tipo: imprensa
+  - pt: 'Lopezosa, C.; Aguilera-Cora, E.; Codina, L.; Boté-Vericad, J.-J. (2025). Web of Science Research Assistant: análisis funcional y recomendaciones de uso. In: Comunicación digital. Tendencias y buenas prácticas, p. 174-189 (capítulo).'
+    en: 'Lopezosa, C.; Aguilera-Cora, E.; Codina, L.; Boté-Vericad, J.-J. (2025). Web of Science Research Assistant: análisis funcional y recomendaciones de uso. In: Comunicación digital. Tendencias y buenas prácticas, p. 174-189 (capítulo).'
+    link: https://doi.org/10.3145/cuvicom.13.esp
+    tipo: artigo
+  - pt: 'Sołoducho-Pelc, L. M.; Sulich, A. (2025). Artificial intelligence in academic research: a comparative study of Scopus AI and Web of Science Research Assistant. Procedia Computer Science, 270, 6126-6135.'
+    en: 'Sołoducho-Pelc, L. M.; Sulich, A. (2025). Artificial intelligence in academic research: a comparative study of Scopus AI and Web of Science Research Assistant. Procedia Computer Science, 270, 6126-6135.'
+    link: https://doi.org/10.1016/j.procs.2025.10.082
+    tipo: artigo
+  - pt: Wang, V.; Tay, A. (2025). Scopus AI now available. SMU Libraries, Singapore Management University (10 abr. 2025).
+    en: Wang, V.; Tay, A. (2025). Scopus AI now available. SMU Libraries, Singapore Management University (10 abr. 2025).
+    link: https://library.smu.edu.sg/topics-insights/scopus-ai-now-available
+    tipo: guia
+- id: google-scholar
+  slug: google-scholar-labs
+  nome:
+    pt: Google Scholar (Scholar Labs e Quick Read)
+    en: Google Scholar (Scholar Labs and Quick Read)
+  empresa: Google
+  site: https://scholar.google.com
+  grupo: literatura
+  etapas:
+  - 1
+  - 2
+  - 3
+  evidencia: limitada
+  selos:
+  - gratuito
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito para usuários com conta Google.
+    en: Free for users signed in with a Google account.
+  indicada:
+    pt: Contextualizar um tema rapidamente com resumos por artigo, dentro do buscador acadêmico mais usado.
+    en: Getting quick context on a topic with per-paper summaries, inside the most widely used academic search engine.
+  cuidado:
+    pt: Única avaliação independente mostra que omite trabalhos relevantes e erra listas como os mais citados. O Quick Read só funciona com artigos em inglês.
+    en: The only independent evaluation shows it misses relevant work and gets lists such as the most cited wrong. Quick Read works only with papers in English.
+  alternativa:
+    pt: Semantic Scholar para busca; bases do Portal CAPES para revisão.
+    en: Semantic Scholar for searching; the CAPES Journal Portal databases for reviews.
+  refs:
+  - pt: 'Lopezosa, C.; Orduña-Malea, E. (2025). Scholar Labs: hacia las respuestas académicas vitaminadas con IA. Anuario ThinkEPI, 19, e19a28.'
+    en: 'Lopezosa, C.; Orduña-Malea, E. (2025). Scholar Labs: hacia las respuestas académicas vitaminadas con IA. Anuario ThinkEPI, 19, e19a28.'
+    link: https://doi.org/10.3145/thinkepi.2025.e19a28
+    tipo: artigo
+- id: paperpal
+  slug: paperpal
+  nome:
+    pt: Paperpal
+    en: Paperpal
+  empresa: Cactus Communications
+  site: https://paperpal.com
+  grupo: escrita
+  etapas:
+  - 2
+  - 3
+  - 6
+  - 7
+  evidencia: sem
+  selos:
+  - gratuito-limites
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Prime US$ 25/mês; anual em promoção no fim de 2026. Desconto para estudantes mediante indicação à instituição.
+    en: Free tier with limits. Prime US$ 25/month; yearly plan on promotion in late 2026. Student discount when recommending it to your institution.
+  indicada:
+    pt: Revisão de inglês acadêmico, paráfrase, checagem de referências e preparação para submissão, com política de não treinar com os textos.
+    en: Academic English editing, paraphrasing, reference checks and submission readiness, with a policy of not training on your text.
+  cuidado:
+    pt: Não há avaliação independente publicada da qualidade das correções. A gramática é voltada ao inglês. Preços em promoção no fim de 2026 podem mudar.
+    en: There is no published independent evaluation of the quality of its corrections. Grammar checking is aimed at English. Late-2026 promotional prices may change.
+  alternativa:
+    pt: Writefull, também focado em escrita acadêmica.
+    en: Writefull, also focused on academic writing.
+  refs: []
+- id: writefull
+  slug: writefull
+  nome:
+    pt: Writefull
+    en: Writefull
+  empresa: ThinqLab Ltd
+  site: https://www.writefull.com
+  grupo: escrita
+  etapas:
+  - 6
+  - 7
+  evidencia: limitada
+  selos:
+  - gratuito-limites
+  - reais
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Premium R$ 55/mês ou R$ 390/ano.
+    en: Free tier with limits. Premium R$ 55/month or R$ 390/year.
+  indicada:
+    pt: Revisão de linguagem de textos acadêmicos em inglês, com preço em reais e política de não armazenar nem treinar com os textos.
+    en: Language editing of academic texts in English, priced in reais, with a policy of neither storing nor training on your text.
+  cuidado:
+    pt: O detector de texto gerado por IA teve desempenho fraco em dois estudos. Não há avaliação independente da qualidade das correções. Em português usa GPT, com retenção de até 30 dias na OpenAI.
+    en: Its AI-generated text detector performed poorly in two studies. There is no independent evaluation of the quality of its corrections. For Portuguese it uses GPT, with up to 30 days of retention at OpenAI.
+  alternativa:
+    pt: Paperpal.
+    en: Paperpal.
+  refs:
+  - pt: Weber-Wulff, D. et al. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, 26.
+    en: Weber-Wulff, D. et al. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, 26.
+    link: https://doi.org/10.1007/s40979-023-00146-z
+    tipo: artigo
+  - pt: Al-Rawas, M. et al. (2025). Identification of dental related ChatGPT generated abstracts by senior and young academicians versus artificial intelligence detectors and a similarity detector. Scientific Reports.
+    en: Al-Rawas, M. et al. (2025). Identification of dental related ChatGPT generated abstracts by senior and young academicians versus artificial intelligence detectors and a similarity detector. Scientific Reports.
+    link: https://doi.org/10.1038/s41598-025-95387-y
+    tipo: artigo
+  - pt: 'Bordalejo, B., Pafumi, D., Onuh, F., Khalid, A. K. M. I., Pearce, M. S. e O''Donnell, D. P. (2025). "Scarlet Cloak and the Forest Adventure": a preliminary study of the impact of AI on commonly used writing tools. International Journal of Educational Technology in Higher Education.'
+    en: 'Bordalejo, B., Pafumi, D., Onuh, F., Khalid, A. K. M. I., Pearce, M. S. e O''Donnell, D. P. (2025). "Scarlet Cloak and the Forest Adventure": a preliminary study of the impact of AI on commonly used writing tools. International Journal of Educational Technology in Higher Education.'
+    link: https://doi.org/10.1186/s41239-025-00505-5
+    tipo: artigo
+- id: grammarly
+  slug: grammarly
+  nome:
+    pt: Grammarly
+    en: Grammarly
+  empresa: Superhuman Platform Inc. (antiga Grammarly)
+  site: https://www.grammarly.com
+  grupo: escrita
+  etapas:
+  - 6
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com 100 prompts de IA por mês. Pro US$ 12/mês.
+    en: Free with 100 AI prompts a month. Pro US$ 12/month.
+  indicada:
+    pt: Correções rápidas e conservadoras de ortografia e gramática, inclusive em português.
+    en: Quick, conservative spelling and grammar corrections, including in Portuguese.
+  cuidado:
+    pt: Sinaliza erros que não existem em textos acadêmicos e não melhora clareza nem estrutura. Usar o Grammarly pode fazer texto humano ser marcado como IA por detectores. Treino com seus textos vem ligado em contas individuais.
+    en: It flags errors that are not errors in academic text and does not improve clarity or structure. Using Grammarly can make human text be flagged as AI by detectors. Training on your text is on by default for individual accounts.
+  alternativa:
+    pt: Revisão humana ou Paperpal e Writefull para inglês acadêmico.
+    en: Human editing, or Paperpal and Writefull for academic English.
+  refs:
+  - pt: Abu Qub'a, A., Abu Guba, M. N. e Fareh, S. (2024). Exploring the use of Grammarly in assessing English academic writing. Heliyon, e34893.
+    en: Abu Qub'a, A., Abu Guba, M. N. e Fareh, S. (2024). Exploring the use of Grammarly in assessing English academic writing. Heliyon, e34893.
+    link: https://doi.org/10.1016/j.heliyon.2024.e34893
+    tipo: artigo
+  - pt: August, E. et al. (2026). Does ChatGPT enhance equity for global health publications? Copyediting by ChatGPT compared to Grammarly and a human editor. PLoS ONE.
+    en: August, E. et al. (2026). Does ChatGPT enhance equity for global health publications? Copyediting by ChatGPT compared to Grammarly and a human editor. PLoS ONE.
+    link: https://doi.org/10.1371/journal.pone.0342170
+    tipo: artigo
+  - pt: 'Bordalejo, B., Pafumi, D., Onuh, F., Khalid, A. K. M. I., Pearce, M. S. e O''Donnell, D. P. (2025). "Scarlet Cloak and the Forest Adventure": a preliminary study of the impact of AI on commonly used writing tools. International Journal of Educational Technology in Higher Education.'
+    en: 'Bordalejo, B., Pafumi, D., Onuh, F., Khalid, A. K. M. I., Pearce, M. S. e O''Donnell, D. P. (2025). "Scarlet Cloak and the Forest Adventure": a preliminary study of the impact of AI on commonly used writing tools. International Journal of Educational Technology in Higher Education.'
+    link: https://doi.org/10.1186/s41239-025-00505-5
+    tipo: artigo
+- id: deepl
+  slug: deepl
+  nome:
+    pt: DeepL (Translator e Write)
+    en: DeepL (Translator and Write)
+  empresa: DeepL SE
+  site: https://www.deepl.com
+  grupo: escrita
+  etapas:
+  - 3
+  - 6
+  - 8
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: 'Gratuito: 50 mil caracteres por mês. Pro a partir de EUR 7,49/mês no anual (preços vistos para a Alemanha).'
+    en: 'Free: 50,000 characters a month. Pro from EUR 7.49/month billed yearly (prices seen for Germany).'
+  indicada:
+    pt: Tradução de textos científicos, com qualidade comparável às melhores ferramentas em estudos de 2024 e 2025.
+    en: Translating scientific texts, with quality comparable to the best tools in 2024 and 2025 studies.
+  cuidado:
+    pt: A versão gratuita reutiliza os textos e universidades vetam dados pessoais e pesquisa inédita nela. Há erros de conteúdo e terminologia que exigem revisão de especialista. Não há avaliação independente para português e inglês acadêmicos nem do DeepL Write.
+    en: The free version reuses your text, and universities bar personal data and unpublished research from it. Content and terminology errors require expert review. There is no independent evaluation for Portuguese and English academic text or for DeepL Write.
+  alternativa:
+    pt: Versão Pro, que não treina e apaga os textos após o processamento.
+    en: The Pro version, which does not train on your text and deletes it after processing.
+  refs:
+  - pt: 'Sebo, P. e de Lucia, S. (2024). Performance of machine translators in translating French medical research abstracts to English: a comparative study of DeepL, Google Translate, and CUBBITT. PLoS ONE, e0297183.'
+    en: 'Sebo, P. e de Lucia, S. (2024). Performance of machine translators in translating French medical research abstracts to English: a comparative study of DeepL, Google Translate, and CUBBITT. PLoS ONE, e0297183.'
+    link: https://doi.org/10.1371/journal.pone.0297183
+    tipo: artigo
+  - pt: 'Noll, R. et al. (2025). Assessing GPT and DeepL for terminology translation in the medical domain: a comparative study on the human phenotype ontology. BMC Medical Informatics and Decision Making.'
+    en: 'Noll, R. et al. (2025). Assessing GPT and DeepL for terminology translation in the medical domain: a comparative study on the human phenotype ontology. BMC Medical Informatics and Decision Making.'
+    link: https://doi.org/10.1186/s12911-025-03075-8
+    tipo: artigo
+  - pt: Chen, C. L. et al. (2025). A systematic multimodal assessment of AI machine translation tools for enhancing access to critical care education internationally. BMC Medical Education.
+    en: Chen, C. L. et al. (2025). A systematic multimodal assessment of AI machine translation tools for enhancing access to critical care education internationally. BMC Medical Education.
+    link: https://doi.org/10.1186/s12909-025-07452-9
+    tipo: artigo
+  - pt: University of Hohenheim. Translating with DeepL and other tools (página institucional, consultada em 2026-11-29).
+    en: University of Hohenheim. Translating with DeepL and other tools (institutional page, accessed 29 Nov 2026).
+    link: https://uni-hohenheim.de/en/machine-translation
+    tipo: guia
+- id: trinka
+  slug: trinka
+  nome:
+    pt: Trinka
+    en: Trinka
+  empresa: Crimson AI
+  site: https://www.trinka.ai
+  grupo: escrita
+  etapas:
+  - 6
+  - 7
+  evidencia: limitada
+  selos:
+  - gratuito-limites
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Premium US$ 48/ano; plano Confidential Data US$ 300/ano.
+    en: Free tier with limits. Premium US$ 48/year; Confidential Data plan US$ 300/year.
+  indicada:
+    pt: Revisão de inglês acadêmico, com plano Confidential para dados sensíveis.
+    en: Academic English editing, with a Confidential plan for sensitive data.
+  cuidado:
+    pt: Só o Journal Finder foi avaliado de forma independente, e pode sugerir revistas fora do escopo. Nada sobre a qualidade das correções. O plano gratuito pode usar os textos para treino, e o suporte a português é contraditório nas páginas oficiais.
+    en: Only its Journal Finder has been independently evaluated, and it can suggest out-of-scope journals. Nothing on the quality of its corrections. The free plan may use your text for training, and official pages contradict each other on Portuguese support.
+  alternativa:
+    pt: Paperpal ou Writefull.
+    en: Paperpal or Writefull.
+  refs:
+  - pt: Methnani, J., Gaddas, M., Thabet, H., Dergaa, I. e Ben Saad, H. (2025). Can generative AI improve academic journal selection decisions? Assessing traditional and algorithmic approaches in medical research. La Tunisie Médicale, 103(11).
+    en: Methnani, J., Gaddas, M., Thabet, H., Dergaa, I. and Ben Saad, H. (2025). Can generative AI improve academic journal selection decisions? Assessing traditional and algorithmic approaches in medical research. La Tunisie Médicale, 103(11).
+    link: https://doi.org/10.62438/tunismed.v103i11.6265
+    tipo: artigo
+- id: quillbot
+  slug: quillbot
+  nome:
+    pt: QuillBot
+    en: QuillBot
+  empresa: QuillBot (serviço da Learneo, conforme central de ajuda)
+  site: https://quillbot.com
+  grupo: escrita
+  etapas:
+  - 6
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - treina
+  alerta: true
+  verificado_em: '2026-11-29'
+  preco:
+    pt: A maior parte das ferramentas é gratuita. Preço do Premium não conferido na página oficial (bloqueada).
+    en: Most tools are free. Premium price not verified on the official page (blocked).
+  indicada:
+    pt: Paráfrase e tradução simples, com detector de IA que não gerou falsos positivos num teste de 2026.
+    en: Simple paraphrasing and translation, with an AI detector that produced no false positives in a 2026 test.
+  cuidado:
+    pt: A paráfrase é superficial (troca de sinônimos) e esconde texto gerado por IA dos detectores, o que é risco direto à integridade. O corretor gramatical não atende português.
+    en: Paraphrasing is shallow (synonym swapping) and hides AI-generated text from detectors, a direct risk to research integrity. The grammar checker does not support Portuguese.
+  alternativa:
+    pt: Reescrever com as próprias palavras; para inglês, Paperpal ou Writefull.
+    en: Rewriting in your own words; for English, Paperpal or Writefull.
+  refs:
+  - pt: Weber-Wulff, D. et al. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, 26.
+    en: Weber-Wulff, D. et al. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, 26.
+    link: https://doi.org/10.1007/s40979-023-00146-z
+    tipo: artigo
+  - pt: 'Chanpradit, T., Samran, P., Saengpinit, S. e Subkasin, P. (2024). Paraphrasing strategies and levels of proficiency of an AI-generated QuillBot and paraphrasing tool: case study of scientific research abstracts. Journal of English Teaching, 10(2), 110-126.'
+    en: 'Chanpradit, T., Samran, P., Saengpinit, S. e Subkasin, P. (2024). Paraphrasing strategies and levels of proficiency of an AI-generated QuillBot and paraphrasing tool: case study of scientific research abstracts. Journal of English Teaching, 10(2), 110-126.'
+    link: https://doi.org/10.33541/jet.v10i2.5619
+    tipo: artigo
+  - pt: Grillo, R. et al. (2026). An exploratory study on the effectiveness of AI detection tools in identifying AI-generated articles. International Journal of Oral and Maxillofacial Surgery.
+    en: Grillo, R. et al. (2026). An exploratory study on the effectiveness of AI detection tools in identifying AI-generated articles. International Journal of Oral and Maxillofacial Surgery.
+    link: https://doi.org/10.1016/j.ijom.2026.01.021
+    tipo: artigo
+  - pt: Alshammari, H. e Rao, P. (2025). Evaluating the performance of AI text detectors, few-shot and chain-of-thought prompting using DeepSeek generated text. arXiv:2507.17944.
+    en: Alshammari, H. e Rao, P. (2025). Evaluating the performance of AI text detectors, few-shot and chain-of-thought prompting using DeepSeek generated text. arXiv:2507.17944.
+    link: https://arxiv.org/abs/2507.17944
+    tipo: preprint
+- id: zotero
+  slug: zotero
+  nome:
+    pt: Zotero
+    en: Zotero
+  empresa: Corporation for Digital Scholarship
+  site: https://www.zotero.org
+  grupo: escrita
+  etapas:
+  - 2
+  - 3
+  - 6
+  evidencia: forte
+  selos:
+  - gratuito
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito, com 300 MB de sincronização. Armazenamento extra de US$ 20 a US$ 120 por ano.
+    en: Free, with 300 MB of sync storage. Extra storage from US$ 20 to US$ 120 a year.
+  indicada:
+    pt: Gerenciar referências de graça, recuperar textos completos em lote com alta exatidão e receber alertas de artigos retratados (Retraction Watch).
+    en: Managing references for free, retrieving full texts in batches with high accuracy and getting alerts for retracted papers (Retraction Watch).
+  cuidado:
+    pt: 'Não tem IA oficial: recursos de IA só por plugins de terceiros, que exigem checar a política de cada um. A deduplicação automática pede conferência manual.'
+    en: 'It has no official AI: AI features come only from third-party plugins, whose policies must each be checked. Automatic deduplication needs manual checking.'
+  alternativa:
+    pt: Mendeley.
+    en: Mendeley.
+  refs:
+  - pt: 'Guimarães, N. S. et al. (2022). Deduplicating records in systematic reviews: there are free, accurate automated ways to do so. Journal of Clinical Epidemiology.'
+    en: 'Guimarães, N. S. et al. (2022). Deduplicating records in systematic reviews: there are free, accurate automated ways to do so. Journal of Clinical Epidemiology.'
+    link: https://doi.org/10.1016/j.jclinepi.2022.10.009
+    tipo: artigo
+  - pt: 'Fulbright, H. A. e Evans, C. (2024). Finding full texts in bulk: a comparison of EndNote 20 versus Zotero 6 using the University of York''s subscriptions. Journal of the Medical Library Association.'
+    en: 'Fulbright, H. A. e Evans, C. (2024). Finding full texts in bulk: a comparison of EndNote 20 versus Zotero 6 using the University of York''s subscriptions. Journal of the Medical Library Association.'
+    link: https://doi.org/10.5195/jmla.2024.1880
+    tipo: artigo
+  - pt: 'Kaza, L. V. C. et al. (2026). Reproducibility and validity failures in systematic review deduplication tools: evaluation on a paediatric neuroradiology corpus. Pediatric Radiology.'
+    en: 'Kaza, L. V. C. et al. (2026). Reproducibility and validity failures in systematic review deduplication tools: evaluation on a paediatric neuroradiology corpus. Pediatric Radiology.'
+    link: https://doi.org/10.1007/s00247-026-06775-z
+    tipo: artigo
+  - pt: HKUST Library (2022). How to avoid citing retracted papers by mistake.
+    en: HKUST Library (2022). How to avoid citing retracted papers by mistake.
+    link: https://library.hkust.edu.hk/sc/avoid-citing-retracted-papers/
+    tipo: guia
+- id: mendeley
+  slug: mendeley
+  nome:
+    pt: Mendeley (recursos de IA)
+    en: Mendeley (AI features)
+  empresa: Elsevier
+  site: https://www.mendeley.com
+  grupo: escrita
+  etapas:
+  - 2
+  - 3
+  evidencia: sem
+  selos:
+  - pago
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Os recursos de IA vêm no LeapSpace (US$ 26/mês no anual) ou no ScienceDirect AI.
+    en: AI features come with LeapSpace (US$ 26/month billed yearly) or ScienceDirect AI.
+  indicada:
+    pt: 'Quem já usa o gerenciador da Elsevier: a IA resume e responde sobre PDFs da biblioteca.'
+    en: 'Users of Elsevier''s reference manager: the AI summarises and answers questions about PDFs in your library.'
+  cuidado:
+    pt: Não há avaliação independente dos recursos de IA. A IA vem paga (LeapSpace ou ScienceDirect AI) e funciona só com PDF e em inglês.
+    en: There is no independent evaluation of its AI features. The AI is paid and works only with PDFs and in English.
+  alternativa:
+    pt: Zotero com Gemini Notebook para ler os PDFs.
+    en: Zotero, with Gemini Notebook to read the PDFs.
+  refs:
+  - pt: 'Guimarães, N. S. et al. (2022). Deduplicating records in systematic reviews: there are free, accurate automated ways to do so. Journal of Clinical Epidemiology.'
+    en: 'Guimarães, N. S. et al. (2022). Deduplicating records in systematic reviews: there are free, accurate automated ways to do so. Journal of Clinical Epidemiology.'
+    link: https://doi.org/10.1016/j.jclinepi.2022.10.009
+    tipo: artigo
+  - pt: 'McKeown, S. e Mir, Z. M. (2021). Considerations for conducting systematic reviews: evaluating the performance of different methods for de-duplicating references. Systematic Reviews.'
+    en: 'McKeown, S. e Mir, Z. M. (2021). Considerations for conducting systematic reviews: evaluating the performance of different methods for de-duplicating references. Systematic Reviews.'
+    link: https://doi.org/10.1186/s13643-021-01583-y
+    tipo: artigo
+- id: scite-reference-check
+  slug: scite-reference-check
+  nome:
+    pt: Scite (Reference Check)
+    en: Scite (Reference Check)
+  empresa: Scite LLC (Research Solutions)
+  site: https://scite.ai
+  grupo: escrita
+  etapas:
+  - 2
+  - 3
+  - 6
+  - 7
+  evidencia: limitada
+  selos:
+  - teste
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Incluído nos planos do Scite (Basic US$ 12/mês, cobrança anual), com teste de 7 dias.
+    en: Included in Scite plans (Basic US$ 12/month, billed yearly), with a 7-day trial.
+  indicada:
+    pt: Checar antes da submissão se alguma referência foi retratada ou contestada, recomendado por biblioteca universitária.
+    en: Checking before submission whether any reference has been retracted or disputed, as recommended by a university library.
+  cuidado:
+    pt: A classificação de citações teve baixa acurácia e muitas ficam sem classificação por falta de texto completo. Não há estudo do Reference Check em si.
+    en: Citation classification had low accuracy and many citations remain unclassified for lack of full text. There is no study of Reference Check itself.
+  alternativa:
+    pt: Zotero com alertas do Retraction Watch, gratuito.
+    en: Zotero with Retraction Watch alerts, free.
+  refs:
+  - pt: 'Bakker, C., Theis-Mahon, N. e Brown, S. J. (2023). Evaluating the accuracy of scite, a smart citation index. Hypothesis: Research Journal for Health Information Professionals, 35(2).'
+    en: 'Bakker, C., Theis-Mahon, N. e Brown, S. J. (2023). Evaluating the accuracy of scite, a smart citation index. Hypothesis: Research Journal for Health Information Professionals, 35(2).'
+    link: https://journals.indianapolis.iu.edu/index.php/hypothesis/article/download/26528/25101/54274
+    tipo: artigo
+  - pt: HKUST Library (2022). How to avoid citing retracted papers by mistake.
+    en: HKUST Library (2022). How to avoid citing retracted papers by mistake.
+    link: https://library.hkust.edu.hk/sc/avoid-citing-retracted-papers/
+    tipo: guia
+- id: turnitin-ai-detection
+  slug: turnitin-ai-detection
+  nome:
+    pt: Turnitin (detecção de escrita por IA)
+    en: Turnitin (AI writing detection)
+  empresa: Turnitin
+  site: https://www.turnitin.com
+  grupo: escrita
+  etapas:
+  - 6
+  - 7
+  evidencia: forte
+  selos:
+  - institucional
+  - sem-pt
+  alerta: true
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Licença institucional, sem preço público.
+    en: Institutional licence, no public price.
+  indicada:
+    pt: 'Instituições que já usam o Turnitin: um indício a mais, nunca prova, em texto em inglês com pelo menos 300 palavras.'
+    en: 'Institutions that already use Turnitin: one more indication, never proof, for English text of at least 300 words.'
+  cuidado:
+    pt: Não funciona com português. A precisão despenca com paráfrase simples, ferramentas como o Grammarly podem gerar falsos positivos e há risco maior para autores não nativos. Universidades como Waterloo desativaram o recurso. O próprio Turnitin diz que não deve ser a única base para punir.
+    en: It does not work with Portuguese. Accuracy collapses with simple paraphrasing, tools such as Grammarly can trigger false positives and non-native authors face higher risk. Universities such as Waterloo have switched the feature off. Turnitin itself says it should not be the sole basis for penalising anyone.
+  alternativa:
+    pt: Conversa com o autor, histórico de versões do texto e declaração de uso de IA.
+    en: A conversation with the author, the document's version history and an AI-use statement.
+  refs:
+  - pt: Weber-Wulff, D. et al. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, 26.
+    en: Weber-Wulff, D. et al. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, 26.
+    link: https://doi.org/10.1007/s40979-023-00146-z
+    tipo: artigo
+  - pt: 'Perkins, M., Roe, J. et al. (2024). GenAI detection tools, adversarial techniques and implications for inclusivity in higher education. arXiv:2403.19148. Publicado como: Simple techniques to bypass GenAI text detectors: implications for inclusive education. International Journal of Educational Technology in Higher Education, 21, 53.'
+    en: 'Perkins, M., Roe, J. et al. (2024). GenAI detection tools, adversarial techniques and implications for inclusivity in higher education. arXiv:2403.19148. Publicado como: Simple techniques to bypass GenAI text detectors: implications for inclusive education. International Journal of Educational Technology in Higher Education, 21, 53.'
+    link: https://arxiv.org/abs/2403.19148
+    tipo: preprint
+  - pt: 'Bordalejo, B., Pafumi, D., Onuh, F., Khalid, A. K. M. I., Pearce, M. S. e O''Donnell, D. P. (2025). "Scarlet Cloak and the Forest Adventure": a preliminary study of the impact of AI on commonly used writing tools. International Journal of Educational Technology in Higher Education.'
+    en: 'Bordalejo, B., Pafumi, D., Onuh, F., Khalid, A. K. M. I., Pearce, M. S. e O''Donnell, D. P. (2025). "Scarlet Cloak and the Forest Adventure": a preliminary study of the impact of AI on commonly used writing tools. International Journal of Educational Technology in Higher Education.'
+    link: https://doi.org/10.1186/s41239-025-00505-5
+    tipo: artigo
+  - pt: 'University of Waterloo, Associate Vice-President Academic (2025). Discontinuing use of AI detection functionality in Turnitin: September 2025.'
+    en: 'University of Waterloo, Associate Vice-President Academic (2025). Discontinuing use of AI detection functionality in Turnitin: September 2025.'
+    link: https://uwaterloo.ca/associate-vice-president-academic/discontinuing-use-ai-detection-functionality-turnitin
+    tipo: guia
+- id: julius-ai
+  slug: julius-ai
+  nome:
+    pt: Julius AI
+    en: Julius AI
+  empresa: Julius AI
+  site: https://julius.ai
+  grupo: dados
+  etapas:
+  - 5
+  - 8
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com créditos diários. Plus US$ 20/mês. Sem desconto para estudantes.
+    en: Free with daily credits. Plus US$ 20/month. No student discount.
+  indicada:
+    pt: Análises estatísticas simples e gráficos a partir de planilhas, quando o pedido é detalhado e passo a passo.
+    en: Simple statistical analyses and charts from spreadsheets, when the request is detailed and step by step.
+  cuidado:
+    pt: Pode aplicar o teste errado ou ignorar pressupostos, e foi inconsistente em problemas quantitativos. Compartilha prompts e arquivos com provedores de IA, e para impedir é preciso pedir por e-mail. Não use com dados de participantes.
+    en: It may apply the wrong test or ignore assumptions, and it was inconsistent on quantitative problems. It shares prompts and files with AI providers, and opting out requires an email request. Do not use it with participant data.
+  alternativa:
+    pt: Claude Code ou assistentes no R e Python, com conferência de cada passo.
+    en: Claude Code or assistants in R and Python, checking every step.
+  refs:
+  - pt: 'Vilakati, S. (2025). Harnessing generative artificial intelligence for teaching statistics in medical research: strategies for accurate hypothesis testing. Teaching Statistics, 48(1), 64-75.'
+    en: 'Vilakati, S. (2025). Harnessing generative artificial intelligence for teaching statistics in medical research: strategies for accurate hypothesis testing. Teaching Statistics, 48(1), 64-75.'
+    link: https://doi.org/10.1111/test.70019
+    tipo: artigo
+  - pt: 'Wolfe, M., Sawyer, A. G., Aga, Z. G., Park, H., Sutherland, P., & Smiley, H. M. (2026). Testing generative artificial intelligence: uncovering inconsistencies in eleven generative AI tools in mathematical questions in a PDF. International Journal of Research and Scientific Innovation, 13(9), 1506-1530.'
+    en: 'Wolfe, M., Sawyer, A. G., Aga, Z. G., Park, H., Sutherland, P., & Smiley, H. M. (2026). Testing generative artificial intelligence: uncovering inconsistencies in eleven generative AI tools in mathematical questions in a PDF. International Journal of Research and Scientific Innovation, 13(9), 1506-1530.'
+    link: https://doi.org/10.51244/ijrsi.2026.1309000109
+    tipo: artigo
+  - pt: 'Ruta, M. R., Gaidici, T., Irwin, C., & Lifshitz, J. (2025). ChatGPT for univariate statistics: validation of AI-assisted data analysis in healthcare research. Journal of Medical Internet Research, 27, e63550.'
+    en: 'Ruta, M. R., Gaidici, T., Irwin, C., & Lifshitz, J. (2025). ChatGPT for univariate statistics: validation of AI-assisted data analysis in healthcare research. Journal of Medical Internet Research, 27, e63550.'
+    link: https://doi.org/10.2196/63550
+    tipo: artigo
+  - pt: Brodeur, A., Valenta, D., Marcoci, A., et al. (2026). AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science. PNAS, 123(22), e2524747123.
+    en: Brodeur, A., Valenta, D., Marcoci, A., et al. (2026). AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science. PNAS, 123(22), e2524747123.
+    link: https://doi.org/10.1073/pnas.2524747123
+    tipo: artigo
+- id: github-copilot
+  slug: github-copilot
+  nome:
+    pt: GitHub Copilot
+    en: GitHub Copilot
+  empresa: GitHub (Microsoft)
+  site: https://github.com/features/copilot
+  grupo: dados
+  etapas:
+  - 5
+  evidencia: forte
+  selos:
+  - gratuito-limites
+  - estudantes
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Pro US$ 10/mês. Gratuito para estudantes verificados; Pro gratuito para professores verificados.
+    en: Free tier with limits. Pro US$ 10/month. Free for verified students; Pro free for verified teachers.
+  indicada:
+    pt: Programação de análises em R e Python. É gratuito para estudantes verificados e tem o Pro para professores verificados.
+    en: Programming analyses in R and Python. Free for verified students, with Pro for verified teachers.
+  cuidado:
+    pt: Parte relevante do código gerado tem falhas de segurança, a correção cai em problemas difíceis e iniciantes aceitam código sem entender. Desde 24/04/2026, os planos Free, Pro e Pro+ treinam com seus dados por padrão.
+    en: A substantial share of generated code has security flaws, correctness drops on hard problems and beginners accept code they do not understand. Since 24 April 2026, the Free, Pro and Pro+ plans train on your data by default.
+  alternativa:
+    pt: Claude Code ou OpenAI Codex para tarefas maiores.
+    en: Claude Code or OpenAI Codex for larger tasks.
+  refs:
+  - pt: 'Fu, Y., Liang, P., Tahir, A., Li, Z., Shahin, M., Yu, J., & Chen, J. (2025). Security weaknesses of Copilot-generated code in GitHub projects: an empirical study. ACM Transactions on Software Engineering and Methodology, 34(8), 1-34.'
+    en: 'Fu, Y., Liang, P., Tahir, A., Li, Z., Shahin, M., Yu, J., & Chen, J. (2025). Security weaknesses of Copilot-generated code in GitHub projects: an empirical study. ACM Transactions on Software Engineering and Methodology, 34(8), 1-34.'
+    link: https://doi.org/10.1145/3716848
+    tipo: artigo
+  - pt: Mo, R., Wang, D., Zhan, W., Jiang, Y., Wang, Y., Zhao, Y., Li, Z., & Ma, Y. (2025). Assessing and analyzing the correctness of GitHub Copilot's code suggestions. ACM Transactions on Software Engineering and Methodology, 34(7), 1-32.
+    en: Mo, R., Wang, D., Zhan, W., Jiang, Y., Wang, Y., Zhao, Y., Li, Z., & Ma, Y. (2025). Assessing and analyzing the correctness of GitHub Copilot's code suggestions. ACM Transactions on Software Engineering and Methodology, 34(7), 1-32.
+    link: https://doi.org/10.1145/3715108
+    tipo: artigo
+  - pt: Shihab, M. I. H., Hundhausen, C. D., Tariq, A., Haque, S., Qiao, Y., & Mulanda, B. W. (2025). The effects of GitHub Copilot on computing students' programming effectiveness, efficiency, and processes in brownfield coding tasks. ICER 2025 (ACM), 407-420.
+    en: Shihab, M. I. H., Hundhausen, C. D., Tariq, A., Haque, S., Qiao, Y., & Mulanda, B. W. (2025). The effects of GitHub Copilot on computing students' programming effectiveness, efficiency, and processes in brownfield coding tasks. ICER 2025 (ACM), 407-420.
+    link: https://doi.org/10.1145/3702652.3744219
+    tipo: artigo
+  - pt: Northwestern University IT (s.d.). Data security with AI tools.
+    en: Northwestern University IT (n.d.). Data security with AI tools.
+    link: https://www.it.northwestern.edu/ai/tools-and-use-guidance/data-security-with-ai-tools.html
+    tipo: guia
+- id: cursor
+  slug: cursor
+  nome:
+    pt: Cursor
+    en: Cursor
+  empresa: Anysphere
+  site: https://cursor.com
+  grupo: dados
+  etapas:
+  - 5
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com limites. Planos pagos a partir de US$ 8/mês.
+    en: Free tier with limits. Paid plans from US$ 8/month.
+  indicada:
+    pt: Editor de código com IA para quem programa bastante, com boa taxa de acerto em correções de erros.
+    en: An AI code editor for people who code a lot, with a good acceptance rate on bug fixes.
+  cuidado:
+    pt: Em ensaio randomizado, desenvolvedores experientes ficaram mais lentos, e o código tende a ficar mais complexo. Sem o Modo de Privacidade pode haver treino com seu código. Não indicado para dados sensíveis.
+    en: In a randomised trial, experienced developers became slower, and code tends to grow more complex. Without Privacy Mode your code may be used for training. Not recommended for sensitive data.
+  alternativa:
+    pt: GitHub Copilot, gratuito para estudantes.
+    en: GitHub Copilot, free for students.
+  refs:
+  - pt: Becker, J., Rush, N., Barnes, E., & Rein, D. (2025). Measuring the impact of early-2025 AI on experienced open-source developer productivity. arXiv:2507.09089 (METR).
+    en: Becker, J., Rush, N., Barnes, E., & Rein, D. (2025). Measuring the impact of early-2025 AI on experienced open-source developer productivity. arXiv:2507.09089 (METR).
+    link: https://arxiv.org/abs/2507.09089
+    tipo: preprint
+  - pt: 'He, H., Miller, C., Agarwal, S., Kästner, C., & Vasilescu, B. (2026). Speed at the cost of quality: how Cursor AI increases short-term velocity and long-term complexity in open-source projects. MSR 2026 (ACM), 181-193.'
+    en: 'He, H., Miller, C., Agarwal, S., Kästner, C., & Vasilescu, B. (2026). Speed at the cost of quality: how Cursor AI increases short-term velocity and long-term complexity in open-source projects. MSR 2026 (ACM), 181-193.'
+    link: https://doi.org/10.1145/3793302.3793349
+    tipo: artigo
+  - pt: 'Pinna, G., Gong, J., Williams, D., & Sarro, F. (2026). Comparing AI coding agents: a task-stratified analysis of pull request acceptance. MSR 2026 (ACM), 792-796.'
+    en: 'Pinna, G., Gong, J., Williams, D., & Sarro, F. (2026). Comparing AI coding agents: a task-stratified analysis of pull request acceptance. MSR 2026 (ACM), 792-796.'
+    link: https://doi.org/10.1145/3793302.3793576
+    tipo: artigo
+  - pt: Kansas State University, Division of IT (s.d.). Examples of AI tools not approved by K-State (Additional AI Tools list).
+    en: Kansas State University, Division of IT (n.d.). Examples of AI tools not approved by K-State (Additional AI Tools list).
+    link: https://www.k-state.edu/arm/records/topics/best-practices/Additional%20AI%20Tools%20list.pdf
+    tipo: guia
+- id: claude-code
+  slug: claude-code
+  nome:
+    pt: Claude Code
+    en: Claude Code
+  empresa: Anthropic
+  site: https://claude.com/product/claude-code
+  grupo: dados
+  etapas:
+  - 4
+  - 5
+  - 6
+  evidencia: moderada
+  selos:
+  - pago
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Não está no plano gratuito. Incluído no Claude Pro (US$ 17/mês no anual) e acima.
+    en: Not in the free plan. Included in Claude Pro (US$ 17/month billed yearly) and above.
+  indicada:
+    pt: Reproduzir e documentar análises a partir de dados e código, com alta capacidade de reproduzir estudos de ciências sociais num teste de 2026.
+    en: Reproducing and documenting analyses from data and code, with a strong ability to reproduce social science findings in a 2026 test.
+  cuidado:
+    pt: Projetos gerados muitas vezes não rodam em outra máquina por dependências ocultas, e a forma do pedido pode induzir busca confirmatória de resultados. Planos individuais não são indicados para dados de pesquisa não públicos. Não está no plano gratuito.
+    en: Generated projects often fail to run on another machine because of hidden dependencies, and the way a request is worded can induce a confirmatory search for results. Individual plans are not recommended for non-public research data. It is not in the free plan.
+  alternativa:
+    pt: OpenAI Codex.
+    en: OpenAI Codex.
+  refs:
+  - pt: Alizadeh, M., Mosleh, M., Gilardi, F., Kasirzadeh, A., & Tucker, J. (2026). AI coding agents can reproduce social science findings. arXiv:2606.11447.
+    en: Alizadeh, M., Mosleh, M., Gilardi, F., Kasirzadeh, A., & Tucker, J. (2026). AI coding agents can reproduce social science findings. arXiv:2606.11447.
+    link: https://arxiv.org/abs/2606.11447
+    tipo: preprint
+  - pt: 'Watanabe, M., Li, H., Kashiwa, Y., Reid, B., Iida, H., & Hassan, A. E. (2026). On the use of agentic coding: an empirical study of pull requests on GitHub. ACM Transactions on Software Engineering and Methodology, 35(10), 1-24.'
+    en: 'Watanabe, M., Li, H., Kashiwa, Y., Reid, B., Iida, H., & Hassan, A. E. (2026). On the use of agentic coding: an empirical study of pull requests on GitHub. ACM Transactions on Software Engineering and Methodology, 35(10), 1-24.'
+    link: https://doi.org/10.1145/3798166
+    tipo: artigo
+  - pt: 'Vangala, B. P., Adibifar, A., Gehani, A., & Malik, T. (2025). AI-generated code is not reproducible (yet): an empirical study of dependency gaps in LLM-based coding agents. arXiv:2512.22387.'
+    en: 'Vangala, B. P., Adibifar, A., Gehani, A., & Malik, T. (2025). AI-generated code is not reproducible (yet): an empirical study of dependency gaps in LLM-based coding agents. arXiv:2512.22387.'
+    link: https://arxiv.org/abs/2512.22387
+    tipo: preprint
+  - pt: Northwestern University IT (s.d.). Data security with AI tools.
+    en: Northwestern University IT (n.d.). Data security with AI tools.
+    link: https://www.it.northwestern.edu/ai/tools-and-use-guidance/data-security-with-ai-tools.html
+    tipo: guia
+- id: openai-codex
+  slug: openai-codex
+  nome:
+    pt: OpenAI Codex
+    en: OpenAI Codex
+  empresa: OpenAI
+  site: https://openai.com/codex
+  grupo: dados
+  etapas:
+  - 5
+  evidencia: moderada
+  selos:
+  - gratuito-limites
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Uso exploratório no ChatGPT gratuito. Incluído no Plus (US$ 20/mês). A oferta para estudantes vale só nos EUA e no Canadá.
+    en: Exploratory use in free ChatGPT. Included in Plus (US$ 20/month). The student offer applies only in the US and Canada.
+  indicada:
+    pt: Agente de código para tarefas de programação e análise, com aceitação alta e estável em vários tipos de tarefa.
+    en: A coding agent for programming and analysis tasks, with high and stable acceptance across task types.
+  cuidado:
+    pt: Reproduziu menos análises científicas que o Claude Code no mesmo teste, e o código nem sempre roda em outro ambiente. A oferta para estudantes vale só nos EUA e no Canadá.
+    en: It reproduced fewer scientific analyses than Claude Code in the same test, and its code does not always run in another environment. The student offer applies only in the US and Canada.
+  alternativa:
+    pt: Claude Code.
+    en: Claude Code.
+  refs:
+  - pt: 'Pinna, G., Gong, J., Williams, D., & Sarro, F. (2026). Comparing AI coding agents: a task-stratified analysis of pull request acceptance. MSR 2026 (ACM), 792-796.'
+    en: 'Pinna, G., Gong, J., Williams, D., & Sarro, F. (2026). Comparing AI coding agents: a task-stratified analysis of pull request acceptance. MSR 2026 (ACM), 792-796.'
+    link: https://doi.org/10.1145/3793302.3793576
+    tipo: artigo
+  - pt: Alizadeh, M., Mosleh, M., Gilardi, F., Kasirzadeh, A., & Tucker, J. (2026). AI coding agents can reproduce social science findings. arXiv:2606.11447.
+    en: Alizadeh, M., Mosleh, M., Gilardi, F., Kasirzadeh, A., & Tucker, J. (2026). AI coding agents can reproduce social science findings. arXiv:2606.11447.
+    link: https://arxiv.org/abs/2606.11447
+    tipo: preprint
+  - pt: 'Vangala, B. P., Adibifar, A., Gehani, A., & Malik, T. (2025). AI-generated code is not reproducible (yet): an empirical study of dependency gaps in LLM-based coding agents. arXiv:2512.22387.'
+    en: 'Vangala, B. P., Adibifar, A., Gehani, A., & Malik, T. (2025). AI-generated code is not reproducible (yet): an empirical study of dependency gaps in LLM-based coding agents. arXiv:2512.22387.'
+    link: https://arxiv.org/abs/2512.22387
+    tipo: preprint
+  - pt: Northwestern University IT (s.d.). Data security with AI tools.
+    en: Northwestern University IT (n.d.). Data security with AI tools.
+    link: https://www.it.northwestern.edu/ai/tools-and-use-guidance/data-security-with-ai-tools.html
+    tipo: guia
+- id: posit-assistant
+  slug: posit-assistant
+  nome:
+    pt: Posit Assistant (RStudio e Positron)
+    en: Posit Assistant (RStudio and Positron)
+  empresa: Posit
+  site: https://posit.co/products/ai/
+  grupo: dados
+  etapas:
+  - 5
+  evidencia: sem
+  selos:
+  - pago
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: RStudio e Positron são abertos. Posit AI Pass US$ 20/mês, ou chave própria de um provedor de IA.
+    en: RStudio and Positron are open source. Posit AI Pass US$ 20/month, or your own AI provider key.
+  indicada:
+    pt: Quem analisa dados em R ou Python no RStudio ou Positron e quer IA dentro do ambiente, com provedores que operam com retenção zero.
+    en: People who analyse data in R or Python in RStudio or Positron and want AI inside the environment, with providers operating under zero data retention.
+  cuidado:
+    pt: Não há avaliação independente da ferramenta. Assistentes de análise erram mais com pedidos vagos. A própria Posit desaconselha dados altamente sensíveis.
+    en: There is no independent evaluation of the tool. Analysis assistants make more mistakes with vague requests. Posit itself advises against highly sensitive data.
+  alternativa:
+    pt: Jupyter AI, livre, com modelos locais.
+    en: Jupyter AI, open source, with local models.
+  refs:
+  - pt: 'Ruta, M. R., Gaidici, T., Irwin, C., & Lifshitz, J. (2025). ChatGPT for univariate statistics: validation of AI-assisted data analysis in healthcare research. Journal of Medical Internet Research, 27, e63550.'
+    en: 'Ruta, M. R., Gaidici, T., Irwin, C., & Lifshitz, J. (2025). ChatGPT for univariate statistics: validation of AI-assisted data analysis in healthcare research. Journal of Medical Internet Research, 27, e63550.'
+    link: https://doi.org/10.2196/63550
+    tipo: artigo
+  - pt: Brodeur, A., Valenta, D., Marcoci, A., et al. (2026). AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science. PNAS, 123(22), e2524747123.
+    en: Brodeur, A., Valenta, D., Marcoci, A., et al. (2026). AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science. PNAS, 123(22), e2524747123.
+    link: https://doi.org/10.1073/pnas.2524747123
+    tipo: artigo
+- id: jupyter-ai
+  slug: jupyter-ai
+  nome:
+    pt: Jupyter AI
+    en: Jupyter AI
+  empresa: Projeto Jupyter (comunidade open source)
+  site: https://jupyter-ai.readthedocs.io
+  grupo: dados
+  etapas:
+  - 5
+  evidencia: limitada
+  selos:
+  - gratuito
+  - modelo-local
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Software livre. O custo depende do provedor de IA escolhido; aceita modelos locais.
+    en: Open source. Cost depends on the chosen AI provider; supports local models.
+  indicada:
+    pt: Quem trabalha em notebooks Jupyter e quer escolher o modelo, inclusive local, o que ajuda com dados sensíveis. É software livre.
+    en: People who work in Jupyter notebooks and want to choose the model, including a local one, which helps with sensitive data. It is open source.
+  cuidado:
+    pt: Gerou código com chamadas de biblioteca incorretas em contexto científico especializado e exige instalação e configuração.
+    en: It generated code with incorrect library calls in a specialised scientific context and requires installation and configuration.
+  alternativa:
+    pt: Posit Assistant para quem usa R.
+    en: Posit Assistant for R users.
+  refs:
+  - pt: 'Fuchs, T., Gelisio, L., Hauf, S., & Maalej, W. (2026). From overload to insights: how AI agents can support scientists in analyzing complex data. IEEE ICSME 2026, 1233-1244.'
+    en: 'Fuchs, T., Gelisio, L., Hauf, S., & Maalej, W. (2026). From overload to insights: how AI agents can support scientists in analyzing complex data. IEEE ICSME 2026, 1233-1244.'
+    link: https://doi.org/10.1109/icsme67971.2026.00149
+    tipo: artigo
+  - pt: 'Ruta, M. R., Gaidici, T., Irwin, C., & Lifshitz, J. (2025). ChatGPT for univariate statistics: validation of AI-assisted data analysis in healthcare research. Journal of Medical Internet Research, 27, e63550.'
+    en: 'Ruta, M. R., Gaidici, T., Irwin, C., & Lifshitz, J. (2025). ChatGPT for univariate statistics: validation of AI-assisted data analysis in healthcare research. Journal of Medical Internet Research, 27, e63550.'
+    link: https://doi.org/10.2196/63550
+    tipo: artigo
+- id: atlas-ti
+  slug: atlas-ti
+  nome:
+    pt: ATLAS.ti (recursos de IA)
+    en: ATLAS.ti (AI features)
+  empresa: ATLAS.ti Scientific Software Development GmbH
+  site: https://atlasti.com
+  grupo: dados
+  etapas:
+  - 3
+  - 5
+  evidencia: moderada
+  selos:
+  - teste
+  - estudantes
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Teste gratuito de 5 dias de uso. Licença de estudante de 1 ano. Preços não exibidos de forma acessível; a IA é cobrada em créditos.
+    en: Free trial of 5 days of use. One-year student licence. Prices not accessibly displayed; AI is charged in credits.
+  indicada:
+    pt: Sugerir códigos indutivos e apoiar os primeiros ciclos de codificação qualitativa, sempre com revisão humana. Pede consentimento antes de enviar dados à IA e declara não treinar.
+    en: Suggesting inductive codes and supporting the first cycles of qualitative coding, always with human review. It asks for consent before sending data to the AI and states it does not train on them.
+  cuidado:
+    pt: Gerou excesso de códigos, muitos errados, sem economia de tempo num teste. O uso com dados de participantes exige consentimento específico no termo de consentimento.
+    en: It produced too many codes, many of them wrong, with no time saved in one test. Using it with participant data requires specific consent in the consent form.
+  alternativa:
+    pt: MAXQDA ou NVivo.
+    en: MAXQDA or NVivo.
+  refs:
+  - pt: 'Williamson, C., Van Rooyen, A. A., & Dry, R. (2025). In tandem with artificial intelligence: a working framework for coding in ATLAS.ti. International Journal of Qualitative Methods, 24.'
+    en: 'Williamson, C., Van Rooyen, A. A., & Dry, R. (2025). In tandem with artificial intelligence: a working framework for coding in ATLAS.ti. International Journal of Qualitative Methods, 24.'
+    link: https://doi.org/10.1177/16094069241306551
+    tipo: artigo
+  - pt: 'Bailey, K., Skalicky, A., Dias Barbosa, C., Stanczyk, S., & Cordero, P. (2025). Exploring the promise of generative AI for coding and analysing qualitative patient data: results from a pilot study in non-Hodgkin''s lymphoma. Pôster, ISPOR Europe 2025.'
+    en: 'Bailey, K., Skalicky, A., Dias Barbosa, C., Stanczyk, S., & Cordero, P. (2025). Exploring the promise of generative AI for coding and analysing qualitative patient data: results from a pilot study in non-Hodgkin''s lymphoma. Pôster, ISPOR Europe 2025.'
+    link: https://www.ispor.org/docs/default-source/cti-meeting-21305-documents/86f9414e-e030-403b-859c-a8b1507c4827.pdf?sfvrsn=92db818f_0
+    tipo: preprint
+  - pt: CAQDAS Networking Project, University of Surrey (s.d.). Ethics of AI in QDA (Qual-AI).
+    en: CAQDAS Networking Project, University of Surrey (n.d.). Ethics of AI in QDA (Qual-AI).
+    link: https://www.surrey.ac.uk/computer-assisted-qualitative-data-analysis/qual-ai/ethics-ai-qda
+    tipo: guia
+- id: nvivo
+  slug: nvivo
+  nome:
+    pt: NVivo (recursos de IA)
+    en: NVivo (AI features)
+  empresa: Lumivero
+  site: https://lumivero.com/products/nvivo/
+  grupo: dados
+  etapas:
+  - 3
+  - 5
+  evidencia: moderada
+  selos:
+  - pago
+  - reais
+  - estudantes
+  - nao-treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: NVivo AI Cloud R$ 3.955,82/ano (pesquisador) ou R$ 1.022,35/ano (estudante). O NVivo Desktop não inclui a IA.
+    en: NVivo AI Cloud R$ 3,955.82/year (researcher) or R$ 1,022.35/year (student). NVivo Desktop does not include the AI.
+  indicada:
+    pt: Acelerar as primeiras fases da codificação qualitativa. Tem preço em reais e licença de estudante, e há acordo com a OpenAI que proíbe treino.
+    en: Speeding up the early phases of qualitative coding. Priced in reais with a student licence, and an agreement with OpenAI forbids training.
+  cuidado:
+    pt: Não capta sarcasmo, ironia, gírias e ambiguidade, e o desenho do software influencia a interpretação. A IA só vem no NVivo AI Cloud. O uso com dados de participantes exige consentimento específico.
+    en: It does not pick up sarcasm, irony, slang or ambiguity, and the software's design shapes interpretation. AI is only in NVivo AI Cloud. Using it with participant data requires specific consent.
+  alternativa:
+    pt: MAXQDA ou ATLAS.ti.
+    en: MAXQDA or ATLAS.ti.
+  refs:
+  - pt: 'Wheeler, K. (2026). Technological reflexivity in practice: how MAXQDA, NVivo, and ChatGPT shape qualitative survey analysis. Qualitative Research in Psychology, 1-27.'
+    en: 'Wheeler, K. (2026). Technological reflexivity in practice: how MAXQDA, NVivo, and ChatGPT shape qualitative survey analysis. Qualitative Research in Psychology, 1-27.'
+    link: https://doi.org/10.1080/14780887.2025.2602820
+    tipo: artigo
+  - pt: 'Mortelmans, D. (2024). NVivo and AI: (semi)-automatic coding. In Doing Qualitative Data Analysis with NVivo (pp. 229-250). Springer.'
+    en: 'Mortelmans, D. (2024). NVivo and AI: (semi)-automatic coding. In Doing Qualitative Data Analysis with NVivo (pp. 229-250). Springer.'
+    link: https://doi.org/10.1007/978-3-031-66014-6_19
+    tipo: artigo
+  - pt: CAQDAS Networking Project, University of Surrey (s.d.). Ethics of AI in QDA (Qual-AI).
+    en: CAQDAS Networking Project, University of Surrey (n.d.). Ethics of AI in QDA (Qual-AI).
+    link: https://www.surrey.ac.uk/computer-assisted-qualitative-data-analysis/qual-ai/ethics-ai-qda
+    tipo: guia
+- id: maxqda
+  slug: maxqda
+  nome:
+    pt: MAXQDA (AI Assist)
+    en: MAXQDA (AI Assist)
+  empresa: VERBI Software
+  site: https://www.maxqda.com
+  grupo: dados
+  etapas:
+  - 3
+  - 5
+  evidencia: moderada
+  selos:
+  - pago
+  - estudantes
+  - nao-treina
+  - modelo-local
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Licença de estudante EUR 88/ano; Academia EUR 242/ano. AI Assist Free incluído; Premium EUR 132/ano (Academia).
+    en: Student licence EUR 88/year; Academic EUR 242/year. AI Assist Free included; Premium EUR 132/year (Academic).
+  indicada:
+    pt: 'Apoio à codificação qualitativa como referência para o codificador: recuperou cerca de dois terços dos trechos codificados por humanos. Processamento na Europa, sem treino e com opção de modelo local no Premium.'
+    en: 'Support for qualitative coding as a benchmark for the human coder: it retrieved about two thirds of human-coded segments. Processing in Europe, no training, and a local model option in Premium.'
+  cuidado:
+    pt: Quase metade dos trechos marcados pela IA não coincidiu com a codificação humana. Instruções detalhadas melhoram a estabilidade. O uso com dados de participantes exige consentimento específico.
+    en: Almost half of the segments marked by the AI did not match human coding. Detailed instructions improve stability. Using it with participant data requires specific consent.
+  alternativa:
+    pt: NVivo ou ATLAS.ti.
+    en: NVivo or ATLAS.ti.
+  refs:
+  - pt: 'Schueller, T., Trettin, A., & Huber, S. (2026). Evaluating AI-assisted deductive coding in MAXQDA: a methodological analysis of inputs and outputs. International Journal of Qualitative Methods, 25.'
+    en: 'Schueller, T., Trettin, A., & Huber, S. (2026). Evaluating AI-assisted deductive coding in MAXQDA: a methodological analysis of inputs and outputs. International Journal of Qualitative Methods, 25.'
+    link: https://doi.org/10.1177/16094069251407046
+    tipo: artigo
+  - pt: 'Wheeler, K. (2026). Technological reflexivity in practice: how MAXQDA, NVivo, and ChatGPT shape qualitative survey analysis. Qualitative Research in Psychology, 1-27.'
+    en: 'Wheeler, K. (2026). Technological reflexivity in practice: how MAXQDA, NVivo, and ChatGPT shape qualitative survey analysis. Qualitative Research in Psychology, 1-27.'
+    link: https://doi.org/10.1080/14780887.2025.2602820
+    tipo: artigo
+  - pt: CAQDAS Networking Project, University of Surrey (s.d.). Ethics of AI in QDA (Qual-AI).
+    en: CAQDAS Networking Project, University of Surrey (n.d.). Ethics of AI in QDA (Qual-AI).
+    link: https://www.surrey.ac.uk/computer-assisted-qualitative-data-analysis/qual-ai/ethics-ai-qda
+    tipo: guia
+- id: napkin-ai
+  slug: napkin-ai
+  nome:
+    pt: Napkin AI
+    en: Napkin AI
+  empresa: Napkin AI (Second Layer, Inc.)
+  site: https://www.napkin.ai
+  grupo: dados
+  etapas:
+  - 8
+  evidencia: sem
+  selos:
+  - gratuito-limites
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com 500 créditos por semana. Plus US$ 9/mês. Sem desconto para estudantes.
+    en: Free with 500 credits a week. Plus US$ 9/month. No student discount.
+  indicada:
+    pt: Transformar texto em diagramas e esquemas para aulas, apresentações e redes sociais.
+    en: Turning text into diagrams and schematics for classes, presentations and social media.
+  cuidado:
+    pt: Não há avaliação independente. Visuais gerados por IA podem parecer convincentes e conter erros científicos, e periódicos como a Nature restringem imagens geradas por IA. As fontes divergem sobre o uso dos dados para treino.
+    en: There is no independent evaluation. AI-generated visuals can look convincing and contain scientific errors, and journals such as Nature restrict AI-generated images. Sources disagree on whether your data are used for training.
+  alternativa:
+    pt: Diagramas feitos por você no Canva ou no PowerPoint.
+    en: Diagrams you make yourself in Canva or PowerPoint.
+  refs:
+  - pt: Kansas State University, Division of IT (s.d.). Examples of AI tools not approved by K-State (Additional AI Tools list).
+    en: Kansas State University, Division of IT (n.d.). Examples of AI tools not approved by K-State (Additional AI Tools list).
+    link: https://www.k-state.edu/arm/records/topics/best-practices/Additional%20AI%20Tools%20list.pdf
+    tipo: guia
+  - pt: Ziman, R., Saharan, S., McGill, G. G., & Garrison, L. (2025). "It looks sexy but it's wrong." Tensions in creativity and accuracy using genAI for biomedical visualization. IEEE Transactions on Visualization and Computer Graphics, 32(1), 320-330.
+    en: Ziman, R., Saharan, S., McGill, G. G., & Garrison, L. (2025). "It looks sexy but it's wrong." Tensions in creativity and accuracy using genAI for biomedical visualization. IEEE Transactions on Visualization and Computer Graphics, 32(1), 320-330.
+    link: https://doi.org/10.1109/tvcg.2025.3633883
+    tipo: artigo
+  - pt: Nature (2023). Why Nature will not allow the use of generative AI in images and video. Nature, 618, 214 (editorial).
+    en: Nature (2023). Why Nature will not allow the use of generative AI in images and video. Nature, 618, 214 (editorial).
+    link: https://doi.org/10.1038/d41586-023-01546-4
+    tipo: guia
+- id: canva
+  slug: canva
+  nome:
+    pt: Canva (recursos de IA)
+    en: Canva (AI features)
+  empresa: Canva
+  site: https://www.canva.com
+  grupo: dados
+  etapas:
+  - 8
+  evidencia: sem
+  selos:
+  - gratuito
+  - reais
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito. Pro R$ 35/mês. O Canva Education gratuito vale só para a educação básica; universidades têm o Canva Campus, sob consulta.
+    en: Free. Pro R$ 35/month. Free Canva Education covers only K-12; universities have Canva Campus, on request.
+  indicada:
+    pt: Materiais de divulgação, pôsteres e apresentações. Em conta institucional, para material sem dados restritos.
+    en: Outreach materials, posters and presentations. Use an institutional account and only material without restricted data.
+  cuidado:
+    pt: Guias universitários vetam inserir pesquisa não publicada ou dados sensíveis. Imagens geradas por IA podem ser cientificamente erradas e têm restrições em periódicos. O Canva Education gratuito vale só para a educação básica.
+    en: University guides bar entering unpublished research or sensitive data. AI-generated images can be scientifically wrong and are restricted by journals. Free Canva Education covers only K-12.
+  alternativa:
+    pt: Ferramentas de diagrama sem IA generativa para figuras científicas.
+    en: Diagram tools without generative AI for scientific figures.
+  refs:
+  - pt: Kansas State University, Division of IT (s.d.). Examples of AI tools not approved by K-State (Additional AI Tools list).
+    en: Kansas State University, Division of IT (n.d.). Examples of AI tools not approved by K-State (Additional AI Tools list).
+    link: https://www.k-state.edu/arm/records/topics/best-practices/Additional%20AI%20Tools%20list.pdf
+    tipo: guia
+  - pt: University of Puget Sound (s.d.). AI tool use and confidentiality.
+    en: University of Puget Sound (n.d.). AI tool use and confidentiality.
+    link: https://www.pugetsound.edu/ai-puget-sound/ai-tool-use-confidentiality
+    tipo: guia
+  - pt: Ziman, R., Saharan, S., McGill, G. G., & Garrison, L. (2025). "It looks sexy but it's wrong." Tensions in creativity and accuracy using genAI for biomedical visualization. IEEE Transactions on Visualization and Computer Graphics, 32(1), 320-330.
+    en: Ziman, R., Saharan, S., McGill, G. G., & Garrison, L. (2025). "It looks sexy but it's wrong." Tensions in creativity and accuracy using genAI for biomedical visualization. IEEE Transactions on Visualization and Computer Graphics, 32(1), 320-330.
+    link: https://doi.org/10.1109/tvcg.2025.3633883
+    tipo: artigo
+  - pt: Nature (2023). Why Nature will not allow the use of generative AI in images and video. Nature, 618, 214 (editorial).
+    en: Nature (2023). Why Nature will not allow the use of generative AI in images and video. Nature, 618, 214 (editorial).
+    link: https://doi.org/10.1038/d41586-023-01546-4
+    tipo: guia
+- id: gamma
+  slug: gamma
+  nome:
+    pt: Gamma
+    en: Gamma
+  empresa: Gamma Tech
+  site: https://gamma.app
+  grupo: dados
+  etapas:
+  - 8
+  evidencia: sem
+  selos:
+  - gratuito-limites
+  - treina
+  verificado_em: '2026-11-29'
+  preco:
+    pt: Gratuito com 400 créditos que não se renovam. Preços dos planos pagos não exibidos de forma acessível.
+    en: Free with 400 one-off credits. Paid plan prices not accessibly displayed.
+  indicada:
+    pt: Rascunhos rápidos de apresentações a partir de texto.
+    en: Quick presentation drafts from text.
+  cuidado:
+    pt: Não há avaliação independente. Treina com dados dos usuários por padrão nos planos individuais, e um guia universitário desaconselha o uso profissional. Visuais gerados exigem revisão.
+    en: There is no independent evaluation. It trains on user data by default on individual plans, and a university guide advises against professional use. Generated visuals need review.
+  alternativa:
+    pt: Canva ou o editor de apresentações da sua instituição.
+    en: Canva or your institution's presentation editor.
+  refs:
+  - pt: Kansas State University, Division of IT (s.d.). Examples of AI tools not approved by K-State (Additional AI Tools list).
+    en: Kansas State University, Division of IT (n.d.). Examples of AI tools not approved by K-State (Additional AI Tools list).
+    link: https://www.k-state.edu/arm/records/topics/best-practices/Additional%20AI%20Tools%20list.pdf
+    tipo: guia
+  - pt: Ziman, R., Saharan, S., McGill, G. G., & Garrison, L. (2025). "It looks sexy but it's wrong." Tensions in creativity and accuracy using genAI for biomedical visualization. IEEE Transactions on Visualization and Computer Graphics, 32(1), 320-330.
+    en: Ziman, R., Saharan, S., McGill, G. G., & Garrison, L. (2025). "It looks sexy but it's wrong." Tensions in creativity and accuracy using genAI for biomedical visualization. IEEE Transactions on Visualization and Computer Graphics, 32(1), 320-330.
+    link: https://doi.org/10.1109/tvcg.2025.3633883
+    tipo: artigo

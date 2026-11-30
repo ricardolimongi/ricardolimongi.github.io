@@ -38,6 +38,10 @@ Instruções permanentes para o Claude Code neste repositório. Leia também `SI
 | palestra | talk |
 | materiais | resources |
 | eventos | events |
+| Pesquisa Científica com Uso de Inteligência Artificial (Pesquisa com IA) | AI in Scientific Research (AI in Research) |
+| etapa da pesquisa | research stage |
+| evidência forte / moderada / limitada | strong / moderate / limited evidence |
+| sem avaliação independente | no independent evaluation |
 
 Se aparecer um termo novo que se repetirá, adicione-o a esta tabela e avise o usuário.
 

@@ -1,0 +1,6 @@
+{%- assign f = include.f -%}
+<li class="hub-item"><a href="{{ fbase | append: f.slug | append: '/' | relative_url }}">{{ f.nome[lang] }}</a>
+  <span class="hub-selos"><span class="hub-ev ev-{{ f.evidencia }}">{{ h.evidencias[f.evidencia][lang] }}</span>{% for s in f.selos %}<span class="hub-selo s-{{ s }}">{{ h.selos[s][lang] }}</span>{% endfor %}</span>
+  <span class="hub-ind">{{ f.indicada[lang] | split: ". " | first | append: "." | replace: "..", "." }}</span>{% if include.etapas %}
+  <span class="hub-ets">{{ hr.etapas_curto[lang] }}: {{ f.etapas | join: ", " }}</span>{% endif %}
+</li>

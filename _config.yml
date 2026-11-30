@@ -13,6 +13,9 @@ exclude:
   - SITE_SPEC.md
   - CONTEUDO_INICIAL.md
   - PROMPTS_SITE.md
+  - HUB_PROPOSTA.md
+  - DIAGNOSTICO_FERRAMENTAS.md
+  - ORIENTACOES_FERRAMENTAS.md
   - README.md
   - lattes.pdf
   - foto.png

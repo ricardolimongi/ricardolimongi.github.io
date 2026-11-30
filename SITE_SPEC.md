@@ -68,6 +68,7 @@ Ordem e conteúdo. Uma seção só aparece se tiver itens no arquivo de dados co
 - **Páginas de material:** conteúdos longos ganham página própria em `/materiais/<slug>/` e `/en/resources/<slug>/`, com layout `material` e conteúdo em `_data/paginas/<nome>.yml` (blocos md, video, modelo e arquivo, sempre pt e en). O cartão em Materiais aponta para ela.
 - **Vídeos:** tocam no próprio cartão após o clique (campo `youtube`); playlists usam `playlist: true`.
 - **Publicações:** lista em texto, mais recentes primeiro, gerada de `publications.yml`. Cada artigo liga ao DOI e mostra citações (Google Scholar, com data) e a classificação do periódico (`journals.yml`: Nova Classificação CAPES 2025-2028 via Periódicos-ADM só na versão em português, SJR do SCImago e ABS via Periódicos-ADM, com nota de fonte e data). DOI: `_tools/publicacoes.py`. Citações: `_tools/scholar.py`. Depois das mais recentes, "Mais citadas" traz 5 produções de qualquer tipo (`most_cited.yml`, Google Scholar, com data). Mostrar todos os artigos do ano mais recente (no mínimo 5) e link para Google Scholar, ORCID e Lattes.
+- **Hub Pesquisa com IA:** "Pesquisa Científica com Uso de Inteligência Artificial" / "AI in Scientific Research", em `/pesquisa-com-ia/` e `/en/ai-in-research/`, com link no menu. Catálogo das ferramentas de IA organizado pelas 8 etapas da pesquisa: início, uma página por etapa, lista A a Z, ficha de cada ferramenta (indicada, cuidado, alternativa, preço, etapas, avaliações independentes) e método. Textos em `_data/hub.yml`; ferramentas em `_data/hub_ferramentas.yml` (sempre pt e en, com `verificado_em` e referências com link). Layout `hub`, include `hub_item.html`. As páginas são geradas: depois de mudar etapas ou ferramentas, rode `LANG=en_US.UTF-8 ruby _tools/hub_paginas.rb` (apaga e recria as duas pastas). Orientações só entram depois de validadas pelo Ricardo; preços mudam, então a ficha sempre traz o aviso e a data de verificação.
 - **Contato:** canal do YouTube em destaque e links: Lattes, ORCID, Google Scholar, YouTube, Instagram, LinkedIn, Substack.
 
 ## 5. Identidade visual
@@ -106,8 +107,13 @@ _data/
   most_cited.yml    # produções mais citadas, todos os tipos
   paginas/          # páginas de material (pt/en)
   publications.yml  # publicações (título no idioma original)
+  hub.yml           # textos e etapas do hub Pesquisa com IA (pt/en)
+  hub_ferramentas.yml # fichas das ferramentas do hub (pt/en)
 _includes/          # uma include por seção + head, header, footer, card
 _layouts/home.html
+_layouts/hub.html  # páginas do hub (geradas por _tools/hub_paginas.rb)
+pesquisa-com-ia/    # gerado; não editar à mão
+en/ai-in-research/  # gerado; não editar à mão
 assets/css/site.css
 assets/img/         # foto, miniaturas (WebP, máx. 200 KB cada)
 assets/files/       # materiais para baixar
