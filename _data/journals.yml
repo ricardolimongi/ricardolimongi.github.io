@@ -39,6 +39,12 @@
     - { system: CAPES, lang: pt, value: "MB", year: "2025-2028" }
     - { system: SJR, value: "Q1", year: "2025" }
     - { system: ABS, value: TODO, year: TODO }
+- venue: "Foundations and Trends in Marketing"
+  issn: ["1555-0753", "1555-0761"]
+  ratings:
+    - { system: CAPES, lang: pt, value: "MB", year: "2025-2028" }
+    - { system: SJR, value: "Q1", year: "2025" }
+    - { system: ABS, value: TODO, year: TODO }
 - venue: "Future Studies Research Journal"
   issn: ["2175-5825"]
   ratings:
