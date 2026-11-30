@@ -1,10 +1,5 @@
 # Produções além dos artigos publicados (publications.yml). Fonte: lattes.pdf.
 - group: accepted
-  title: "AI Agents in Marketing"
-  authors: "Brei, V. A.; Limongi, R.; Netto, C. S.; Damasio, L."
-  venue: "Foundations and Trends"
-  year: 2026
-- group: accepted
   title: "Estilos de Aprendizagem e o Trabalho do Dirigente da Pequena Empresa: Uma Survey"
   authors: "Rosim, D.; Limongi, R.; Machado, C. A.; Escrivao Filho, E."
   venue: "READ: Revista de Administração da EA/UFRGS"
