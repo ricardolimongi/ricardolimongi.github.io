@@ -1,4 +1,22 @@
 # Itens com data ou links em TODO não aparecem no site.
+- id: declarar-ia-na-pesquisa
+  date: 2026-11-30
+  type: video
+  youtube: "QHWJMM9KHfM"
+  thumb: "https://i.ytimg.com/vi/QHWJMM9KHfM/hqdefault.jpg"
+  title:
+    pt: "Ninguém te ensinou a declarar IA na pesquisa (a planilha que resolve)"
+    en: "Nobody taught you how to declare AI use in research (the spreadsheet that solves it)"
+  summary:
+    pt: "As cinco competências que faltam na formação para declarar o uso de IA e o caderno de pesquisa que gera a declaração pronta."
+    en: "The five skills missing from research training for declaring AI use, and the research notebook that produces a ready-made statement."
+  links:
+    - label: { pt: "Assistir no YouTube", en: "Watch on YouTube" }
+      url: "https://www.youtube.com/watch?v=QHWJMM9KHfM"
+    - label: { pt: "Abrir o caderno de pesquisa", en: "Open the research notebook" }
+      url: /materiais/portaria-cnpq-3004/
+      url_en: /en/resources/cnpq-ordinance-3004/
+  content_language: pt
 - id: caderno-proposta-scispace
   date: 2026-11-25
   type: material
