@@ -45,6 +45,19 @@
   time: { pt: "14h às 16h", en: "2 pm to 4 pm" }
   place: { pt: "Centro de Eventos do Ceará, Fortaleza (CE)", en: "Centro de Eventos do Ceará, Fortaleza, Brazil" }
   url: "https://www.even3.com.br/enedif2026/"
+- id: aiml-temple-2026-digital-twins
+  name:
+    pt: "2026 Conference on Artificial Intelligence, Machine Learning, and Business Analytics"
+    en: "2026 Conference on Artificial Intelligence, Machine Learning, and Business Analytics"
+  name_lang: en
+  type: apresentacao-artigo
+  paper:
+    title: "Digital Twins Abroad: Can LLM Twins Stand in for Latin American Public Opinion on the US–China Rivalry?"
+  date: 2026-12-12
+  time: { pt: "sessão das 15h20 às 16h32", en: "session from 3:20 pm to 4:32 pm" }
+  timezone: { pt: "horário de Filadélfia, UTC-5; 17h20 às 18h32 em Brasília", en: "Philadelphia time, UTC-5; 5:20 pm to 6:32 pm in Brasília" }
+  place: { pt: "Fox School of Business, Temple University, Filadélfia (EUA)", en: "Fox School of Business, Temple University, Philadelphia, USA" }
+  url: "https://www.fox.temple.edu/faculty-research/institutes-centers/global-institute-artificial-intelligence-business-analytics/conferences/2026-conference-artificial-intelligence-machine-learning-business-analytics"
 - id: aib-lac-2027-whose-reasoning
   name:
     pt: "AIB-LAC 2027: Whose Reasoning Is It? Preserving Student Ownership of Thinking in an AI-Saturated Classroom: A Latin American and Caribbean Perspective"
