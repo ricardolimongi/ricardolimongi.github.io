@@ -15,6 +15,8 @@
   pages: "e28474"
   url: TODO
   doi: "10.5585/2026.28474"
+  citations: 1
+  citations_date: 2026-12-01
 - title: "The Use of Artificial Intelligence in Management Research Methods"
   authors: "Limongi, R.; Rodrigues, J. M.; Gupta, R.; Marinao-Artigas, E."
   venue: "Revista de Administração Contemporânea (RAC)"
@@ -32,7 +34,7 @@
   url: TODO
   doi: "10.32635/2176-9745.rbc.2026v72n1.5712"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "IA no ensino e na pesquisa em ensino: desafios, potencialidades e perspectivas"
   authors: "Oliveira, R. G.; Limongi, R.; Azevedo, R. O. M."
   venue: "Revista de Estudos e Pesquisas sobre Ensino Tecnológico"
@@ -42,7 +44,7 @@
   url: TODO
   doi: "10.31417/educitec.v12.3008"
   citations: 2
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Narrow Artificial Intelligence, Supply Chain Resilience, and SMEs in Developing Countries: A Protocol for a Scoping Review"
   authors: "Oo, H.; Torres, M.; Abdallah, C.; Limongi, R.; Costa, M.; Hourneaux Junior, F.; Cardoso, F. M. C. B.; Sousa, M. M."
   venue: "International Journal of Qualitative Methods"
@@ -60,7 +62,7 @@
   url: TODO
   doi: "10.1108/rausp-11-2024-0242"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Beyond Regulation: How AI Reshapes What We Write, How We Review, and Why It Matters for Business Administration"
   authors: "Limongi, R."
   venue: "Brazilian Administration Review (BAR)"
@@ -70,7 +72,7 @@
   url: TODO
   doi: "10.1590/1807-7692bar2026260056"
   citations: 3
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Inteligência Híbrida no Cuidado: O que a Inteligência Artificial pode e não pode substituir"
   authors: "Limongi, R."
   venue: "Revista Cogitare Enfermagem"
@@ -80,7 +82,7 @@
   url: TODO
   doi: "10.1590/ce.v31i0.104188pt"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Blind Spots in Product Design: Utilitarian-Hedonic Choices, Psychological Processes and Retail Strategy Interplay for Visually Impaired Consumers"
   authors: "Bizarrias, F. S.; Lopes, E. L.; Cornacchioni, B. V.; Gabriele, M. L. D. S.; Limongi, R."
   venue: "Journal of Consumer Affairs"
@@ -89,8 +91,6 @@
   pages: "1-21"
   url: TODO
   doi: "10.1111/joca.70055"
-  citations: 0
-  citations_date: 2026-11-25
 - title: "Digital narratives, consumer engagement, and symbolic value: the application of e-storytelling in artisanal product marketing"
   authors: "Oliveira Junior, J. R.; Limongi, R.; Eastman, J. K.; Grigsby, J. L."
   venue: "Food Quality and Preference"
@@ -100,7 +100,7 @@
   url: TODO
   doi: "10.1016/j.foodqual.2026.106013"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "From performance to human-AI coproduction: Reconceptualizing justice administration in the age of artificial intelligence"
   authors: "Dias, S. A. J.; Sátiro, R. M.; Limongi, R."
   venue: "Social Sciences & Humanities Open"
@@ -110,7 +110,7 @@
   url: TODO
   doi: "10.1016/j.ssaho.2026.103145"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "When AI Sets the Price: How Consumers Interpret Price Formats and Intent"
   authors: "Chacon, A.; Limongi, R."
   venue: "Journal of Consumer Affairs"
@@ -120,7 +120,7 @@
   url: TODO
   doi: "10.1111/joca.70080"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Revisão Bibliométrica Com Apoio Da Inteligência Artificial: Um Tutorial Integrativo Entre Biblioshiny E Scispace Copilot"
   authors: "Guedes, T.; Brandão, M.; Limongi, R.; Sarcinelli, A.; Leite, M. C."
   venue: "Administração: Ensino e Pesquisa (RAEP)"
@@ -130,7 +130,7 @@
   url: TODO
   doi: "10.13058/raep.2026.v27n2.2631"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Tecnologias e mídias na produção do conhecimento: para qual sociedade?"
   authors: "Limongi, R."
   venue: "Educação, Escola & Sociedade"
@@ -140,7 +140,7 @@
   url: TODO
   doi: "10.46551/ees.v22n24a07"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Generative AI in Management Research: Assistant, Co-Author, or Contaminant?"
   authors: "Limongi, R."
   venue: "Brazilian Administration Review (BAR)"
@@ -150,7 +150,7 @@
   url: TODO
   doi: "10.1590/1807-7692bar2026260285"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Formação acadêmica do CEO e Práticas ESG: evidências compatíveis com uma condição de contorno para a Teoria dos Escalões Superiores em empresas brasileiras de alto engajamento em sustentabilidade"
   authors: "Rodrigues, K. W. S.; Limongi, R."
   venue: "Revista Ibero-Americana de Estratégia"
@@ -160,7 +160,7 @@
   url: TODO
   doi: "10.5585/2026.28961"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Deciding with the machine: hybrid intelligence and the future of clinical judgment in nursing"
   authors: "Limongi, R."
   venue: "Revista Latino-Americana de Enfermagem"
@@ -170,7 +170,7 @@
   url: TODO
   doi: "10.1590/1518-8345.0000.5129"
   citations: 0
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Systematic Literature Reviews in Business Administration: Dead, Alive, or in Need of Reinvention?"
   authors: "Limongi, R.; Bassi-Suter, M.; Galleli, B."
   venue: "Brazilian Administration Review (BAR)"
@@ -180,7 +180,7 @@
   url: TODO
   doi: "10.1590/1807-7692bar2026260146"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Sentiment analysis: a tutorial with Python"
   authors: "Miranda Filho, S. S.; Limongi, R.; Martins, F. S."
   venue: "REMark: Revista Brasileira de Marketing"
@@ -198,7 +198,7 @@
   url: TODO
   doi: "10.18568/internext.v20i1.819"
   citations: 3
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Celebration Time: 20 Years of Brazilian Administration Review"
   authors: "Guimaraes, T. A.; Quintella, R. H.; Carneiro, J. M. T.; Farias, S. A.; Bellini, C. G. P.; Garrido, I. L.; Limongi, R."
   venue: "Brazilian Administration Review (BAR)"
@@ -223,8 +223,8 @@
   pages: "1-24"
   url: TODO
   doi: "10.7819/rbgn.v27i01.4292"
-  citations: 9
-  citations_date: 2026-11-25
+  citations: 11
+  citations_date: 2026-12-01
 - title: "Open Science in Three Acts: Foundations, Practice, and Implementation: First Act"
   authors: "Limongi, R.; Rogers, P."
   venue: "Brazilian Administration Review (BAR)"
@@ -234,7 +234,7 @@
   url: TODO
   doi: "10.1590/1807-7692bar2025250079"
   citations: 9
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Open Science in Three Acts: Foundations, Practice, and Implementation: Second Act"
   authors: "Limongi, R.; Rogers, P."
   venue: "Brazilian Administration Review (BAR)"
@@ -252,7 +252,7 @@
   url: TODO
   doi: "10.1590/s0034-759020250610"
   citations: 2
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Reviewing is Building: The Sustainability of Science and the Role of Reviewers"
   authors: "Chimenti, P.; Limongi, R."
   venue: "Revista de Administração Contemporânea (RAC)"
@@ -262,7 +262,7 @@
   url: TODO
   doi: "10.1590/1982-7849rac2025250305.en"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Open Science in Three Acts: Foundations, Practice, and Implementation: Third Act"
   authors: "Rogers, P.; Limongi, R."
   venue: "Brazilian Administration Review (BAR)"
@@ -272,7 +272,7 @@
   url: TODO
   doi: "10.1590/1807-7692bar2025250162"
   citations: 7
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Unraveling the nexus: social entrepreneur intention and socioeconomic development with mediating role of entrepreneurial knowledge"
   authors: "Gul, S.; Limongi, R.; Syed, H. W. U."
   venue: "Kybernetes"
@@ -282,7 +282,7 @@
   url: TODO
   doi: "10.1108/k-03-2024-0794"
   citations: 31
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "1+1 > 2: Integrating Analytical Techniques in the Age of AI"
   authors: "Limongi, R.; Brei, V. A.; Almeida, V. S.; Francisco, E. R."
   venue: "Brazilian Administration Review (BAR)"
@@ -292,7 +292,7 @@
   url: TODO
   doi: "10.1590/1807-7692bar2025250230"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "ThinkBox: Integrating generative artificial intelligence into graduate studies in administration: impacts, ethical dilemmas, and methodological paths"
   authors: "Arruda Filho, E. J. M.; Limongi, R.; Lennon, M. M."
   venue: "REGE: Revista de Gestão USP"
@@ -302,7 +302,7 @@
   url: TODO
   doi: "10.1108/rege-10-2025-218"
   citations: 2
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Unraveling corporate brand equity: a measurement model based on consumer perception of corporate brands"
   authors: "Porto, R. B.; Foxall, G.; Limongi, R.; Barbosa, D."
   venue: "Journal of Modelling in Management"
@@ -312,7 +312,7 @@
   url: TODO
   doi: "10.1108/jm2-04-2023-0067"
   citations: 23
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Resiliência e Estratégia: Uma Jornada Reflexiva Pela Publicação em Pesquisa de Marketing"
   authors: "Limongi, R."
   venue: "RIMAR"
@@ -330,7 +330,7 @@
   url: TODO
   doi: "10.5585/remark.v23i2.22190"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "The use of artificial intelligence in scientific research with integrity and ethics"
   authors: "Limongi, R."
   venue: "Future Studies Research Journal"
@@ -340,7 +340,7 @@
   url: TODO
   doi: "10.24023/futurejournal/2175-5825/2024.v16i1.845"
   citations: 103
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Honoring the Past, Embracing the Future"
   authors: "Limongi, R."
   venue: "Brazilian Administration Review (BAR)"
@@ -374,7 +374,7 @@
   url: TODO
   doi: "10.1590/1807-7692bar2024240162"
   citations: 16
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Traditional Research versus Advanced Algorithms: Is Survey in the Last Days?"
   authors: "Gabriele, M. L. D. S.; Mazzon, J. A.; Isabella, G.; Limongi, R.; Lopes, E. L.; Brei, V. A."
   venue: "Revista de Administração Contemporânea (RAC)"
@@ -383,8 +383,8 @@
   pages: "1-6"
   url: TODO
   doi: "10.1590/1982-7849rac2024240246.en"
-  citations: 1
-  citations_date: 2026-11-25
+  citations: 2
+  citations_date: 2026-12-01
 - title: "Potential of Artificial Intelligence in Evidence-Based Practice in Nursing"
   authors: "Costa, I. C. P.; Costa, A. S.; Mendes, K. D. S.; Limongi, R."
   venue: "Revista Brasileira de Enfermagem"
@@ -394,7 +394,7 @@
   url: TODO
   doi: "10.1590/0034-7167.2024770501"
   citations: 13
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Análise de Sentimento na Área de Gestão e Negócios: Uma Visão Geral e Proposta de Agenda de Pesquisa"
   authors: "Lula, C. S. G.; Limongi, R."
   venue: "RIMAR"
@@ -412,7 +412,7 @@
   url: TODO
   doi: "10.3390/app13074543"
   citations: 60
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "No public surveys, no data? A proposal for income forecast in Brazilian municipalities"
   authors: "Limongi, R.; Ronqui, R. M.; Coelho, P. P. T.; Francisco, E. R."
   venue: "Revista Ibero-Americana de Estratégia"
@@ -422,7 +422,7 @@
   url: TODO
   doi: "10.5585/2023.22993"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Impact of Financial Inclusion, Globalization, Renewable Energy, ICT, and Economic Growth on CO2 Emission in OBOR Countries"
   authors: "Tsimisaraka, R. S. M.; Xiang, L.; Andrianarivo, A. R. N. A.; Josoa, E. Z.; Khan, N.; Hanif, M. S.; Khurshid, A.; Limongi, R."
   venue: "Sustainability"
@@ -431,8 +431,8 @@
   pages: "1-16"
   url: TODO
   doi: "10.3390/su15086534"
-  citations: 108
-  citations_date: 2026-11-25
+  citations: 109
+  citations_date: 2026-12-01
 - title: "Expulsão e Polêmica! A Gestão de Crise de uma Participante de Reality"
   authors: "Limongi, R.; Spindola, L.; Porto, R. B.; Silva, A. L. B."
   venue: "Revista Alcance (Eletrônica)"
@@ -449,8 +449,8 @@
   pages: "709-739"
   url: TODO
   doi: "10.1080/0267257x.2021.1996444"
-  citations: 71
-  citations_date: 2026-11-25
+  citations: 72
+  citations_date: 2026-12-01
 - title: "A story to sell: The influence of storytelling on consumers' purchasing behavior"
   authors: "Oliveira Júnior, J. R.; Limongi, R.; Lim, W. M.; Eastman, J. K.; Kumar, S."
   venue: "Psychology and Marketing"
@@ -459,8 +459,8 @@
   pages: "239-261"
   url: TODO
   doi: "10.1002/mar.21758"
-  citations: 248
-  citations_date: 2026-11-25
+  citations: 251
+  citations_date: 2026-12-01
 - title: "Effects of Cross-border Merger and Acquisition on the Operational Risk of US and Canadian Companies"
   authors: "Paula, B. L.; Pimenta, D. P.; Limongi, R.; Borsatto, J. M. L. S.; Oliveira, R. M."
   venue: "Global Business Review"
@@ -470,7 +470,7 @@
   url: TODO
   doi: "10.1177/0972150919895092"
   citations: 8
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Assessing the effects of COVID-19-related risk on online shopping behavior"
   authors: "Soares, J. C.; Limongi, R.; de Sousa Júnior, J. H.; Santos, W. S.; Raasch, M.; Hoeckesfeld, L."
   venue: "Journal of Marketing Analytics"
@@ -480,7 +480,7 @@
   url: TODO
   doi: "10.1057/s41270-022-00156-9"
   citations: 98
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "The use of agile methodologies and their contribution to innovation of the business model: a study of multiple cases in the context of incubators and startups"
   authors: "Mota, P. G.; Silva, A. L. B.; Limongi, R."
   venue: "REGEPE"
@@ -490,7 +490,7 @@
   url: TODO
   doi: "10.14211/ibjesb.e2170"
   citations: 8
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Do 'Off' ao 'On' no Mercado Atacado de Moda: o Potencial de Influenciadores Digitais"
   authors: "Limongi, R.; Dias, A. P. C.; Silva, A. L. B.; Oliveira, D. S.; Freire, O. B. L."
   venue: "Administração: Ensino e Pesquisa (RAEP)"
@@ -500,7 +500,7 @@
   url: TODO
   doi: "10.13058/raep.2021.v22n1.1888"
   citations: 3
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Chocolates e Outras 'Legrias': Dilema da Escolha do Canal de Venda"
   authors: "Silva, A. L. B.; Limongi, R.; Gomes, A. C.; Pimenta, D. P."
   venue: "Revista de Administração Contemporânea (RAC)"
@@ -510,7 +510,7 @@
   url: TODO
   doi: "10.1590/1982-7849rac2021200235.por"
   citations: 3
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Hoje é dia de postar? Um estudo cross-cultural no Twitter"
   authors: "Soares, J. C.; Petroll, M. M.; Limongi, R."
   venue: "REMark: Revista Brasileira de Marketing"
@@ -520,7 +520,7 @@
   url: TODO
   doi: "10.5585/remark.v20i3.17668"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Comunicação boca a boca como instrumento de marketing para micro e pequenas empresas"
   authors: "Uchoa, M. T.; Limongi, R.; Silva, A. L. B."
   venue: "Revista Gestão Organizacional (RGO)"
@@ -530,7 +530,7 @@
   url: TODO
   doi: "10.22277/rgo.v14i3.5442"
   citations: 2
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Engagement in a social media: an analysis in higher education institutions"
   authors: "Soares, J. C.; Limongi, R.; Cohen, E. D."
   venue: "Online Information Review"
@@ -540,7 +540,7 @@
   url: TODO
   doi: "10.1108/oir-06-2020-0242"
   citations: 71
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Sales-based Brand Equity as a Performance Driver in 'The Country of Soccer'"
   authors: "de Almeida, M. I. S.; Limongi, R.; Oliveira, D. S.; Camargo Filho, A.; Rocha, P. A. S."
   venue: "Revista de Administração Contemporânea (RAC)"
@@ -550,7 +550,7 @@
   url: TODO
   doi: "10.1590/1982-7849rac2020180284"
   citations: 6
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Práticas Contemporâneas de Marketing: O Caso de Pequenas Empresas de Confecção de Vestuários"
   authors: "Cittadin, J.; Sarquis, A. B.; Limongi, R.; Pizzinatto, N. K."
   venue: "REGEPE"
@@ -560,7 +560,7 @@
   url: TODO
   doi: "10.14211/regepe.v9i3.1547"
   citations: 4
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Deviances from planned purchases: consumer learning history and behavior setting implications to consumer spending"
   authors: "de Almeida, M. I. S.; Limongi, R.; Porto, R. B.; Oliveira, D. S."
   venue: "Revista Brasileira de Gestão de Negócios (RBGN)"
@@ -570,7 +570,7 @@
   url: TODO
   doi: "10.7819/rbgn.v22i2.4053"
   citations: 6
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "How marketing balances the battle between premium and regular products? Brand sales dynamics in an emerging market"
   authors: "Almeida, M. I. S.; Porto, R. B.; Limongi, R."
   venue: "International Journal of Emerging Markets"
@@ -580,7 +580,7 @@
   url: TODO
   doi: "10.1108/ijoem-06-2019-0457"
   citations: 5
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Comunicação organizacional nas mídias sociais em tempos de COVID-19"
   authors: "Santos, K. B.; Saran, A. P.; Limongi, R.; Silva, A. L. B.; Gomes, A. C."
   venue: "Revista Eletrônica Gestão e Sociedade"
@@ -590,7 +590,7 @@
   url: TODO
   doi: "10.21171/ges.v14i39.3298"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Visual merchandising: Uma análise bibliométrica e proposta de pesquisas futuras"
   authors: "Santos, K. B.; Martins, I. M.; Limongi, R."
   venue: "Contextus: Revista Contemporânea de Economia e Gestão"
@@ -600,7 +600,7 @@
   url: TODO
   doi: "10.19094/contextus.2020.60264"
   citations: 3
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Preditores da Correspondência Intenção-Compra e dos Níveis de Reforço Programado de Marcas de Especialidade"
   authors: "de Almeida, M. I. S.; Limongi, R.; Porto, R. B.; Santos, J. A."
   venue: "REMark: Revista Brasileira de Marketing"
@@ -610,7 +610,7 @@
   url: TODO
   doi: "10.5585/remark.v19i4.11126"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Quem Lidera sua Opinião? Influência dos Formadores de Opinião Digitais no Engajamento"
   authors: "de Almeida, M. I. S.; Limongi, R.; Camilo Junior, C. G.; Godoy, R. M. F."
   venue: "Revista de Administração Contemporânea (RAC)"
@@ -619,8 +619,8 @@
   pages: "115-137"
   url: TODO
   doi: "10.1590/1982-7849rac2018170028"
-  citations: 199
-  citations_date: 2026-11-25
+  citations: 200
+  citations_date: 2026-12-01
 - title: "Approaches that Affect Consumer-Based Brand Equity"
   authors: "Oliveira, D. S.; Souza, M. C.; Limongi, R."
   venue: "REMark: Revista Brasileira de Marketing"
@@ -630,7 +630,7 @@
   url: TODO
   doi: "10.5585/remark.v16i3.3596"
   citations: 20
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Does social media matter for post typology? Impact of post content on Facebook and Instagram metrics"
   authors: "Limongi, R.; Oliveira, D. S.; Almeida, M. I. S."
   venue: "Online Information Review"
@@ -640,7 +640,7 @@
   url: TODO
   doi: "10.1108/oir-06-2015-0176"
   citations: 372
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "'Engage and attract me, then I'll share you': an analysis of the impact of post category on viral marketing in a social networking site"
   authors: "Almeida, M. I. S.; Costa, M.; Limongi, R.; Scalco, P. R."
   venue: "Revista Brasileira de Gestão de Negócios (RBGN)"
@@ -650,7 +650,7 @@
   url: TODO
   doi: "10.7819/rbgn.v18i62.2620"
   citations: 30
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Gestão do marketing em micro e pequenas empresas"
   authors: "Limongi, R.; Miranda, J. R.; Camargo Filho, A.; Freitag, M. S. B.; Almeida, M. I. S."
   venue: "REGEPE"
@@ -659,8 +659,8 @@
   pages: "219-250"
   url: TODO
   doi: "10.14211/regepe.v4i2.197"
-  citations: 20
-  citations_date: 2026-11-25
+  citations: 21
+  citations_date: 2026-12-01
 - title: "Indicadores da Atividade Goiana em Pesquisa e Inovação: Potencialidades e Deficiências em Áreas Estratégicas no Desenvolvimento Científico e Tecnológico"
   authors: "Limongi, R.; Camargo Filho, A.; Almeida, M. I. S.; Oliveira, D. S."
   venue: "Revista de Administração da UEG"
@@ -676,7 +676,7 @@
   pages: "47-64"
   url: "https://revista.fumec.br/index.php/pretexto/article/view/2371"   # DOI 10.21714/pretexto.v16i4.2371 não resolve em doi.org (25/11/2026)
   citations: 9
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Experiential learning as teaching strategy for entrepreneurship: assessment of a Brazilian experience"
   authors: "Tete, M.; Limongi, R.; Severo, M.; Borges, C."
   venue: "International Journal of Innovation and Learning"
@@ -686,7 +686,7 @@
   url: TODO
   doi: "10.1504/ijil.2014.065547"
   citations: 27
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Lanchonete Tia Joana: mercado e estratégias de marca"
   authors: "Rocha, C. R.; Limongi, R.; Severo, M."
   venue: "GVcasos: Revista Brasileira de Casos de Ensino em Administração"
@@ -704,7 +704,7 @@
   url: TODO
   doi: "10.5585/remark.v13i5.2733"
   citations: 4
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Trem do Cerrado: Crescer ou não Crescer?"
   authors: "Tondolo, L. P.; Borges, C.; Borges, M. M.; Limongi, R."
   venue: "Revista Gestão Organizacional (RGO)"
@@ -714,7 +714,7 @@
   url: TODO
   doi: "10.22277/rgo.v6i1.1831"
   citations: 1
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "To plan or not to plan? An analysis of the impact of planning on the disbanding or growth of Brazilian start-ups"
   authors: "Borges, C.; Hashimoto, M.; Limongi, R."
   venue: "International Journal of Entrepreneurship and Small Business"
@@ -724,7 +724,7 @@
   url: TODO
   doi: "10.1504/ijesb.2013.052521"
   citations: 25
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01
 - title: "Ensino do marketing empreendedor: descrição e análise comparativa de experiências realizadas em duas regiões brasileiras"
   authors: "Limongi, R.; Tete, M.; Almeida, M. I. S.; Borges, C."
   venue: "Revista da Micro e Pequena Empresa (FACCAMP)"
@@ -734,4 +734,4 @@
   url: TODO
   doi: "10.6034/476"
   citations: 6
-  citations_date: 2026-11-25
+  citations_date: 2026-12-01

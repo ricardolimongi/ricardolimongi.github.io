@@ -1,5 +1,5 @@
 # Produções mais citadas, todos os tipos. Fonte: perfil no Google Scholar (consulta em retrieved). Ordem do arquivo = ordem no site.
-retrieved: 2026-11-25
+retrieved: 2026-12-01
 items:
   - type: article
     title: "Does social media matter for post typology? Impact of post content on Facebook and Instagram metrics"
@@ -13,28 +13,28 @@ items:
     authors: "Oliveira Júnior, J. R.; Limongi, R.; Lim, W. M.; Eastman, J. K.; Kumar, S."
     venue: "Psychology and Marketing"
     year: 2022
-    citations: 248
+    citations: 251
     doi: "10.1002/mar.21758"
   - type: article
     title: "Quem Lidera sua Opinião? Influência dos Formadores de Opinião Digitais no Engajamento"
     authors: "de Almeida, M. I. S.; Limongi, R.; Camilo Junior, C. G.; Godoy, R. M. F."
     venue: "Revista de Administração Contemporânea (RAC)"
     year: 2018
-    citations: 199
+    citations: 200
     doi: "10.1590/1982-7849rac2018170028"
   - type: book
     title: "Diretrizes para o uso ético e responsável da Inteligência Artificial Generativa: um guia prático para pesquisadores"
     authors: "Sampaio, R. C.; Sabbatini, M.; Limongi, R."
     venue: "Intercom"
     year: 2024
-    citations: 149
+    citations: 157
     url: "https://anpocs.org.br/wp-content/uploads/2025/11/2025-livro-diretrizes-ia.pdf"
   - type: article
     title: "Impact of Financial Inclusion, Globalization, Renewable Energy, ICT, and Economic Growth on CO2 Emission in OBOR Countries"
     authors: "Tsimisaraka, R. S. M.; Xiang, L.; Andrianarivo, A. R. N. A.; Josoa, E. Z.; Khan, N.; Hanif, M. S.; Khurshid, A.; Limongi, R."
     venue: "Sustainability"
     year: 2023
-    citations: 108
+    citations: 109
     doi: "10.3390/su15086534"
   - type: article
     title: "The use of artificial intelligence in scientific research with integrity and ethics"
@@ -55,7 +55,7 @@ items:
     authors: "Vieira, V. A.; Severo de Almeida, M. I.; Gabler, C. B.; Limongi, R.; Costa, M.; Pires da Costa, M."
     venue: "Journal of Marketing Management"
     year: 2022
-    citations: 71
+    citations: 72
     doi: "10.1080/0267257x.2021.1996444"
   - type: article
     title: "Engagement in a social media: an analysis in higher education institutions"
