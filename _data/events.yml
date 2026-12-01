@@ -58,6 +58,15 @@
   timezone: { pt: "horário de Filadélfia, UTC-5; 17h20 às 18h32 em Brasília", en: "Philadelphia time, UTC-5; 5:20 pm to 6:32 pm in Brasília" }
   place: { pt: "Fox School of Business, Temple University, Filadélfia (EUA)", en: "Fox School of Business, Temple University, Philadelphia, USA" }
   url: "https://www.fox.temple.edu/faculty-research/institutes-centers/global-institute-artificial-intelligence-business-analytics/conferences/2026-conference-artificial-intelligence-machine-learning-business-analytics"
+- id: semana-planejamento-ufg-2027-1-educar-era-ia
+  name:
+    pt: "Semana de Planejamento UFG 2027/1: Educar na Era da IA: Práticas Pedagógicas e Desafios Éticos"
+    en: "Semana de Planejamento UFG 2027/1: Educar na Era da IA: Práticas Pedagógicas e Desafios Éticos"
+  type: palestra
+  date: 2027-02-22
+  time: { pt: "14h30 às 16h30", en: "2:30 pm to 4:30 pm" }
+  place: { pt: "Auditório da Biblioteca Central, Campus Samambaia, UFG, Goiânia (GO)", en: "Central Library Auditorium, Samambaia Campus, UFG, Goiânia, Brazil" }
+  url: "https://prograd.ufg.br/n/206587-semana-de-planejamento-ufg-2027-1"
 - id: aib-lac-2027-whose-reasoning
   name:
     pt: "AIB-LAC 2027: Whose Reasoning Is It? Preserving Student Ownership of Thinking in an AI-Saturated Classroom: A Latin American and Caribbean Perspective"
