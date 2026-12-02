@@ -4,6 +4,7 @@
 # type (opcional: palestra, mesa-redonda, painel, apresentacao-artigo, workshop, minicurso; vira um selo),
 # paper (só em apresentacao-artigo: title no idioma original, authors, url opcional do artigo publicado).
 # name_lang (opcional: en quando o nome oficial é em inglês).
+# inicio (opcional, "HH:MM": desempata eventos do mesmo dia).
 # Sem data definida o evento não aparece.
 - id: scispace-proposta-de-pesquisa
   name:
@@ -41,10 +42,21 @@
     pt: "I Semana da Pós-Graduação da UFG: Integridade na pesquisa e Inteligência Artificial: desafios para a formação e a atuação acadêmica"
     en: "I Semana da Pós-Graduação da UFG: Integridade na pesquisa e Inteligência Artificial: desafios para a formação e a atuação acadêmica"
   type: palestra
+  inicio: "11:15"
   date: 2026-12-03
   time: { pt: "11h15 às 12h", en: "11:15 am to 12 pm" }
   place: { pt: "Centro de Eventos, UFG, Goiânia (GO)", en: "Centro de Eventos, UFG, Goiânia, Brazil" }
   url: "https://semana_da_pos_2026.plateia.ufg.br/p/programacao-geral"
+- id: christus-ppgd-2026-ia-pesquisa-cientifica
+  name:
+    pt: "Aula aberta do PPGD da Universidade Christus: IA na Pesquisa Científica: Usos e Dilemas"
+    en: "Aula aberta do PPGD da Universidade Christus: IA na Pesquisa Científica: Usos e Dilemas"
+  type: palestra
+  inicio: "19:00"
+  date: 2026-12-03
+  time: { pt: "19h às 20h", en: "7 pm to 8 pm" }
+  timezone: { pt: "horário de Brasília", en: "Brasília time, UTC-3" }
+  place: { pt: "On-line (Programa de Pós-Graduação em Direito, Universidade Christus)", en: "Online (Graduate Program in Law, Universidade Christus)" }
 - id: enedif-2026-ia-etica-editoras-publicas
   name:
     pt: "X Encontro Nacional dos Editores da Rede Federal (ENEDIF): Inteligência Artificial, Ética e Editoras Públicas: desafios e práticas para o acesso democrático ao conhecimento"

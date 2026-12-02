@@ -31,6 +31,7 @@
 {%- assign events = "" | split: "" -%}
 {%- for i in site.data.events -%}{%- assign d = i.date | append: "" -%}{%- if i.name.pt and i.name.en and d != "" -%}{%- unless d contains "TODO" or i.name.pt contains "TODO" or i.name.en contains "TODO" -%}{%- assign events = events | push: i -%}{%- endunless -%}{%- endif -%}{%- endfor -%}
 {%- assign events = events | sort: "date" -%}
+{%- assign gs = events | group_by: "date" -%}{%- assign events = "" | split: "" -%}{%- for g in gs -%}{%- assign its = g.items | sort: "inicio" -%}{%- for x in its -%}{%- assign events = events | push: x -%}{%- endfor -%}{%- endfor -%}
 {%- assign video = p.featured_video -%}{%- unless video.youtube_id and video.title.pt and video.title.en -%}{%- assign video = nil -%}{%- endunless -%}
 {%- if video.youtube_id contains "TODO" or video.title.pt contains "TODO" or video.title.en contains "TODO" -%}{%- assign video = nil -%}{%- endif -%}
 {%- assign pubs = "" | split: "" -%}
