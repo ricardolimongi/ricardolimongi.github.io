@@ -36,6 +36,15 @@
   timezone: { pt: "horário de Brasília; 14h em Portugal", en: "Brasília time, UTC-3; 2 pm in Portugal" }
   place: { pt: "On-line, por videoconferência (BAD, Portugal)", en: "Online, by video conference (BAD, Portugal)" }
   url: "https://eventos.bad.pt/evento/reflexoes-a-sul-4a-sessao/"
+- id: semana-pos-ufg-2026-integridade-ia
+  name:
+    pt: "I Semana da Pós-Graduação da UFG: Integridade na pesquisa e Inteligência Artificial: desafios para a formação e a atuação acadêmica"
+    en: "I Semana da Pós-Graduação da UFG: Integridade na pesquisa e Inteligência Artificial: desafios para a formação e a atuação acadêmica"
+  type: palestra
+  date: 2026-12-03
+  time: { pt: "11h15 às 12h", en: "11:15 am to 12 pm" }
+  place: { pt: "Centro de Eventos, UFG, Goiânia (GO)", en: "Centro de Eventos, UFG, Goiânia, Brazil" }
+  url: "https://semana_da_pos_2026.plateia.ufg.br/p/programacao-geral"
 - id: enedif-2026-ia-etica-editoras-publicas
   name:
     pt: "X Encontro Nacional dos Editores da Rede Federal (ENEDIF): Inteligência Artificial, Ética e Editoras Públicas: desafios e práticas para o acesso democrático ao conhecimento"
