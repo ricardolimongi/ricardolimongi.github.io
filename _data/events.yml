@@ -47,6 +47,16 @@
   time: { pt: "11h15 às 12h", en: "11:15 am to 12 pm" }
   place: { pt: "Centro de Eventos, UFG, Goiânia (GO)", en: "Centro de Eventos, UFG, Goiânia, Brazil" }
   url: "https://semana_da_pos_2026.plateia.ufg.br/p/programacao-geral"
+- id: ufsj-pgenf-2026-ia-redacao-cientifica
+  name:
+    pt: "PGENF/UFSJ, disciplina Elaboração e Redação de Textos Científicos: Inteligência Artificial na Redação Científica"
+    en: "Graduate Program in Nursing (PGENF/UFSJ), Scientific Writing course: Artificial Intelligence in Scientific Writing"
+  type: palestra
+  inicio: "14:00"
+  date: 2026-12-03
+  time: { pt: "14h às 15h", en: "2 pm to 3 pm" }
+  timezone: { pt: "horário de Brasília", en: "Brasília time, UTC-3" }
+  place: { pt: "On-line (Programa de Pós-Graduação em Enfermagem, Universidade Federal de São João del-Rei)", en: "Online (Graduate Program in Nursing, Federal University of São João del-Rei)" }
 - id: christus-ppgd-2026-ia-pesquisa-cientifica
   name:
     pt: "Aula aberta do PPGD da Universidade Christus: IA na Pesquisa Científica: Usos e Dilemas"
