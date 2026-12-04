@@ -67,11 +67,23 @@
   time: { pt: "19h às 20h", en: "7 pm to 8 pm" }
   timezone: { pt: "horário de Brasília", en: "Brasília time, UTC-3" }
   place: { pt: "On-line (Programa de Pós-Graduação em Direito, Universidade Christus)", en: "Online (Graduate Program in Law, Universidade Christus)" }
+- id: scispace-revisao-literatura-lacuna
+  name:
+    pt: "De 100 artigos à sua revisão de literatura e lacuna de pesquisa: passo a passo com o Agente SciSpace"
+    en: "De 100 artigos à sua revisão de literatura e lacuna de pesquisa: passo a passo com o Agente SciSpace"
+  type: workshop
+  inicio: "19:00"
+  date: 2026-12-09
+  time: { pt: "19h às 20h", en: "7 pm to 8 pm" }
+  timezone: { pt: "horário de Brasília", en: "Brasília time, UTC-3" }
+  place: { pt: "On-line, por videoconferência", en: "Online, by video conference" }
+  url: "https://luma.com/scispace-zjyt"
 - id: enedif-2026-ia-etica-editoras-publicas
   name:
     pt: "X Encontro Nacional dos Editores da Rede Federal (ENEDIF): Inteligência Artificial, Ética e Editoras Públicas: desafios e práticas para o acesso democrático ao conhecimento"
     en: "X Encontro Nacional dos Editores da Rede Federal (ENEDIF): Inteligência Artificial, Ética e Editoras Públicas: desafios e práticas para o acesso democrático ao conhecimento"
   type: mesa-redonda
+  inicio: "14:00"
   date: 2026-12-09
   time: { pt: "14h às 16h", en: "2 pm to 4 pm" }
   place: { pt: "Centro de Eventos do Ceará, Fortaleza (CE)", en: "Centro de Eventos do Ceará, Fortaleza, Brazil" }
