@@ -22,7 +22,7 @@
   {%- when "md" %}<div class="md{% if b.lead %} abertura{% endif %}">{{ b[lang] | markdownify }}</div>
   {%- when "video" %}<a class="video" href="https://www.youtube.com/watch?v={{ b.youtube }}" data-video="{{ b.youtube }}" aria-label="{{ t.play[lang] }}: {{ b[lang] | escape }}"><img src="{{ b.thumb }}" alt="" loading="lazy" width="1280" height="720"><span class="play" aria-hidden="true"></span><span class="video-t">{{ b[lang] }}</span></a>
   {%- when "modelo" %}{% assign mid = b.id | default: forloop.index %}<div class="modelo"><blockquote id="modelo-{{ mid }}">{{ b[lang] }}</blockquote><button type="button" class="btn main js-only" data-copia="modelo-{{ mid }}" data-ok="{{ t.copied[lang] }}">{{ b.copy[lang] | default: t.copy[lang] }}</button></div>
-  {%- when "arquivo" %}<p><a class="btn main" href="{{ b.url | relative_url }}">{{ b[lang] }}</a></p>
+  {%- when "arquivo" %}{% assign u = b.url %}{% if lang == "en" and b.url_en %}{% assign u = b.url_en %}{% endif %}<p><a class="btn main" href="{{ u | relative_url }}">{{ b[lang] }}</a></p>
   {%- endcase %}
   {%- endfor %}
   <p class="fim"><a href="{{ raiz | relative_url }}#materiais">{{ t.back[lang] }}</a></p>

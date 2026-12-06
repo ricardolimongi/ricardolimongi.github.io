@@ -1,4 +1,21 @@
 # Itens com data ou links em TODO não aparecem no site.
+- id: kit-projeto-de-pesquisa
+  date: 2026-12-06
+  type: material
+  title:
+    pt: "Kit para organizar seu projeto de pesquisa: pastas e README com registro de uso de IA"
+    en: "Research project kit: folder structure and README with an AI use log"
+  summary:
+    pt: "Estrutura de pastas e modelo de README para projetos de pesquisa, com diário de decisões e registro de uso de IA pronto para a declaração."
+    en: "Folder structure and README template for research projects, with a decision log and an AI use log ready for your statement."
+  links:
+    - label: { pt: "Abrir o material", en: "Open the resource" }
+      url: /materiais/kit-projeto-de-pesquisa/
+      url_en: /en/resources/research-project-kit/
+    - label: { pt: "Baixar o kit (.zip)", en: "Download the kit (.zip)" }
+      url: /assets/files/kit-projeto-de-pesquisa.zip
+      url_en: /assets/files/research-project-kit.zip
+  content_language: both
 - id: declarar-ia-na-pesquisa
   date: 2026-11-30
   type: video

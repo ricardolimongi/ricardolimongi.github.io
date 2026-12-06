@@ -24,3 +24,4 @@ exclude:
   - "*.xls"
   - PALESTRAS_PARA_ESCOLHER.md
 theme: null
+require_front_matter: true   # .md sem front matter (ex.: READMEs para download) é servido como arquivo, não vira página

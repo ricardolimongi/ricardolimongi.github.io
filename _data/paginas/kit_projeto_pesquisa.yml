@@ -1,0 +1,98 @@
+# Página própria de material. Blocos: md (texto), video, modelo (com botão copiar), arquivo (url_en opcional).
+path: { pt: /materiais/kit-projeto-de-pesquisa/, en: /en/resources/research-project-kit/ }
+date: 2026-12-06
+content_language: both
+title:
+  pt: "Kit para organizar seu projeto de pesquisa: pastas e README com registro de uso de IA"
+  en: "Research project kit: folder structure and README with an AI use log"
+description:
+  pt: "Estrutura de pastas e modelo de README para projetos de pesquisa, com diário de decisões e registro de uso de IA."
+  en: "Folder structure and README template for research projects, with a decision log and an AI use log."
+blocks:
+  - type: md
+    lead: true
+    pt: |
+      Quando a banca, o editor ou a agência pergunta como o trabalho foi feito, a resposta costuma estar espalhada em pastas, e-mails e na memória. Este kit organiza o projeto desde o primeiro dia.
+
+      São duas peças: uma estrutura de pastas numerada, que segue as etapas da pesquisa, e um modelo de README que fica na raiz do projeto e registra as informações gerais, as decisões, o uso de IA e as versões.
+    en: |
+      When a committee, an editor or a funding agency asks how the work was done, the answer is usually scattered across folders, emails and memory. This kit organizes the project from day one.
+
+      It has two parts: a numbered folder structure that follows the stages of the research, and a README template that sits at the root of the project and records general information, decisions, AI use and versions.
+  - type: arquivo
+    url: "/assets/files/kit-projeto-de-pesquisa.zip"
+    url_en: "/assets/files/research-project-kit.zip"
+    pt: "Baixar o kit completo (.zip)"
+    en: "Download the full kit (.zip)"
+  - type: arquivo
+    url: "/assets/files/readme-projeto-de-pesquisa.md"
+    url_en: "/assets/files/readme-research-project.md"
+    pt: "Baixar só o README (.md)"
+    en: "Download the README only (.md)"
+  - type: md
+    pt: |
+      ## O que vem no kit
+
+      ```
+      NOME_DO_PROJETO/
+      ├── 00_PLANEJAMENTO/
+      ├── 01_REVISAO_LITERATURA/
+      ├── 02_METODOLOGIA/
+      ├── 03_DADOS/
+      │   ├── brutos/
+      │   └── processados/
+      ├── 04_ANALISE/
+      ├── 05_ESCRITA/
+      └── README.md
+      ```
+
+      A função de cada pasta está descrita no README. Os dados brutos nunca são alterados: o trabalho é feito sempre na cópia em `processados`.
+
+      ## O que o README registra
+
+      - **Informações gerais:** pesquisadores, programa, orientação, financiamento, datas e status.
+      - **Diário de decisões:** cada mudança de rumo, com o motivo e quem decidiu.
+      - **Registro de uso de IA:** data, ferramenta e versão, etapa, finalidade e como você conferiu. Na hora de entregar, a declaração exigida pela [Portaria CNPq nº 3.004/2026](/materiais/portaria-cnpq-3004/) está pronta.
+      - **O que nunca entra em uma IA generativa:** dados pessoais de participantes, documentos de terceiros que você avalia e material sigiloso.
+      - **Registro de versões, ferramentas por função e convenções de nomes de arquivo.**
+
+      ## Como usar
+
+      1. Baixe o kit e renomeie a pasta `NOME_DO_PROJETO` com o nome do seu projeto.
+      2. Preencha as informações gerais do README.
+      3. Registre o uso de IA no mesmo dia em que usar, e as decisões quando tomá-las.
+
+      O modelo é de uso livre, com crédito (CC BY 4.0).
+    en: |
+      ## What the kit includes
+
+      ```
+      PROJECT_NAME/
+      ├── 00_PLANNING/
+      ├── 01_LITERATURE_REVIEW/
+      ├── 02_METHODOLOGY/
+      ├── 03_DATA/
+      │   ├── raw/
+      │   └── processed/
+      ├── 04_ANALYSIS/
+      ├── 05_WRITING/
+      └── README.md
+      ```
+
+      The README describes what goes in each folder. Raw data is never changed: all work is done on the copy in `processed`.
+
+      ## What the README records
+
+      - **General information:** researchers, program, advisor, funding, dates and status.
+      - **Decision log:** every change of course, with the reason and who decided.
+      - **AI use log:** date, tool and version, stage, purpose and how you checked the output. When it is time to submit, the statement required by [CNPq Ordinance No. 3,004/2026](/en/resources/cnpq-ordinance-3004/) is ready.
+      - **What never goes into a generative AI tool:** participants' personal data, third-party documents you are reviewing and confidential material.
+      - **Version log, tools by function and file naming conventions.**
+
+      ## How to use it
+
+      1. Download the kit and rename the `PROJECT_NAME` folder after your project.
+      2. Fill in the general information in the README.
+      3. Log AI use on the day you use it, and decisions when you make them.
+
+      The template is free to use with credit (CC BY 4.0).
