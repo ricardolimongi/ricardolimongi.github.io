@@ -78,6 +78,16 @@
   timezone: { pt: "horário de Brasília", en: "Brasília time, UTC-3" }
   place: { pt: "On-line, por videoconferência", en: "Online, by video conference" }
   url: "https://luma.com/scispace-zjyt"
+- id: capes-portal-periodicos-26-anos-ia-editoria
+  name:
+    pt: "Seminário 26 anos do Portal de Periódicos da CAPES: Desafios de IA na editoria de uma revista científica brasileira"
+    en: "Seminário 26 anos do Portal de Periódicos da CAPES: Desafios de IA na editoria de uma revista científica brasileira"
+  type: palestra
+  date: 2026-12-08
+  time: { pt: "9h40 às 10h20", en: "9:40 am to 10:20 am" }
+  timezone: { pt: "horário de Brasília", en: "Brasília time, UTC-3" }
+  place: { pt: "On-line, com transmissão no YouTube da CAPES", en: "Online, streamed on CAPES's YouTube channel" }
+  url: "https://www.youtube.com/@CAPESOficial/streams"
 - id: enedif-2026-ia-etica-editoras-publicas
   name:
     pt: "X Encontro Nacional dos Editores da Rede Federal (ENEDIF): Inteligência Artificial, Ética e Editoras Públicas: desafios e práticas para o acesso democrático ao conhecimento"
