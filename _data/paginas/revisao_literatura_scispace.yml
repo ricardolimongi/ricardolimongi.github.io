@@ -23,6 +23,10 @@ blocks:
     url: "https://scispace.com/chat/01a25b7d-d12f-70a1-a448-b969effe062c"
     pt: "Ver a conversa do workshop no SciSpace"
     en: "View the workshop conversation on SciSpace (in Portuguese)"
+  - type: arquivo
+    url: "/assets/files/slides-workshop-scispace-revisao-literatura.pdf"
+    pt: "Baixar os slides (.pdf)"
+    en: "Download the slides (.pdf, in Portuguese)"
   - type: md
     pt: |
       ## O percurso
