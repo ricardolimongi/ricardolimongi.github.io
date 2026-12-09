@@ -1,0 +1,170 @@
+# Página própria de material. Blocos: md (texto), video, modelo (com botão copiar), arquivo (url_en opcional).
+path: { pt: /materiais/revisao-de-literatura-scispace/, en: /en/resources/literature-review-scispace/ }
+date: 2026-12-09
+content_language: both
+title:
+  pt: "De 100 artigos à sua revisão de literatura e lacuna de pesquisa: caderno do workshop com o Agente SciSpace"
+  en: "From 100 papers to your literature review and research gap: SciSpace Agent workshop notebook"
+description:
+  pt: "Caderno do workshop com o Agente SciSpace: busca, matriz de evidências, temas, teste da lacuna e esboço da revisão, com prompts prontos."
+  en: "SciSpace Agent workshop notebook: search, evidence matrix, themes, gap test and review outline, with ready-to-copy prompts."
+blocks:
+  - type: md
+    lead: true
+    pt: |
+      Como transformar uma grande quantidade de artigos em uma revisão de literatura estruturada e em uma lacuna de pesquisa bem definida? Esta página reúne o caderno do workshop "De 100 artigos à sua revisão de literatura e lacuna de pesquisa: passo a passo com o Agente SciSpace".
+
+      O fluxo entrega uma matriz de evidências, um mapa temático, uma tendência descrita no corpus, uma lacuna testada e um esboço de revisão com um parágrafo desenvolvido. O caso é inteligência híbrida na tomada de decisão, e a pergunta inicial é: **"Quando recomendações da IA ajudam uma pessoa a tomar uma decisão melhor?"** Em cada etapa, o agente apoia o trabalho e a decisão é sua.
+    en: |
+      How do you turn a large number of papers into a structured literature review and a well-defined research gap? This page gathers the notebook from the workshop "De 100 artigos à sua revisão de literatura e lacuna de pesquisa: passo a passo com o Agente SciSpace" (From 100 papers to your literature review and research gap: step by step with the SciSpace Agent), held in Portuguese.
+
+      The workflow delivers an evidence matrix, a thematic map, a trend described in the corpus, a tested gap and a review outline with one fully developed paragraph. The case is hybrid intelligence in decision-making, and the starting question is: **"When do AI recommendations help a person make a better decision?"** At every step, the agent supports the work and the decision is yours.
+  - type: md
+    pt: |
+      ## Antes de começar
+
+      Use uma única conversa principal no Agente SciSpace e retome nela as decisões que tomar ao consultar os artigos. Guarde os PDFs selecionados em uma pasta da Library.
+
+      Registre a busca enquanto trabalha: data, ferramenta ou fonte, consulta efetiva, registros recuperados, duplicatas, triados, textos completos consultados e estudos incluídos na síntese. Se trabalhar com um recorte de 100 registros, anote como esse subconjunto foi escolhido.
+
+      ## 1. Busca e seleção
+
+      No Agente SciSpace, comece com uma busca curta. Para uma busca mais ampla, use o recurso de busca aprofundada, se estiver disponível na sua conta.
+    en: |
+      ## Before you start
+
+      Use a single main conversation in the SciSpace Agent and bring back into it the decisions you make while reading the papers. Keep the selected PDFs in a Library folder.
+
+      Log the search as you work: date, tool or source, query actually run, records retrieved, duplicates, records screened, full texts read and studies included in the synthesis. If you work with a subset of 100 records, note how that subset was chosen.
+
+      ## 1. Search and selection
+
+      In the SciSpace Agent, start with a short search. For a broader search, use the deep search feature if it is available in your account.
+  - type: modelo
+    id: etapa-1
+    copy: { pt: "Copiar prompt da etapa 1", en: "Copy step 1 prompt" }
+    pt: |-
+      Encontre até cinco estudos empíricos sobre decisões humanas apoiadas por recomendações de IA. Use termos como human–AI decision making, AI advice, appropriate reliance e decision accuracy. Priorize trabalhos que observem uma escolha humana. Registre a consulta executada, as fontes consultadas e a data. Para cada estudo, informe DOI ou link, tarefa, medida de resultado e se você examinou o resumo ou o texto completo. Identifique um caso limítrofe para decisão de triagem.
+    en: |-
+      Find up to five empirical studies on human decisions supported by AI recommendations. Use terms such as human–AI decision making, AI advice, appropriate reliance and decision accuracy. Prioritize work that observes a human choice. Record the query you ran, the sources consulted and the date. For each study, give the DOI or link, the task, the outcome measure and whether you examined the abstract or the full text. Identify one borderline case for a screening decision.
+  - type: md
+    pt: |
+      **Sua decisão.** Indique qual caso limítrofe entraria no corpus e por quê. Distinga um registro recuperado, um estudo selecionado e um texto completo conferido.
+
+      ## 2. Matriz de evidências
+
+      Na pasta da Library, selecione os PDFs pertinentes e use o Agente para compará-los. Registre na conversa principal as linhas que você conferiu e as correções.
+    en: |
+      **Your decision.** State whether the borderline case would enter the corpus and why. Tell apart a retrieved record, a selected study and a full text you have checked.
+
+      ## 2. Evidence matrix
+
+      In the Library folder, select the relevant PDFs and use the Agent to compare them. Record in the main conversation the rows you checked and the corrections you made.
+  - type: modelo
+    id: etapa-2
+    copy: { pt: "Copiar prompt da etapa 2", en: "Copy step 2 prompt" }
+    pt: |-
+      Compare apenas os estudos que indiquei como incluídos. Monte uma tabela com referência, DOI, ano, tarefa, condição de comparação, medida, achado, limitação e localização no artigo. Acrescente três colunas: decisão inicial registrada, recomendação da IA observada e decisão final registrada. Para cada campo, indique se a evidência vem do texto completo ou do resumo. Use "a verificar" sempre que não houver informação suficiente.
+    en: |-
+      Compare only the studies I marked as included. Build a table with reference, DOI, year, task, comparison condition, measure, finding, limitation and location in the paper. Add three columns: initial decision recorded, AI recommendation observed and final decision recorded. For each field, state whether the evidence comes from the full text or the abstract. Use "to be checked" whenever there is not enough information.
+  - type: md
+    pt: |
+      **Sua decisão.** Abra um PDF e confira como o estudo mediu o desfecho. Registre o trecho, a coluna alterada e a justificativa.
+
+      ## 3. Temas e tendências
+
+      Na conversa principal, use a matriz corrigida como insumo.
+    en: |
+      **Your decision.** Open one PDF and check how the study measured the outcome. Record the passage, the column you changed and why.
+
+      ## 3. Themes and trends
+
+      In the main conversation, use the corrected matrix as input.
+  - type: modelo
+    id: etapa-3
+    copy: { pt: "Copiar prompt da etapa 3", en: "Copy step 3 prompt" }
+    pt: |-
+      Use somente a matriz corrigida. Agrupe os estudos pela pergunta que investigam. Para cada tema, indique os artigos, o que têm em comum e uma diferença de desenho ou medida que afeta a síntese. Mostre a distribuição de estudos por ano ou período, com contagens e denominador, e quantifique os registros sem data. Descreva um padrão observável neste corpus e identifique uma explicação alternativa relacionada à estratégia de busca. Se o conjunto for pequeno, indique a distribuição observada e preserve a incerteza.
+    en: |-
+      Use only the corrected matrix. Group the studies by the question they investigate. For each theme, list the papers, what they have in common and one difference in design or measure that affects the synthesis. Show the distribution of studies by year or period, with counts and the denominator, and count the records without a date. Describe one pattern observable in this corpus and identify an alternative explanation related to the search strategy. If the set is small, report the observed distribution and keep the uncertainty.
+  - type: md
+    pt: |
+      **Sua decisão.** Se um estudo mede confiança e outro mede acurácia, pergunte: que conclusão cada medida sustenta? Use a resposta para revisar a frase de síntese.
+
+      ## 4. Teste da lacuna
+
+      Use o Agente para localizar o estudo, o Chat with PDF para abrir a evidência e a conversa principal para registrar a decisão.
+
+      **Afirmação de teste:** "Os experimentos de decisão humano–IA avaliam o desempenho final. Será que também registram a escolha inicial e a recomendação apresentada?" Trate essa frase como uma pergunta de verificação, e não como uma lacuna já confirmada.
+    en: |
+      **Your decision.** If one study measures trust and another measures accuracy, ask: what conclusion does each measure support? Use the answer to revise your synthesis sentence.
+
+      ## 4. Gap test
+
+      Use the Agent to locate the study, Chat with PDF to open the evidence and the main conversation to record your decision.
+
+      **Test claim:** "Human–AI decision experiments assess final performance. Do they also record the initial choice and the recommendation shown?" Treat this sentence as a question to verify, not as a confirmed gap.
+  - type: modelo
+    id: etapa-4
+    copy: { pt: "Copiar prompt da etapa 4", en: "Copy step 4 prompt" }
+    pt: |-
+      Encontre no corpus o estudo que mais desafia a afirmação de que os experimentos pouco observam o percurso entre escolha inicial, recomendação da IA e escolha final. Para o estudo mais próximo, informe DOI, tarefa, desenho e quais dessas etapas foram registradas. Indique a seção, figura ou tabela em que posso conferir. Verifique também se o estudo distingue seguir a recomendação, acertar a decisão e declarar confiança. Mostre o que o artigo já responde e proponha uma consulta complementar para testar qualquer recorte remanescente. Aguarde minha decisão.
+    en: |-
+      Find in the corpus the study that most challenges the claim that experiments rarely observe the path from initial choice to AI recommendation to final choice. For the closest study, give the DOI, task, design and which of these steps were recorded. Point to the section, figure or table where I can check it. Also check whether the study distinguishes following the recommendation, getting the decision right and stating confidence. Show what the paper already answers and propose a follow-up query to test any remaining angle. Wait for my decision.
+  - type: md
+    pt: |
+      **Onde conferir.** Em Schemmer et al. (2023), veja a seção de operacionalização, a Figura 1 e o procedimento experimental: o participante registra uma decisão inicial, recebe a recomendação e pode revisar a escolha. O artigo é um contraexemplo à ideia de que essa sequência nunca foi observada.
+
+      **Sua decisão.** Abandone a versão ampla da lacuna se a evidência mostrar que o desenho já existe. Uma pergunta candidata para investigar depois é: "Como recomendações corretas e incorretas afetam a revisão de escolhas em tarefas de alocação com várias soluções admissíveis?". Antes de reivindicar novidade, faça uma busca complementar desse desenho e desse contexto.
+
+      ## 5. Esboço e redação
+
+      Volte ao Agente com o registro do que você confirmou.
+    en: |
+      **Where to check.** In Schemmer et al. (2023), look at the operationalization section, Figure 1 and the experimental procedure: participants record an initial decision, receive the recommendation and can revise their choice. The paper is a counterexample to the idea that this sequence has never been observed.
+
+      **Your decision.** Drop the broad version of the gap if the evidence shows the design already exists. A candidate question to investigate later is: "How do correct and incorrect recommendations affect the revision of choices in allocation tasks with several admissible solutions?". Before claiming novelty, run a follow-up search on that design and context.
+
+      ## 5. Outline and writing
+
+      Go back to the Agent with the record of what you confirmed.
+  - type: modelo
+    id: etapa-5
+    copy: { pt: "Copiar prompt da etapa 5", en: "Copy step 5 prompt" }
+    pt: |-
+      Use a matriz corrigida e minha decisão sobre a lacuna. Proponha três seções para a revisão, com a afirmação que cada uma sustenta e as fontes que permitem verificá-la. Desenvolva um parágrafo da seção que leva à pergunta de pesquisa. Articule o que os estudos sustentam, uma diferença metodológica relevante e a incerteza que permanece. Use somente fontes que confirmei e indique o alcance do corpus. Mostre a pergunta anterior e a nova versão.
+    en: |-
+      Use the corrected matrix and my decision about the gap. Propose three sections for the review, with the claim each one supports and the sources that allow it to be checked. Write one paragraph of the section that leads to the research question. Set out what the studies support, one relevant methodological difference and the uncertainty that remains. Use only sources I have confirmed and state the scope of the corpus. Show the previous question and the new version.
+  - type: md
+    pt: |
+      **Para fechar.** Compare lado a lado a frase original da lacuna, a evidência conferida e a formulação revisada.
+
+      ## Leituras para conferir
+
+      | Estudo | O que conferir |
+      | --- | --- |
+      | Schemmer et al. (2023), *Appropriate Reliance on AI Advice* | Figura 1 e procedimento da tarefa de classificação de avaliações de hotéis: decisão inicial, recomendação, revisão da escolha e confiança. Veja também como o estudo trata os casos em que humano e IA já concordavam. [DOI](https://doi.org/10.1145/3581641.3584066) · [Texto completo](https://arxiv.org/pdf/2302.02187) |
+      | Buçinca, Malaya e Gajos (2021), *To Trust or to Think* | Desenho experimental e condições de interface: como o modo de apresentar a recomendação pode afetar a dependência excessiva da IA. [DOI](https://doi.org/10.1145/3449287) · [Texto completo](https://arxiv.org/pdf/2102.09692) |
+      | Vaccaro, Almaatouq e Malone (2024), *When combinations of humans and AI are useful* | Definição dos comparadores da meta-análise: o ganho sobre o desempenho humano e o ganho sobre o melhor desempenho individual respondem a perguntas diferentes. [DOI](https://doi.org/10.1038/s41562-024-02024-1) · [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/) |
+
+      ## Para continuar
+
+      - [Playlist Limongi no @SciSpace](https://www.youtube.com/playlist?list=PLSx6AWZJk_mE)
+      - [SciSpace Academy: fluxo de revisão de literatura](https://learn.scispace.com/use-cases/literature-review)
+      - [Caderno do workshop anterior: da ideia ao projeto aprovado](/materiais/proposta-de-pesquisa-scispace/)
+    en: |
+      **To wrap up.** Compare side by side the original gap sentence, the evidence you checked and the revised wording.
+
+      ## Readings to check
+
+      | Study | What to check |
+      | --- | --- |
+      | Schemmer et al. (2023), *Appropriate Reliance on AI Advice* | Figure 1 and the procedure of the hotel review classification task: initial decision, recommendation, revision of the choice and confidence. Also see how the study handles cases where the human and the AI already agreed. [DOI](https://doi.org/10.1145/3581641.3584066) · [Full text](https://arxiv.org/pdf/2302.02187) |
+      | Buçinca, Malaya and Gajos (2021), *To Trust or to Think* | Experimental design and interface conditions: how the way a recommendation is presented can affect overreliance on AI. [DOI](https://doi.org/10.1145/3449287) · [Full text](https://arxiv.org/pdf/2102.09692) |
+      | Vaccaro, Almaatouq and Malone (2024), *When combinations of humans and AI are useful* | Definition of the meta-analysis comparators: gains over human performance and gains over the best individual performance answer different questions. [DOI](https://doi.org/10.1038/s41562-024-02024-1) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/) |
+
+      ## Keep going
+
+      - [Limongi at @SciSpace playlist](https://www.youtube.com/playlist?list=PLSx6AWZJk_mE)
+      - [SciSpace Academy: literature review workflow](https://learn.scispace.com/use-cases/literature-review)
+      - [Notebook from the previous workshop: from idea to approved project](/en/resources/research-proposal-scispace/)

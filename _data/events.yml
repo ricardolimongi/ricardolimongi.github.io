@@ -78,6 +78,7 @@
   timezone: { pt: "horário de Brasília", en: "Brasília time, UTC-3" }
   place: { pt: "On-line, por videoconferência", en: "Online, by video conference" }
   url: "https://luma.com/scispace-zjyt"
+  material: { pt: /materiais/revisao-de-literatura-scispace/, en: /en/resources/literature-review-scispace/ }
 - id: capes-portal-periodicos-26-anos-ia-editoria
   name:
     pt: "Seminário 26 anos do Portal de Periódicos da CAPES: Desafios de IA na editoria de uma revista científica brasileira"

@@ -1,4 +1,18 @@
 # Itens com data ou links em TODO não aparecem no site.
+- id: caderno-revisao-literatura-scispace
+  date: 2026-12-09
+  type: material
+  title:
+    pt: "De 100 artigos à sua revisão de literatura e lacuna de pesquisa: caderno do workshop com o Agente SciSpace"
+    en: "From 100 papers to your literature review and research gap: SciSpace Agent workshop notebook"
+  summary:
+    pt: "Cinco etapas com prompts prontos, da busca à lacuna testada e ao esboço da revisão, usadas no workshop com o Agente SciSpace."
+    en: "Five steps with ready-to-copy prompts, from the search to a tested gap and a review outline, used in the SciSpace Agent workshop."
+  links:
+    - label: { pt: "Abrir o material", en: "Open the resource" }
+      url: /materiais/revisao-de-literatura-scispace/
+      url_en: /en/resources/literature-review-scispace/
+  content_language: both
 - id: kit-projeto-de-pesquisa
   date: 2026-12-06
   type: material
