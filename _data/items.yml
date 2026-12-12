@@ -1,4 +1,18 @@
 # Itens com data ou links em TODO não aparecem no site.
+- id: prompt-ensaio-apresentacao
+  date: 2026-12-11
+  type: material
+  title:
+    pt: "Ensaie sua apresentação científica com IA: prompt para conhecer a audiência, treinar a fala e simular perguntas"
+    en: "Rehearse your scientific presentation with AI: a prompt to know your audience, practice your talk and simulate questions"
+  summary:
+    pt: "Prompt em sete etapas para ensaiar com IA: perfil da audiência, análise dos slides, avaliação da fala e simulação de perguntas."
+    en: "A seven-step prompt for rehearsing with AI: audience profiles, slide review, delivery feedback and a simulated Q&A session."
+  links:
+    - label: { pt: "Abrir o material", en: "Open the resource" }
+      url: /materiais/prompt-ensaio-apresentacao/
+      url_en: /en/resources/presentation-rehearsal-prompt/
+  content_language: both
 - id: caderno-revisao-literatura-scispace
   date: 2026-12-09
   type: material
