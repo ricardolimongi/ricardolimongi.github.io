@@ -1,4 +1,20 @@
 # Itens com data ou links em TODO não aparecem no site.
+- id: portaria-capes-494
+  date: 2026-12-14
+  type: material
+  title:
+    pt: "Portaria CAPES 494/2026: modelo de declaração de uso de IA em teses e dissertações"
+    en: "CAPES Ordinance No. 494/2026: AI-use statement template for theses and dissertations"
+  summary:
+    pt: "Modelo de declaração para teses e dissertações, com cada item ligado a um artigo da portaria e um exemplo preenchido."
+    en: "Statement template for theses and dissertations, with each item tied to an article of the ordinance and a filled-in example."
+  links:
+    - label: { pt: "Abrir o modelo", en: "Open the template" }
+      url: /materiais/portaria-capes-494/
+      url_en: /en/resources/capes-ordinance-494/
+    - label: { pt: "Fonte oficial", en: "Official source" }
+      url: "https://mecnormas.mec.gov.br/pesquisa/detalhar/16577"
+  content_language: both
 - id: prompt-ensaio-apresentacao
   date: 2026-12-11
   type: material

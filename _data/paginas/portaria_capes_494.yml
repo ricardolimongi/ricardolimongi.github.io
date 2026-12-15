@@ -1,0 +1,198 @@
+# Página própria de material. Blocos: md (texto), video, modelo (com botão copiar), arquivo.
+path: { pt: /materiais/portaria-capes-494/, en: /en/resources/capes-ordinance-494/ }
+date: 2026-12-14
+content_language: both
+title:
+  pt: "Portaria CAPES 494/2026: modelo de declaração de uso de IA em teses e dissertações"
+  en: "CAPES Ordinance No. 494/2026: AI-use statement template for theses and dissertations"
+description:
+  pt: "Modelo de declaração de uso de IA para teses e dissertações, item por item ligado à Portaria CAPES nº 494/2026, com exemplo preenchido."
+  en: "AI-use statement template for theses and dissertations, each item tied to CAPES Ordinance No. 494/2026, with a filled-in example."
+blocks:
+  - type: md
+    lead: true
+    pt: |
+      A Portaria CAPES nº 494, de 10 de dezembro de 2026, publicada no Diário Oficial da União em 14 de dezembro, estabelece diretrizes para o uso de inteligência artificial na pós-graduação stricto sensu. O art. 14 manda declarar o uso de sistemas de IA na elaboração de dissertações, teses e demais trabalhos acadêmicos **no próprio trabalho, com os sistemas utilizados e a finalidade do uso**.
+
+      O modelo oficial de declaração virá em norma complementar da CAPES (art. 39). Este é um modelo sugerido para usar até lá.
+    en: |
+      CAPES Ordinance No. 494 of December 10, 2026, published in Brazil's official gazette (Diário Oficial da União) on December 14, sets guidelines for the use of artificial intelligence in Brazilian graduate programs. CAPES is Brazil's federal agency for graduate education. Article 14 requires that the use of AI systems in writing dissertations, theses and other academic work be declared **in the work itself, stating the systems used and the purpose of use**.
+
+      The official statement template will come in a complementary CAPES rule (Article 39). This is a suggested template to use until then. The template to copy is in Portuguese on the [Portuguese version of this page](/materiais/portaria-capes-494/); below is an English version for reference.
+  - type: arquivo
+    url: "https://mecnormas.mec.gov.br/pesquisa/detalhar/16577"
+    pt: "Ler o texto integral da portaria (MEC Normas)"
+    en: "Read the full text of the ordinance (MEC Normas, in Portuguese)"
+  - type: md
+    pt: |
+      ## O que cada item do modelo cumpre
+
+      | Item do modelo | Regra da portaria |
+      | --- | --- |
+      | Sistemas e finalidades | Declarar o uso no próprio trabalho, com sistemas e finalidade (art. 14). Vale para todo sistema de IA, não só a generativa (art. 11). |
+      | Revisão humana integral | Supervisão e responsabilidade humanas (art. 3º, I); conteúdo feito com IA deve ser verificado e validado pelo usuário (art. 31). |
+      | Autoria | Vedado substituir, delegar ou ocultar a participação intelectual substancial do autor e atribuir autoria a sistemas de IA (art. 30). |
+      | Citações e referências | Vedado incluir citações falsas, imprecisas ou geradas por erro da ferramenta (art. 30, IV). |
+      | Conteúdo oculto | Vedado inserir conteúdo oculto ou instruções para manipular sistemas automatizados (art. 15). |
+      | Dados confidenciais | Confidencialidade e segurança da informação (art. 3º, III) e LGPD (art. 2º, parágrafo único). |
+      | Dados sintéticos | Vedado apresentar dados sintéticos, simulações ou resultados gerados por algoritmos sem declaração e fundamentação metodológica (art. 30, II). |
+      | Registro do uso | Transparência, auditabilidade e rastreabilidade (art. 3º); a CAPES ou a instituição podem pedir registros de uso (art. 34). |
+      | Arguição | Vedado usar IA para formular respostas na defesa, ressalvados recursos de acessibilidade (art. 9º, § 2º). |
+
+      ## Modelo para copiar
+
+      Copie o texto abaixo, preencha os colchetes e apague as opções que não se aplicam.
+    en: |
+      ## What each item of the template covers
+
+      | Template item | Rule in the ordinance |
+      | --- | --- |
+      | Systems and purposes | Declare the use in the work itself, with systems and purpose (Art. 14). This covers every AI system, not only generative AI (Art. 11). |
+      | Full human review | Human oversight and responsibility (Art. 3, I); content produced with AI must be checked and validated by the user (Art. 31). |
+      | Authorship | AI may not replace, take over or conceal the author's substantial intellectual contribution, and AI systems may not be credited as authors (Art. 30). |
+      | Citations and references | False, inaccurate or tool-generated citations are prohibited (Art. 30, IV). |
+      | Hidden content | Hidden content or instructions meant to manipulate automated systems are prohibited (Art. 15). |
+      | Confidential data | Confidentiality and information security (Art. 3, III) and Brazil's data protection law, LGPD (Art. 2, sole paragraph). |
+      | Synthetic data | Synthetic data, simulations or algorithm-generated results may not be presented without disclosure and methodological justification (Art. 30, II). |
+      | Record of use | Transparency, auditability and traceability (Art. 3); CAPES or the institution may request usage records (Art. 34). |
+      | Oral defense | Using AI to formulate answers during the defense is prohibited, except for accessibility resources (Art. 9, § 2). |
+
+      ## The template (English reference version)
+
+      Fill in the brackets and delete the options that do not apply.
+  - type: modelo
+    id: declaracao-capes
+    copy: { pt: "Copiar o modelo", en: "Copy the template" }
+    pt: |-
+      DECLARAÇÃO DE USO DE INTELIGÊNCIA ARTIFICIAL
+
+      Autor(a): [nome completo]
+      Trabalho: [título], [dissertação de mestrado | tese de doutorado]
+      Programa: [nome do programa], [instituição]
+      Orientador(a): [nome completo]
+
+      Em atendimento à Portaria CAPES nº 494, de 10 de dezembro de 2026, declaro:
+
+      [OPÇÃO A: não houve uso]
+      Não utilizei sistemas de inteligência artificial na elaboração deste trabalho.
+
+      [OPÇÃO B: houve uso]
+      1. Utilizei os sistemas de inteligência artificial listados abaixo, apenas para as finalidades indicadas:
+
+      | Sistema (nome e versão) | Fornecedor | Finalidade | Partes do trabalho | Período |
+      | [ex.: ChatGPT (GPT-5)] | [OpenAI] | [revisão gramatical] | [capítulos 1 a 3] | [mar.-jun./2027] |
+
+      2. Revisei integralmente todo conteúdo produzido ou modificado com apoio de IA e assumo total responsabilidade por ele.
+      3. A concepção, a análise, a interpretação e as conclusões são de minha autoria intelectual. Nenhum sistema de IA é apresentado como autor ou coautor.
+      4. Conferi nas fontes originais todas as citações e referências. O trabalho não contém citações ou referências inventadas.
+      5. Não inseri conteúdo oculto, como texto invisível, nem instruções para manipular sistemas automatizados de avaliação.
+      6. Não enviei a sistemas de IA dados pessoais ou confidenciais de participantes sem autorização [ou: descrever as medidas de anonimização adotadas].
+      7. [Se aplicável] Os dados sintéticos, simulações ou resultados gerados por algoritmos estão declarados e fundamentados no capítulo de método.
+      8. Mantenho registro do uso (sistemas, datas e principais comandos) e o apresentarei se solicitado.
+
+      Declaro ainda que não utilizarei IA para formular respostas durante a arguição da banca, ressalvados recursos de acessibilidade.
+
+      [Cidade], [data].
+
+      ______________________________
+      [Autor(a)]
+
+      Ciente: ______________________________
+      [Orientador(a)]
+    en: |-
+      STATEMENT ON THE USE OF ARTIFICIAL INTELLIGENCE
+
+      Author: [full name]
+      Work: [title], [master's dissertation | doctoral thesis]
+      Program: [program name], [institution]
+      Advisor: [full name]
+
+      In compliance with CAPES Ordinance No. 494 of December 10, 2026, I declare that:
+
+      [OPTION A: no use]
+      I did not use artificial intelligence systems in preparing this work.
+
+      [OPTION B: AI was used]
+      1. I used the artificial intelligence systems listed below, only for the purposes indicated:
+
+      | System (name and version) | Provider | Purpose | Parts of the work | Period |
+      | [e.g., ChatGPT (GPT-5)] | [OpenAI] | [grammar review] | [chapters 1 to 3] | [Mar.-Jun. 2027] |
+
+      2. I fully reviewed all content produced or modified with AI support and take full responsibility for it.
+      3. The conception, analysis, interpretation and conclusions are my own intellectual work. No AI system is presented as an author or co-author.
+      4. I checked all citations and references against the original sources. The work contains no fabricated citations or references.
+      5. I did not insert hidden content, such as invisible text, or instructions meant to manipulate automated assessment systems.
+      6. I did not send participants' personal or confidential data to AI systems without authorization [or: describe the anonymization measures adopted].
+      7. [If applicable] Synthetic data, simulations or algorithm-generated results are disclosed and justified in the methods chapter.
+      8. I keep a record of use (systems, dates and main prompts) and will present it if requested.
+
+      I further declare that I will not use AI to formulate answers during the committee's oral examination, except for accessibility resources.
+
+      [City], [date].
+
+      ______________________________
+      [Author]
+
+      Acknowledged: ______________________________
+      [Advisor]
+  - type: md
+    pt: |
+      ## Exemplo preenchido
+
+      Uma dissertação fictícia em Administração, com usos que a portaria cita como apoio permitido (revisão de texto, tradução e busca preliminar de referências, art. 29) e um uso na coleta de dados.
+
+      | Sistema (nome e versão) | Fornecedor | Finalidade | Partes do trabalho | Período |
+      | --- | --- | --- | --- | --- |
+      | ChatGPT (GPT-5) | OpenAI | Revisão gramatical e de clareza; sugestões aceitas uma a uma | Introdução e capítulos 2 a 4 | mar.-jun./2027 |
+      | DeepL | DeepL SE | Primeira versão da tradução do resumo para o inglês, revisada pela autora | Abstract | jun./2027 |
+      | Elicit | Elicit | Busca preliminar de artigos; todos lidos e conferidos na fonte original | Revisão de literatura | fev./2027 |
+      | Whisper (transcrição local) | OpenAI, rodando no computador da autora | Transcrição das 18 entrevistas, conferida contra o áudio | Coleta de dados | abr./2027 |
+
+      Repare no que a finalidade diz: o que a IA fez, em que parte e como foi conferido. "Usei IA para me ajudar" não informa sistema nem finalidade.
+
+      ## Onde colocar e cuidados
+
+      Coloque a declaração como elemento pré-textual, depois da folha de aprovação e antes do resumo. A portaria só diz "no próprio trabalho"; siga a regra do seu programa, se houver.
+
+      - Cite o uso também no capítulo de método quando a IA entrou na coleta ou na análise dos dados.
+      - Guarde o registro do uso (sistemas, datas, comandos principais) até depois da defesa.
+      - Não use IA para responder à banca. A regra vale para defesas realizadas depois de 180 dias da entrada em vigor da portaria (14/12/2026), ou seja, a partir de meados de junho de 2027 (art. 41).
+      - Troque este modelo pelo da CAPES quando a norma complementar sair.
+
+      **Para orientadores:** revisem a declaração junto com o texto final. A assinatura de ciência do orientador é sugestão deste modelo, não exigência da portaria.
+
+      Este material não substitui o texto oficial publicado no Diário Oficial da União.
+
+      ## Veja também
+
+      - [Portaria CNPq 3.004/2026: guia prático e modelo de declaração de uso de IA](/materiais/portaria-cnpq-3004/)
+    en: |
+      ## Filled-in example
+
+      A fictional master's dissertation in Business Administration, with uses the ordinance lists as permitted support (text revision, translation and preliminary reference search, Art. 29) and one use in data collection.
+
+      | System (name and version) | Provider | Purpose | Parts of the work | Period |
+      | --- | --- | --- | --- | --- |
+      | ChatGPT (GPT-5) | OpenAI | Grammar and clarity review; suggestions accepted one by one | Introduction and chapters 2 to 4 | Mar.-Jun. 2027 |
+      | DeepL | DeepL SE | First draft of the English translation of the abstract, revised by the author | Abstract | Jun. 2027 |
+      | Elicit | Elicit | Preliminary article search; all papers read and checked at the original source | Literature review | Feb. 2027 |
+      | Whisper (local transcription) | OpenAI, running on the author's computer | Transcription of the 18 interviews, checked against the audio | Data collection | Apr. 2027 |
+
+      Note what the purpose says: what the AI did, in which part and how it was checked. "I used AI to help me" names neither a system nor a purpose.
+
+      ## Where to place it and what to watch
+
+      Place the statement in the front matter, after the approval page and before the abstract. The ordinance only says "in the work itself"; follow your program's rule if there is one.
+
+      - Also mention the use in the methods chapter when AI was involved in data collection or analysis.
+      - Keep the record of use (systems, dates, main prompts) until after the defense.
+      - Do not use AI to answer the committee. The rule applies to defenses held more than 180 days after the ordinance took effect (December 14, 2026), that is, from mid-June 2027 (Art. 41).
+      - Replace this template with the CAPES one when the complementary rule is issued.
+
+      **For advisors:** review the statement together with the final text. The advisor's acknowledgment signature is a suggestion of this template, not a requirement of the ordinance.
+
+      This resource does not replace the official text published in the Diário Oficial da União.
+
+      ## See also
+
+      - [CNPq Ordinance No. 3,004/2026: practical guide and AI-use statement template](/en/resources/cnpq-ordinance-3004/)

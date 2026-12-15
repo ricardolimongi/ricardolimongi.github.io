@@ -195,6 +195,7 @@ footer{background:var(--noite);padding:24px 0;font-size:.86rem;color:var(--nevoa
 .md h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:64px 0 18px;text-wrap:balance}
 .md h3{margin:36px 0 10px;color:var(--amarelo)}
 .md>:first-child{margin-top:0}
+.md table{display:block;max-width:100%;overflow-x:auto}
 .md+.md>h2:first-child,p+.md>h2:first-child,.video+.md>h2:first-child{margin-top:56px}
 .md ol{counter-reset:n}
 .md ol>li{counter-increment:n;display:block;position:relative;padding:18px 0 18px 3.2rem;border-top:1px solid var(--linha)}

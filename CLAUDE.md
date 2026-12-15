@@ -35,6 +35,7 @@ Instruções permanentes para o Claude Code neste repositório. Leia também `SI
 | integridade científica | research integrity |
 | declaração de uso de IA | AI-use statement |
 | Portaria CNPq nº 3.004/2026 | CNPq Ordinance No. 3,004/2026 |
+| Portaria CAPES nº 494/2026 | CAPES Ordinance No. 494/2026 |
 | palestra | talk |
 | materiais | resources |
 | eventos | events |
