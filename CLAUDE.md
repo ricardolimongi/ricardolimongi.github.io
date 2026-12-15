@@ -38,6 +38,8 @@ Instruções permanentes para o Claude Code neste repositório. Leia também `SI
 | Portaria CAPES nº 494/2026 | CAPES Ordinance No. 494/2026 |
 | palestra | talk |
 | materiais | resources |
+| chamada de trabalhos | call for papers |
+| Área 27 da CAPES | CAPES Area 27 |
 | eventos | events |
 | Pesquisa Científica com Uso de Inteligência Artificial (Pesquisa com IA) | AI in Scientific Research (AI in Research) |
 | etapa da pesquisa | research stage |

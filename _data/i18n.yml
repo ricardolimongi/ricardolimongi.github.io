@@ -3,6 +3,9 @@ locale: { pt: "pt-BR", en: "en" }
 og_locale: { pt: "pt_BR", en: "en_US" }
 skip: { pt: "Pular para o conteúdo", en: "Skip to content" }
 menu: { pt: "Menu", en: "Menu" }
+calls:   # link externo no menu, depois do hub; apague o bloco para tirar
+  url: "https://chamadas-area-27.netlify.app/"
+  label: { pt: "Chamadas", en: "Calls for papers" }
 main_nav: { pt: "Navegação principal", en: "Main navigation" }
 language: { pt: "Idioma", en: "Language" }
 contrast: { pt: "Alto contraste", en: "High contrast" }

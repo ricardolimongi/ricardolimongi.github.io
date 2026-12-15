@@ -17,6 +17,19 @@
       url: /materiais/portaria-capes-494/
       url_en: /en/resources/capes-ordinance-494/
   content_language: pt
+- id: chamadas-area-27
+  date: 2026-12-15
+  type: material
+  title:
+    pt: "Chamadas da Área 27 da CAPES: revistas e eventos com submissão aberta"
+    en: "Calls for papers for CAPES Area 27: journals and conferences open for submission"
+  summary:
+    pt: "Chamadas abertas de revistas e eventos em Administração, Contábeis e Turismo, com prazo e classes CAPES e ABS. Revisão semanal."
+    en: "Open calls from journals and conferences in management, accounting and tourism, with deadlines and CAPES and ABS ratings. Reviewed weekly."
+  links:
+    - label: { pt: "Ver as chamadas", en: "Browse the calls" }
+      url: "https://chamadas-area-27.netlify.app/"
+  content_language: pt
 - id: portaria-capes-494
   date: 2026-12-14
   type: material
