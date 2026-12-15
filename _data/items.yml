@@ -1,4 +1,22 @@
 # Itens com data ou links em TODO não aparecem no site.
+- id: capes-proibiu-ia-na-defesa
+  date: 2026-12-15
+  type: video
+  youtube: "-lGoGcagJmc"
+  thumb: "https://i.ytimg.com/vi/-lGoGcagJmc/hqdefault.jpg"
+  title:
+    pt: "A CAPES proibiu IA na defesa (e mais regras que já valem)"
+    en: "CAPES has banned AI in thesis defenses (and more rules already in force)"
+  summary:
+    pt: "O que a Portaria CAPES nº 494/2026 muda na defesa, na tese, nos pareceres e nas bolsas, e como se preparar para a declaração."
+    en: "What CAPES Ordinance No. 494/2026 changes for defenses, theses, reviews and fellowships, and how to prepare for the AI-use statement."
+  links:
+    - label: { pt: "Assistir no YouTube", en: "Watch on YouTube" }
+      url: "https://www.youtube.com/watch?v=-lGoGcagJmc"
+    - label: { pt: "Abrir o modelo de declaração", en: "Open the statement template" }
+      url: /materiais/portaria-capes-494/
+      url_en: /en/resources/capes-ordinance-494/
+  content_language: pt
 - id: portaria-capes-494
   date: 2026-12-14
   type: material
