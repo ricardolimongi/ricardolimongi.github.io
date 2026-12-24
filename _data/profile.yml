@@ -35,7 +35,6 @@ roles:   # past: true leva o cargo para o grupo "Anteriores"
   - title: { pt: "Coordenador do HI-Lab, UFG", en: "Coordinator, HI-Lab, UFG" }
   - title: { pt: "Pesquisador do Núcleo de Pesquisa Experimenta (UnB) e do Grupo de Pesquisas de Marketing e Consumo, GPMC (UFRGS)", en: "Researcher, Experimenta Research Group (UnB) and Marketing and Consumption Research Group, GPMC (UFRGS)" }
   - title: { pt: "Bolsista de Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora do CNPq, nível 2", en: "CNPq Technological Development and Innovative Extension Fellow, level 2" }
-  - title: { pt: "Membro da Comissão de IA da UFG", en: "Member of the UFG Artificial Intelligence Committee" }
   - title: { pt: "Comitê Científico da Divisão de Marketing da ANPAD", en: "Scientific Committee, ANPAD Marketing Division" }
     period: "2024-2026"
     past: true
