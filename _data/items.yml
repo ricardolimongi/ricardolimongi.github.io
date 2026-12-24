@@ -1,4 +1,20 @@
 # Itens com data ou links em TODO não aparecem no site.
+- id: agenda-ia-2027
+  date: 2026-12-23
+  type: material
+  title:
+    pt: "Agenda de IA 2027 para pesquisadores: um exercício por mês e modelo de declaração"
+    en: "2027 AI planner for researchers: one exercise a month and an AI-use statement template"
+  summary:
+    pt: "Um exercício de cerca de duas horas por mês para aprender a usar e declarar IA na pesquisa, com modelo de declaração para copiar."
+    en: "One exercise of about two hours a month to learn how to use and declare AI in research, with a statement template to copy."
+  links:
+    - label: { pt: "Abrir o material", en: "Open the resource" }
+      url: /materiais/agenda-ia-2027/
+      url_en: /en/resources/ai-planner-2027/
+    - label: { pt: "Baixar a agenda (.pdf)", en: "Download the planner (.pdf, in Portuguese)" }
+      url: /assets/files/agenda-ia-2027.pdf
+  content_language: both
 - id: capes-proibiu-ia-na-defesa
   date: 2026-12-15
   type: video

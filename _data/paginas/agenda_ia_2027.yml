@@ -1,0 +1,147 @@
+# Página própria de material. Blocos: md (texto), video, modelo (com botão copiar), arquivo.
+# Pendente: bloco de vídeo da agenda (link ainda não informado). Entra depois do calendário, antes de "Quem orienta".
+path: { pt: /materiais/agenda-ia-2027/, en: /en/resources/ai-planner-2027/ }
+date: 2026-12-23
+content_language: both
+title:
+  pt: "Agenda de IA 2027 para pesquisadores: um exercício por mês e modelo de declaração"
+  en: "2027 AI planner for researchers: one exercise a month and an AI-use statement template"
+description:
+  pt: "Baixe a agenda de estudos de IA para 2027, com um exercício por mês, e copie um modelo de declaração de uso de IA na pesquisa."
+  en: "Download the 2027 AI study planner, with one exercise a month, and copy an AI-use statement template for your research."
+blocks:
+  - type: md
+    lead: true
+    pt: |
+      Um exercício de cerca de duas horas por mês, de janeiro a dezembro, para você saber usar e declarar inteligência artificial na sua pesquisa.
+
+      A agenda cabe em uma página, para imprimir ou deixar no computador. É gratuita e sem cadastro.
+    en: |
+      One exercise of about two hours a month, from January to December, so that you know how to use and declare artificial intelligence in your research.
+
+      The planner fits on one page, to print or keep on your computer. It is free and requires no sign-up.
+  - type: arquivo
+    url: /assets/files/agenda-ia-2027.pdf
+    pt: "Baixar a agenda (.pdf)"
+    en: "Download the planner (.pdf, in Portuguese)"
+  - type: md
+    pt: |
+      ## Modelo de declaração de uso de IA
+
+      Copie e troque o que está entre colchetes:
+    en: |
+      ## AI-use statement template
+
+      Copy it and replace the text in brackets:
+  - type: modelo
+    id: declaracao-agenda
+    copy: { pt: "Copiar o modelo", en: "Copy the template" }
+    pt: "Neste trabalho, utilizei [ferramenta e versão] para [finalidade], na etapa de [etapa]. Todo o conteúdo gerado com apoio de IA foi revisado e validado por mim, que assumo integral responsabilidade por ele."
+    en: "In this work, I used [tool and version] for [purpose] at the [stage] stage. I reviewed and validated all content generated with AI support and take full responsibility for it."
+  - type: md
+    pt: |
+      Este modelo é uma sugestão minha. A CAPES ainda vai publicar o modelo oficial, e eu atualizo esta página quando isso acontecer. Antes de entregar, confira também a norma do seu programa ou da revista.
+
+      Para teses e dissertações, há uma versão mais completa: [modelo de declaração ligado à Portaria CAPES 494/2026](/materiais/portaria-capes-494/).
+
+      ### O que a sua declaração precisa responder
+
+      1. **O quê?** Qual ferramenta e qual versão.
+      2. **Onde e para quê?** Em qual etapa e com qual finalidade.
+      3. **Como você conferiu?** Quem revisou o que a IA produziu.
+
+      ## Por que estudar IA em 2027
+
+      Duas portarias que já estão valendo pedem transparência sobre o uso de IA na pesquisa: a Portaria CNPq nº 3.004, publicada no Diário Oficial da União em 18 de novembro de 2026, e a Portaria CAPES nº 494, publicada em 14 de dezembro de 2026.
+
+      A da CAPES também deu 180 dias para os programas de pós-graduação se adaptarem, o que inclui oferecer formação em IA. O prazo acaba em meados de junho de 2027.
+
+      Para declarar bem, você precisa entender o que está usando. A agenda parte daí. O calendário mês a mês é uma proposta minha, não uma exigência das portarias.
+
+      ## A agenda, mês a mês
+
+      ### 1º trimestre: o que o CNPq pressupõe que você já sabe
+
+      - **Janeiro, os fundamentos.** Explique em cinco linhas, com um exemplo da sua área, a diferença entre IA generativa e preditiva e entre produto e modelo.
+      - **Fevereiro, o destino dos seus dados.** Confira nas configurações de cada IA se o que você digita treina o modelo.
+      - **Março, registro e declaração.** Monte a [planilha de registro](/assets/files/caderno-uso-ia.xlsx) e escreva a sua primeira declaração.
+
+      ### 2º trimestre: o que os programas vão ensinar
+
+      - **Abril, checagem de fontes.** Peça dez referências a uma IA, confira cada DOI e anote quantas existem.
+      - **Maio, sigilo.** Liste o que da sua pesquisa nunca pode entrar numa IA externa.
+      - **Junho, as regras.** Leia a portaria da CAPES, a do CNPq e a norma do seu programa.
+
+      ### 3º trimestre: levar para o seu projeto
+
+      - **Julho, revisão do semestre.** Releia a planilha de registro e complete o que faltou.
+      - **Agosto, ler de verdade.** Leia um artigo inteiro e só depois compare com o resumo da IA.
+      - **Setembro, prompts do seu método.** Transforme o seu método em prompts seus.
+
+      ### 4º trimestre: dominar e mostrar
+
+      - **Outubro, uma ferramenta a fundo.** Use uma única IA no mês inteiro e anote o que funcionou.
+      - **Novembro, reprodutibilidade.** Organize o registro e as versões para que outra pessoa consiga refazer o seu caminho.
+      - **Dezembro, declaração final e presença.** Escreva a declaração do ano e atualize ORCID, Google Acadêmico e LinkedIn.
+
+      ## Quem orienta ou coordena um programa
+
+      Use os exercícios de abril, maio e junho com os seus orientandos. Eles tratam de três dos sete eixos de formação da Portaria CAPES nº 494 (art. 7º): checagem de fontes, sigilo e regras.
+
+      ## Fontes
+
+      - [Portaria CNPq nº 3.004/2026](https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401), Diário Oficial da União, 18/11/2026. Veja também o [guia prático](/materiais/portaria-cnpq-3004/).
+      - [Portaria CAPES nº 494/2026](https://mecnormas.mec.gov.br/pesquisa/detalhar/16577), Diário Oficial da União, 14/12/2026 (arts. 7º e 42).
+    en: |
+      This template is my own suggestion. CAPES, Brazil's federal agency for graduate education, has yet to publish the official template, and I will update this page when it does. Before submitting, also check the rules of your graduate program or journal.
+
+      For theses and dissertations, there is a more complete version: [statement template tied to CAPES Ordinance No. 494/2026](/en/resources/capes-ordinance-494/).
+
+      ### What your statement needs to answer
+
+      1. **What?** Which tool and which version.
+      2. **Where and what for?** At which stage and for what purpose.
+      3. **How did you check it?** Who reviewed what the AI produced.
+
+      ## Why study AI in 2027
+
+      Two Brazilian ordinances already in force call for transparency about AI use in research: CNPq Ordinance No. 3,004, published in the official gazette (Diário Oficial da União) on November 18, 2026, and CAPES Ordinance No. 494, published on December 14, 2026.
+
+      The CAPES ordinance also gave graduate programs 180 days to adapt, which includes offering AI training. The deadline falls in mid-June 2027.
+
+      To write a good statement, you need to understand what you are using. That is where the planner starts. The month-by-month calendar is my own proposal, not a requirement of the ordinances.
+
+      ## The planner, month by month
+
+      ### First quarter: what CNPq assumes you already know
+
+      - **January, the fundamentals.** Explain in five lines, with an example from your field, the difference between generative and predictive AI and between product and model.
+      - **February, where your data goes.** Check the settings of each AI tool to see whether what you type is used to train the model.
+      - **March, logging and declaring.** Set up your [AI use log](/assets/files/caderno-uso-ia.xlsx) (spreadsheet in Portuguese) and write your first statement.
+
+      ### Second quarter: what graduate programs will teach
+
+      - **April, source checking.** Ask an AI for ten references, check each DOI and note how many exist.
+      - **May, confidentiality.** List what in your research must never go into an external AI tool.
+      - **June, the rules.** Read the CAPES ordinance, the CNPq ordinance and your program's rules.
+
+      ### Third quarter: bringing it into your project
+
+      - **July, mid-year review.** Reread your AI use log and fill in what is missing.
+      - **August, really reading.** Read a full paper and only then compare it with the AI summary.
+      - **September, prompts from your method.** Turn your method into prompts of your own.
+
+      ### Fourth quarter: mastering and showing
+
+      - **October, one tool in depth.** Use a single AI tool for the whole month and note what worked.
+      - **November, reproducibility.** Organize your log and versions so that someone else can retrace your steps.
+      - **December, final statement and online presence.** Write your statement for the year and update ORCID, Google Scholar and LinkedIn.
+
+      ## If you supervise students or coordinate a program
+
+      Use the April, May and June exercises with your students. They cover three of the seven training areas in CAPES Ordinance No. 494 (Art. 7): source checking, confidentiality and rules.
+
+      ## Sources
+
+      - [CNPq Ordinance No. 3,004/2026](https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401), Diário Oficial da União, November 18, 2026 (in Portuguese). See also the [practical guide](/en/resources/cnpq-ordinance-3004/).
+      - [CAPES Ordinance No. 494/2026](https://mecnormas.mec.gov.br/pesquisa/detalhar/16577), Diário Oficial da União, December 14, 2026 (Arts. 7 and 42, in Portuguese).
