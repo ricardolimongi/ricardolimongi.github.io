@@ -66,6 +66,8 @@ html:not(.js) .js-only{display:none}
 .cols{display:grid;gap:40px;margin-bottom:32px}
 .cols h3{margin-bottom:8px;color:var(--amarelo)}
 .plain li{display:flex;justify-content:space-between;gap:20px;padding:10px 0;border-top:1px solid var(--linha);line-height:1.45;font-size:.95rem}
+.ant{margin:28px 0 10px;color:var(--nevoa);font-size:.95rem;font-weight:500}
+.ant+.plain{color:var(--nevoa)}
 .plain time{color:var(--nevoa);white-space:nowrap;font-variant-numeric:tabular-nums}
 .lines{display:grid;gap:36px}
 .lines h3{font:400 1.5rem/1.2 var(--serif);margin-bottom:10px}

@@ -22,18 +22,23 @@ numbers:
     label: { pt: "artigos em periódicos", en: "journal articles" }
   - value: { pt: "15", en: "15" }
     label: { pt: "orientações e supervisões concluídas", en: "completed supervisions" }
-roles:
+roles:   # past: true leva o cargo para o grupo "Anteriores"
   - title: { pt: "Editor-chefe, Brazilian Administration Review (BAR)", en: "Editor-in-Chief, Brazilian Administration Review (BAR)" }
-    period: "2024-2026"
-  - title: { pt: "Editor associado: RAM, RAE, Online Information Review e Electronic Commerce Research", en: "Associate Editor: RAM, RAE, Online Information Review and Electronic Commerce Research" }
+    period: "2024-2027"   # termina em abril de 2027: depois, past: true e ajustar headline e bio
+  - title: { pt: "Diretor de Comunicação e Publicações, ANPAD", en: "Director of Communication and Publications, ANPAD" }
+    period: "2027-2029"
+  - title: { pt: "Vice-presidente de Pesquisa, International Federation of Scholarly Associations of Management (IFSAM)", en: "Vice President Research, International Federation of Scholarly Associations of Management (IFSAM)" }
+    period: "2027-2028"
+  - title: { pt: "Editor associado: RAM, Online Information Review e Electronic Commerce Research", en: "Associate Editor: RAM, Online Information Review and Electronic Commerce Research" }
   - title: { pt: "Coordenador do HI-Lab, UFG", en: "Coordinator, HI-Lab, UFG" }
   - title: { pt: "Pesquisador do Núcleo de Pesquisa Experimenta (UnB) e do Grupo de Pesquisas de Marketing e Consumo, GPMC (UFRGS)", en: "Researcher, Experimenta Research Group (UnB) and Marketing and Consumption Research Group, GPMC (UFRGS)" }
   - title: { pt: "Bolsista de Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora do CNPq, nível 2", en: "CNPq Technological Development and Innovative Extension Fellow, level 2" }
   - title: { pt: "Segundo Tesoureiro e coordenador da ABEC Educação, ABEC Brasil", en: "Second Treasurer and ABEC Educação Coordinator, ABEC Brasil" }
     period: "2026-2028"
+  - title: { pt: "Membro da Comissão de IA da UFG", en: "Member of the UFG Artificial Intelligence Committee" }
   - title: { pt: "Comitê Científico da Divisão de Marketing da ANPAD", en: "Scientific Committee, ANPAD Marketing Division" }
     period: "2024-2026"
-  - title: { pt: "Membro da Comissão de IA da UFG", en: "Member of the UFG Artificial Intelligence Committee" }
+    past: true
 awards:
   - year: "2025"
     title: { pt: "Building-the-Bridge Best Practical Paper Award, Academy of Marketing Science", en: "Building-the-Bridge Best Practical Paper Award, Academy of Marketing Science" }

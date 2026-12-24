@@ -6,8 +6,9 @@
     {%- capture nums %}{% for n in p.numbers %}{% unless n.value[lang] contains "TODO" or n.label[lang] contains "TODO" %}<li><strong>{{ n.value[lang] }}</strong><span>{{ n.label[lang] }}</span></li>{% endunless %}{% endfor %}{% endcapture %}
     {%- if nums != "" %}<ul class="nums">{{ nums }}</ul>{% endif %}
     <div class="cols">
-      {%- capture rl %}{% for r in p.roles %}{% unless r.title[lang] contains "TODO" %}<li><span>{{ r.title[lang] }}</span>{% if r.period %}<time>{{ r.period }}</time>{% endif %}</li>{% endunless %}{% endfor %}{% endcapture %}
-      {%- if rl != "" %}<div><h3>{{ t.roles[lang] }}</h3><ul class="plain">{{ rl }}</ul></div>{% endif %}
+      {%- capture rl %}{% for r in p.roles %}{% unless r.title[lang] contains "TODO" or r.past %}<li><span>{{ r.title[lang] }}</span>{% if r.period %}<time>{{ r.period }}</time>{% endif %}</li>{% endunless %}{% endfor %}{% endcapture %}
+      {%- capture rp %}{% for r in p.roles %}{% if r.past %}{% unless r.title[lang] contains "TODO" %}<li><span>{{ r.title[lang] }}</span>{% if r.period %}<time>{{ r.period }}</time>{% endif %}</li>{% endunless %}{% endif %}{% endfor %}{% endcapture %}
+      {%- if rl != "" %}<div><h3>{{ t.roles[lang] }}</h3><ul class="plain">{{ rl }}</ul>{% if rp != "" %}<h4 class="ant">{{ t.roles_past[lang] }}</h4><ul class="plain">{{ rp }}</ul>{% endif %}</div>{% endif %}
       {%- capture aw %}{% for a in p.awards limit:5 %}{% unless a.title[lang] contains "TODO" %}<li><span>{{ a.title[lang] }}</span><time>{{ a.year }}</time></li>{% endunless %}{% endfor %}{% endcapture %}
       {%- if aw != "" %}<div><h3>{{ t.awards[lang] }}</h3><ul class="plain">{{ aw }}</ul></div>{% endif %}
     </div>
