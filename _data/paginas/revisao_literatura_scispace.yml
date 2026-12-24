@@ -19,6 +19,11 @@ blocks:
       How can you use the SciSpace Agent to organize a large set of papers, compare designs and measures, check evidence in the full text and test a gap before writing your research question? This page gathers the notebook from the workshop "De 100 artigos à sua revisão de literatura e lacuna de pesquisa: passo a passo com o Agente SciSpace" (From 100 papers to your literature review and research gap: step by step with the SciSpace Agent), held in Portuguese.
 
       The case is hybrid intelligence in decision-making, and the starting question is: **when do AI recommendations help a person make a better decision?** There are six steps, with prompts ready to copy. At every step, the agent supports the work and the decision is yours.
+  - type: video
+    youtube: "VJGW7irvHm0"
+    thumb: "https://i.ytimg.com/vi/VJGW7irvHm0/maxresdefault.jpg"
+    pt: "Gravação do workshop: como encontrar e validar lacunas de pesquisa com o Agente SciSpace"
+    en: "Workshop recording: how to find and validate research gaps with the SciSpace Agent (in Portuguese)"
   - type: arquivo
     url: "https://scispace.com/share/01a25b7d-d12f-70a1-a448-b969effe062c"
     pt: "Ver a conversa do workshop no SciSpace"

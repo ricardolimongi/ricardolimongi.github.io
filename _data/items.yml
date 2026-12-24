@@ -73,6 +73,8 @@
     - label: { pt: "Abrir o material", en: "Open the resource" }
       url: /materiais/revisao-de-literatura-scispace/
       url_en: /en/resources/literature-review-scispace/
+    - label: { pt: "Assistir à gravação", en: "Watch the recording (in Portuguese)" }
+      url: "https://www.youtube.com/watch?v=VJGW7irvHm0"
   content_language: both
 - id: kit-projeto-de-pesquisa
   date: 2026-12-06
